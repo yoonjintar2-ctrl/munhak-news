@@ -715,14 +715,5 @@
     "clue": "노래의 말"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-11-26-classic.mp3",
-  "day": "audio/2026-11-26-day.mp3",
-  "modern": "audio/2026-11-26-modern.mp3",
-  "novel": "audio/2026-11-26-novel.mp3",
-  "poem": "audio/2026-11-26-poem.mp3",
-  "sentence": "audio/2026-11-26-sentence.mp3",
-  "writer": "audio/2026-11-26-writer.mp3"
  }
 }
