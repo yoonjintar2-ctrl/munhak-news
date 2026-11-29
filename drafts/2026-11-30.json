@@ -1,0 +1,613 @@
+{
+ "date": "2026-11-30",
+ "no": 18,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "11월의 마지막 날, 월요일 아침입니다. 강경애가 『인간문제』의 끝에서 묻고, 조선의 여성 시인 이옥봉이 꿈길에 돌길을 닳게 합니다. 1분 문학은 「B사감과 러브레터」와 『이처럼 사소한 것들』, 문학 한술은 고려가요 「쌍화점」의 만두입니다.",
+ "sentence": {
+  "text": "이 인간 문제! 무엇보다도 이 문제를 해결하지 않으면 안 될 것이다.",
+  "speaker": "첫째",
+  "work": "인간문제",
+  "writer": "강경애",
+  "year": 1934,
+  "origin": "국내",
+  "meaning": "한 사람의 불행을 개인의 팔자가 아니라 사람이 사람을 짓누르는 세상의 '문제'로 바라보는 문장입니다. 슬픔에서 멈추지 않고, 풀어야 할 숙제로 끌어올리지요.",
+  "context": "소설의 맨 끝, 공장에서 병을 얻어 세상을 떠난 선비의 주검 앞에서 첫째가 품는 생각입니다. 같은 마을에서 자라 함께 고향을 떠났던 두 사람의 길이, 이 한마디로 모입니다.",
+  "craft": "느낌표로 끊어 부르짖듯 시작한 뒤, '무엇보다도'로 무게를 싣습니다. 제목을 그대로 문장 안에 불러들여, 긴 장편 전체를 한 줄의 물음으로 요약하는 마무리지요.",
+  "sources": [
+   "https://lady.khan.co.kr/culture/article/201010041821581",
+   "https://weekly.khan.co.kr/article/202607241454021",
+   "https://ko.wikisource.org/wiki/%EC%A0%80%EC%9E%90:%EA%B0%95%EA%B2%BD%EC%95%A0"
+  ]
+ },
+ "poem": {
+  "title": "몽혼(夢魂)",
+  "writer": "이옥봉",
+  "year": "16세기 후반",
+  "origin": "국내",
+  "book": "조선 중기 여성 시인의 칠언절구. 「자술(自述)」이라는 제목으로도 전하며, 판본에 따라 글자가 조금씩 다릅니다",
+  "public_domain": true,
+  "translator": "금로동 옮김",
+  "lines": [
+   "요즈음 안부를 여쭙니다, 어떠신지요",
+   "달빛 드는 비단 창가에 제 시름만 깊습니다",
+   "꿈속의 넋이 다니는 길에 발자국이 남는다면",
+   "임의 문 앞 돌길은 벌써 반쯤 모래가 되었겠지요"
+  ],
+  "lines_orig": [
+   "近來安否問如何",
+   "月到紗窓妾恨多",
+   "若使夢魂行有跡",
+   "門前石路半成沙"
+  ],
+  "img": "img/2026-11-30-poem.jpg",
+  "video": "img/2026-11-30-poem.mp4",
+  "alt": "달 밝은 밤 한옥 방, 저고리에 한복 치마를 입은 여인이 열린 창호 문가에 서서 편지를 쥔 채 고개를 숙이고 문밖을 내다본다. 문밖 돌길 위로 달빛이 비치고 등잔불과 나뭇가지가 흔들린다",
+  "ai": "A Joseon-era Korean woman in hanbok (short jeogori jacket and long full chima skirt, no sash) sits by a paper lattice window at night holding a folded letter in her right hand; moonlight on a stone path outside, an oil lamp flickers.",
+  "analysis": "칠언절구 네 줄 가운데 앞 두 줄은 안부를 묻는 편지처럼 담담하게 엽니다. 셋째 줄에서 '만약'을 세워 상상으로 건너뛰고, 넷째 줄에서 꿈길에 닳아 모래가 된 돌길이라는 놀라운 그림을 내놓지요. 보이지 않는 그리움을 눈에 보이는 발자국으로 바꾼 솜씨 덕에, 조선 여성 한시 가운데 가장 널리 읊히는 시가 되었습니다.",
+  "oneline": "그리움을 '돌이 모래가 될 만큼'이라고 재어 본 사람, 사백 년 전에도 있었습니다.",
+  "sources": [
+   "https://bravo.etoday.co.kr/view/atc_view/6672",
+   "https://encykorea.aks.ac.kr/Article/E0038720",
+   "https://poetrytalks.org/E668"
+  ]
+ },
+ "novel": {
+  "title": "어셔 가의 몰락",
+  "title_orig": "The Fall of the House of Usher",
+  "writer": "에드거 앨런 포",
+  "year": 1839,
+  "origin": "국외",
+  "where": "1839년 9월 잡지 『버턴스 젠틀맨스 매거진』에 처음 실린 단편",
+  "quote": "그해 가을, 구름이 하늘에 숨 막히도록 낮게 드리운 흐리고 어둡고 소리 없는 하루 내내, 나는 홀로 말을 타고 유난히 쓸쓸한 시골 땅을 지나고 있었다.",
+  "quote_orig": "During the whole of a dull, dark, and soundless day in the autumn of the year, when the clouds hung oppressively low in the heavens, I had been passing alone, on horseback, through a singularly dreary tract of country;",
+  "translator": "금로동 옮김",
+  "img": "img/2026-11-30-novel.jpg",
+  "video": "img/2026-11-30-novel.mp4",
+  "alt": "흐린 가을 저녁, 외투 차림의 나그네가 말고삐를 쥐고 늪가 언덕에 멈춰 서서 멀리 금이 간 낡은 저택을 바라본다. 마른 갈대와 앙상한 나뭇가지가 바람에 흔들리고 낮은 구름이 흐른다",
+  "ai": "A traveler in a long coat stands holding the reins of his horse on a hill by a dark tarn on a gloomy autumn evening, looking at a decaying old mansion with a faint crack in its wall; bare trees, reeds, low clouds.",
+  "context": "소설의 첫 문장입니다. 이름 없는 화자가 어린 시절 벗 로더릭 어셔의 다급한 편지를 받고, 그가 사는 외딴 저택으로 말을 몰아가는 길이지요. 그는 곧 저택 앞 검은 늪에 비친 집의 그림자를 보게 됩니다.",
+  "analysis": "'흐리고 어둡고 소리 없는(dull, dark, and soundless)' 세 낱말을 잇달아 쌓고 d 소리를 되풀이해, 읽는 사람의 걸음까지 무겁게 만듭니다. 포는 단편이 처음부터 끝까지 하나의 효과를 노려야 한다고 믿었지요. 사건이 일어나기도 전에 가을 하늘과 땅이 먼저 불길함을 말해 주는, 공포 소설 첫 문장의 본보기입니다.",
+  "sources": [
+   "https://en.wikisource.org/wiki/Tales_(Poe)/The_Fall_of_the_House_of_Usher",
+   "https://britannica.com/topic/The-Fall-of-the-House-of-Usher",
+   "https://etc.usf.edu/lit2go/147/the-works-of-edgar-allan-poe/5312/the-fall-of-the-house-of-usher/"
+  ]
+ },
+ "writer": {
+  "name": "강경애",
+  "life": "1906–1944",
+  "bio": "황해도 송화에서 태어나 장연에서 자랐습니다. 1930년대 초 간도 용정으로 건너가 살며, 가난한 농민과 노동자, 그리고 그 맨 아래에서 이중으로 짓눌린 여성들의 삶을 소설에 담았지요. 장편 『인간문제』와 단편 「소금」·「지하촌」을 남겼고, 병으로 고향에 돌아와 서른여덟에 세상을 떠났습니다.",
+  "works": [
+   "인간문제",
+   "소금",
+   "지하촌"
+  ],
+  "link": "오늘의 문장 『인간문제』를 쓴 작가입니다. 1934년 신문 연재로 독자를 만난 이 장편은 일제강점기 여성 노동자의 삶을 가장 생생하게 그린 소설로 꼽힙니다.",
+  "img": "img/2026-11-30-writer.png",
+  "alt": "얼굴 세부 없이 그린, 쪽 찐 머리에 저고리 차림의 여인이 원고지를 펼친 책상 앞에 앉아 펜을 든 실루엣 펜화",
+  "sources": [
+   "https://ko.wikisource.org/wiki/%EC%A0%80%EC%9E%90:%EA%B0%95%EA%B2%BD%EC%95%A0",
+   "https://www.etoday.co.kr/news/view/1566603",
+   "https://library.ltikorea.or.kr/writer/200086"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "강경애의 『인간문제』는 처음에 신문 연재소설로 발표되었다.",
+   "a": "O",
+   "why": "1934년 『동아일보』에 연재되었습니다. 농촌에서 인천의 공장으로 옮겨 가는 젊은이들의 이야기를 날마다 독자가 따라 읽었지요."
+  },
+  {
+   "q": "포의 「어셔 가의 몰락」에서 어셔 저택은 마지막에 불길에 휩싸여 타 버린다.",
+   "a": "X",
+   "why": "불이 아니라 물입니다. 벽의 금이 갈라지며 저택이 무너져 앞의 검은 늪 속으로 가라앉지요."
+  },
+  {
+   "q": "클레어 키건의 『이처럼 사소한 것들』은 1985년 아일랜드의 크리스마스 무렵을 배경으로 한다.",
+   "a": "O",
+   "why": "아일랜드 소도시 뉴로스에서 석탄을 배달하는 빌 펄롱의 12월을 따라갑니다. 2022년 부커상 최종 후보에 올랐지요."
+  }
+ ],
+ "trivia_sources": [
+  "https://ko.wikisource.org/wiki/%EB%B6%84%EB%A5%98:1934%EB%85%84_%EC%9E%91%ED%92%88",
+  "https://britannica.com/topic/The-Fall-of-the-House-of-Usher",
+  "https://en.wikipedia.org/wiki/Small_Things_like_These"
+ ],
+ "calendar": "1874년 11월 30일 — 『제2차 세계대전』 회고록으로 1953년 노벨문학상을 받은 윈스턴 처칠, 영국 블레넘 궁전에서 태어나다",
+ "calendar_sources": [
+  "https://www.nobelprize.org/prizes/literature/1953/churchill/facts/",
+  "https://www.nobelprize.org/prizes/literature/1953/churchill/biographical/?related=1"
+ ],
+ "onthisday": [
+  {
+   "year": "1667",
+   "title": "『걸리버 여행기』의 조너선 스위프트, 더블린에서 태어나다",
+   "body": "1667년 오늘, 아일랜드 더블린에서 조너선 스위프트가 태어났습니다. 소인국과 거인국을 떠도는 『걸리버 여행기』(1726)로, 사람과 사회의 어리석음을 날카롭게 비꼰 풍자 문학의 거장이지요.",
+   "sources": [
+    "https://www.britannica.com/biography/Jonathan-Swift",
+    "https://uni-muenster.de/Anglistik/Swift/online.swift/chronology/index.html"
+   ]
+  },
+  {
+   "year": "1935",
+   "title": "수많은 이름으로 쓴 시인 페르난두 페소아, 리스본에서 눈을 감다",
+   "body": "1935년 오늘, 포르투갈 시인 페르난두 페소아가 리스본에서 세상을 떠났습니다. 알베르투 카에이루, 리카르두 레이스 같은 여러 '다른 이름'을 지어 저마다 다른 시를 썼고, 남긴 원고 상자에서 『불안의 책』이 나왔지요.",
+   "sources": [
+    "https://www.britannica.com/biography/Fernando-Pessoa",
+    "https://www.poetryfoundation.org/poets/fernando-pessoa"
+   ]
+  }
+ ],
+ "classic": {
+  "title": "B사감과 러브레터",
+  "writer": "현진건",
+  "year": 1925,
+  "origin": "국내",
+  "where": "단편소설, 1925년 『조선문단』 발표",
+  "oneline": "러브레터라면 질색하던 여학교 기숙사 사감의 방에서, 한밤중 수상한 목소리가 새어 나오는 이야기.",
+  "img": "img/2026-11-30-classic.jpg",
+  "video": "img/2026-11-30-classic.mp4",
+  "alt": "한밤중 기숙사 복도, 흰 저고리에 검은 치마를 입은 세 여학생이 사감실 문 앞에 모여 문틈을 엿보며 서로 돌아보고 놀란다. 문틈으로 불빛이 새어 나오고 촛불이 흔들린다",
+  "ai": "Three Korean schoolgirls of the 1920s in white jeogori jackets and long black skirts huddle at a dormitory corridor door at night, one holds a candle in her right hand, peeking through the bright gap of the door.",
+  "story": [
+   "C여학교 기숙사에는 학생들이 가장 무서워하는 사람이 있었습니다. 사감 B 여사였지요. 마흔 줄에 들어선 노처녀로, 주근깨투성이 얼굴에 늘 굳은 표정을 하고 다녔습니다. 독실한 기독교 신자인 그는 무엇보다 한 가지를 질색했습니다. 바로 러브레터였어요.",
+   "기숙사로 학생 앞 편지가 오면 B사감은 먼저 그것을 뜯어보았습니다. 사내의 편지라도 섞여 있으면 그 학생은 곧장 사감실로 불려 갔지요. B사감은 편지를 앞에 놓고 누가 보냈느냐, 언제부터 알았느냐 꼬치꼬치 캐물었습니다. 그리고는 사내란 믿을 수 없는 짐승이라고, 이런 편지는 악마의 유혹이라고 목소리를 높이며 학생이 울음을 터뜨릴 때까지 꾸짖었습니다.",
+   "면회도 마찬가지였습니다. 사내가 찾아오면 친오빠라 해도 좀처럼 만나지 못하게 했지요. 학생들은 B사감 앞에서 숨을 죽였고, 뒤에서는 저 양반은 평생 연애 한 번 못 해 보았을 거라며 수군거렸습니다. 그렇게 기숙사에는 러브레터 한 장 마음 놓고 받을 수 없는 엄한 날들이 이어졌습니다.",
+   "그런데 언제부터인가 기숙사에 이상한 일이 생겼습니다. 모두 잠든 새벽 한 시 무렵이면 어디선가 소곤소곤 사내와 여자가 속삭이는 소리가 들려오는 것이었지요. 잠을 깬 학생들은 이불을 머리끝까지 뒤집어썼습니다. 이 엄한 기숙사에서 누가 감히 사내를 끌어들였을까요.",
+   "어느 밤, 같은 방을 쓰는 세 학생이 또 그 소리에 잠을 깼습니다. 셋은 무서움 반 호기심 반으로 살그머니 일어나 소리를 따라갔지요. 발끝으로 복도를 걸어가 보니, 소리는 다름 아닌 사감실에서 새어 나오고 있었습니다. 사감실 문틈으로는 가느다란 불빛이 새어 나왔지요. 셋은 서로 손을 꼭 잡고, 숨을 죽인 채 문틈에 눈을 갖다 댔습니다. 그리고 그 안을 본 순간, 저마다 제 눈을 의심하고 말았습니다.",
+   "방 안에는 B사감 혼자였습니다. 학생들에게서 빼앗은 러브레터를 방바닥에 죽 늘어놓고, 그중 한 장을 들어 읽고 있었지요. 그러다 사내 목소리를 흉내 내어 사랑을 고백하고, 다시 여자 목소리로 수줍게 대답했습니다. 혼자서 두 사람 몫을 하며, 편지를 끌어안고 입을 맞추기까지 했습니다."
+  ],
+  "ending": "문틈으로 이 광경을 본 세 학생은 저마다 한마디씩 했습니다. 첫째는 \"미쳤나 보아\" 하며 몸서리를 쳤고, 둘째는 \"망령이 들었나 보다\" 하고 혀를 찼지요. 셋째는 한동안 말이 없다가 \"에그 불쌍해!\" 하고 중얼거렸습니다. 잔뜩 웅크린 채 편지를 끌어안은 사감의 모습이, 그 학생에게는 더 이상 무섭지 않았던 거지요. 그 눈에는 어느새 눈물이 고여 있었습니다.",
+  "why": "엄격함 뒤에 숨은 외로움을 한밤의 촌극으로 드러낸 소설입니다. 실컷 웃다가 마지막 한마디에서 사람을 다시 보게 되지요. 현진건의 날렵한 반전이 빛나는 단편입니다.",
+  "sources": [
+   "https://ko.wikisource.org/wiki/B%EC%82%AC%EA%B0%90%EA%B3%BC_%EB%9F%AC%EB%B8%8C%EB%A0%88%ED%84%B0",
+   "https://ridibooks.com/books/4223000004"
+  ],
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-11-30-classic-s1.jpg",
+    "video": "img/2026-11-30-classic-s1.mp4",
+    "alt": "사감실 책상 앞, 안경 쓴 사감이 편지 한 장을 높이 쳐들고 꾸짖고, 맞은편의 단발머리 여학생이 두 손으로 얼굴을 가린다. 벽시계 추와 창가의 커튼이 흔들린다"
+   },
+   {
+    "after": 3,
+    "img": "img/2026-11-30-classic-s2.jpg",
+    "video": "img/2026-11-30-classic-s2.mp4",
+    "alt": "어두운 기숙사 방, 나란히 누운 여학생들 가운데 하나가 이불을 젖히고 몸을 일으켜 귀를 기울이고, 옆의 둘이 이불을 머리까지 끌어당긴다. 창밖 달빛 속에 나뭇가지가 흔들린다"
+   },
+   {
+    "after": 5,
+    "img": "img/2026-11-30-classic-s3.jpg",
+    "video": "img/2026-11-30-classic-s3.mp4",
+    "alt": "등잔불 켜진 사감실, 안경 쓴 사감이 방바닥에 흩어진 편지들 사이에 앉아 편지 한 장을 들어 올린 채 고개를 갸웃거리며 혼자 말을 주고받는다. 등잔불과 흩어진 편지가 흔들린다"
+   }
+  ]
+ },
+ "modern": {
+  "title": "이처럼 사소한 것들",
+  "title_orig": "Small Things Like These",
+  "writer": "클레어 키건",
+  "year": 2021,
+  "origin": "국외",
+  "where": "중편소설, 2021년. 2022년 부커상 최종 후보·오웰상(정치 소설 부문) 수상",
+  "oneline": "1985년 크리스마스를 앞둔 아일랜드 소도시, 석탄 배달부가 수녀원 석탄 창고에서 한 소녀를 발견하는 이야기.",
+  "img": "img/2026-11-30-modern.jpg",
+  "video": "img/2026-11-30-modern.mp4",
+  "alt": "눈발 날리는 12월 소도시 길, 납작모자에 목도리를 두른 사내가 석탄 자루를 두 팔로 안고 서서 고개를 돌린다. 길 위 크리스마스 전구 줄과 눈송이가 흔들리고 굴뚝 연기가 오른다",
+  "ai": "A coal merchant in a flat cap and work jacket carries a sack of coal on his shoulder along a small Irish town street in December 1985, Christmas lights strung overhead, light snow falling; he glances back.",
+  "story": [
+   "1985년 12월, 아일랜드의 작은 도시 뉴로스. 빌 펄롱은 석탄과 목재를 파는 상인입니다. 아내 아일린과 다섯 딸을 두었고, 새벽부터 트럭을 몰아 집집이 석탄을 날랐지요. 나라 경기가 나빠 다들 허리띠를 졸라매던 겨울이었지만, 펄롱의 집은 그럭저럭 크리스마스를 맞을 채비를 하고 있었습니다.",
+   "펄롱은 미혼모의 아들이었습니다. 어머니는 열여섯에 그를 가졌고, 집안에서 쫓겨날 처지였지요. 그때 어머니가 하녀로 일하던 집의 주인 윌슨 부인이 두 모자를 내치지 않고 거두어 주었습니다. 펄롱은 그 집 부엌에서 자라며 학교에 다녔고, 그 은혜를 마음 한구석에 늘 품고 살았습니다.",
+   "도시 언덕 위에는 수녀원이 있었습니다. 수녀들은 그곳에서 여학교와 세탁소를 운영했고, 세탁소 솜씨가 좋다고 소문이 났지요. 어느 날 석탄을 대러 갔던 펄롱은 뒤쪽 건물에서 맨발로 바닥을 닦는 앳된 처녀들을 보았습니다. 한 소녀가 다가와 강까지만 데려가 달라고 매달렸습니다. 펄롱은 아무 대답도 하지 못한 채 그곳을 떠났습니다.",
+   "그 모습은 쉽게 잊히지 않았습니다. 크리스마스를 며칠 앞둔 이른 아침, 펄롱은 다시 수녀원에 석탄을 배달하러 갔습니다. 석탄 창고 문을 열자, 그 안에 한 소녀가 웅크리고 있었지요. 밤새 갇혀 있었던 듯 몸은 꽁꽁 얼었고 발에는 신발도 없었습니다. 소녀는 자기 이름이 세라라고, 아기를 낳았는데 그 아기가 어디 있는지 모른다고 말했습니다.",
+   "펄롱이 소녀를 데리고 들어가자, 원장 수녀는 아이들끼리 장난을 친 모양이라며 웃어넘겼습니다. 그러고는 펄롱에게 차를 대접하고, 돈이 든 크리스마스카드를 건넸지요. 펄롱은 그 카드가 무엇을 뜻하는지 알았습니다. 집에 돌아오자 아일린은 남의 일에 끼어들지 말라고, 우리 딸들 생각을 하라고 말했습니다.",
+   "동네 사람들도 같은 말을 했습니다. 펄롱이 자주 들르는 식당의 주인은 조용히 귀띔해 주었지요. 수녀들은 이 도시 곳곳에 손이 닿아 있고, 딸들이 다닐 학교도 그들 것이라고요. 크리스마스이브, 일을 마친 펄롱은 딸들에게 줄 선물을 사 들고 집으로 향했습니다. 그러나 발걸음은 자꾸만 언덕 위 수녀원 쪽으로 향했습니다."
+  ],
+  "ending": "수녀원 석탄 창고에는 세라가 다시 갇혀 있었습니다. 펄롱은 자기 외투를 벗어 소녀를 감싸고, 맨발의 그녀를 이끌고 사람들이 쳐다보는 거리를 걸어 집으로 향했지요. 앞으로 얼마나 큰 대가를 치를지 그는 알고 있었습니다. 그래도 윌슨 부인이 어머니에게 그랬듯, 지금 손을 내밀지 않으면 평생 견딜 수 없으리라는 것도 알았습니다.",
+  "why": "막달레나 세탁소라는 아일랜드의 아픈 역사를, 한 평범한 사람의 작은 선택으로 비춥니다. 얇은 책이지만 '나라면 어떻게 할까'라는 물음이 오래 남지요.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Small_Things_like_These",
+   "https://www.npr.org/2021/12/22/1065780684/claire-keegan-small-things-like-these-magdalene-laundries",
+   "https://thebookerprizes.com/the-booker-library/features/reading-guide-small-things-like-these-by-claire-keegan"
+  ],
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-11-30-modern-s1.jpg",
+    "video": "img/2026-11-30-modern-s1.mp4",
+    "alt": "오래된 저택 부엌, 머리를 틀어 올린 나이 든 부인이 식탁 앞에 앉은 어린 소년에게 책을 건네고, 앞치마 두른 젊은 어머니가 화덕 곁에서 돌아본다. 화덕 위 주전자에서 김이 오르고 창가 커튼이 흔들린다"
+   },
+   {
+    "after": 3,
+    "img": "img/2026-11-30-modern-s2.jpg",
+    "video": "img/2026-11-30-modern-s2.mp4",
+    "alt": "이른 아침 수녀원 뒤뜰, 작업복 차림의 사내가 석탄 창고 문을 열고 놀라 멈춰 서고, 안쪽에 맨발의 소녀가 웅크린 채 고개를 든다. 입김이 피어오르고 문짝이 바람에 흔들린다"
+   },
+   {
+    "after": 4,
+    "img": "img/2026-11-30-modern-s3.jpg",
+    "video": "img/2026-11-30-modern-s3.mp4",
+    "alt": "따뜻한 부엌 식탁, 카디건 차림의 아내가 팔짱을 끼고 고개를 저으며 말하고, 맞은편의 사내가 카드 봉투를 손에 쥔 채 고개를 숙인다. 벽난로 불과 창밖 눈발이 흔들린다"
+   },
+   {
+    "after": "ending",
+    "img": "img/2026-11-30-modern-s4.jpg",
+    "video": "img/2026-11-30-modern-s4.mp4",
+    "alt": "크리스마스 불빛이 걸린 눈 내리는 밤거리, 외투를 벗은 사내가 자기 외투를 두른 맨발의 소녀 손을 잡고 걸어가고, 길가 창문에서 사람들이 내다본다. 눈송이와 전구가 흔들린다"
+   }
+  ]
+ },
+ "man": {
+  "kind": "격투가",
+  "name": "모하메드 알리 라시완",
+  "sub": "유도 · 이집트 · 1984 로스앤젤레스 올림픽 무제한급 은메달",
+  "img": "img/2026-11-30-man.jpg",
+  "video": "img/2026-11-30-man.mp4",
+  "alt": "조명 아래 유도 경기장 매트 위, 흰 도복에 검은 띠를 맨 거구의 선수가 두 팔을 벌려 상대에게 맞잡기를 청하고, 매트 밖 심판과 관중이 지켜본다. 천장 조명과 깃발이 흔들린다(3D 삽화, 실제 인물 아님)",
+  "cap": "3D 삽화",
+  "ai": "A heavyweight judoka in a white judogi with black belt stands on a tatami under arena lights, arms open to grip his opponent; referee and spectators beyond. Seen from a distance, no face details.",
+  "bio": "1984년 로스앤젤레스 올림픽 유도 무제한급 결승에서, 일본의 야마시타 야스히로와 맞선 이집트 선수입니다. 상대는 앞선 경기에서 오른쪽 종아리를 다쳐 다리를 절고 있었지요. 그러나 라시완은 그 다리를 노리지 않았다고 말했고, 경기는 그의 패배로 끝났습니다. 금메달 대신 '가장 아름다운 은메달'을 남긴 숨은 사나이입니다.",
+  "feats": [
+   {
+    "when": "1984 LA",
+    "text": "올림픽 유도 무제한급 결승에 올라 야마시타 야스히로와 겨루었고, 누르기 한판으로 져 은메달을 땄습니다."
+   },
+   {
+    "when": "결승 뒤",
+    "text": "다친 오른다리를 공격하지 않은 까닭을 묻자, 다친 상대의 약점을 노리는 것은 자기 원칙에 어긋난다는 뜻을 밝혔습니다."
+   },
+   {
+    "when": "그 뒤",
+    "text": "국제페어플레이위원회가 그에게 페어플레이상을 주었습니다. 올림픽 정신을 보여 준 선수로 오래 기억되지요."
+   },
+   {
+    "when": "2019",
+    "text": "일본 정부가 그에게 욱일장을 수여했습니다. 결승에서 맞섰던 나라가 35년 만에 고마움을 전한 셈입니다."
+   }
+  ],
+  "sources": [
+   "https://olympics.com/ioc/news/-no-regrets-for-egyptian-judoka-who-prized-fair-play-above-olympic-gold-at-la-1984",
+   "https://en.wikipedia.org/wiki/Mohamed_Ali_Rashwan",
+   "https://www.fairplayinternational.org/news/mohamed-ali-rashwan",
+   "https://www.japantimes.co.jp/sports/2019/10/29/more-sports/judo/japan-honors-former-egyptian-judoka-mohamed-ali-rashwan-order-rising-sun-silver-rays/"
+  ]
+ },
+ "go": {
+  "title": "「휠체어의 승부」 백8",
+  "game": "제10기 일본 기성전 도전 7번기 제1국 (조치훈-고바야시 고이치)",
+  "date": "1986-01-16",
+  "black": "조치훈 9단",
+  "white": "고바야시 고이치 9단",
+  "result": "백 2집반승",
+  "moves": "oc pp dq dc ce di fe gc",
+  "from": 1,
+  "to": 8,
+  "key": 8,
+  "key_label": "G17",
+  "lead": "교통사고로 크게 다친 기성 조치훈이, 휠체어에 앉아 타이틀을 지키러 나선 판의 첫머리.",
+  "body": [
+   "1986년 1월, 일본 최고 기전인 기성전 도전기를 열흘쯤 앞두고 타이틀 보유자 조치훈 9단이 교통사고를 당했습니다. 크게 다친 그는 대국을 미루지 않고, 휠체어를 탄 채 고바야시 고이치 9단과 마주 앉았지요.",
+   "그림은 제1국의 첫 여덟 수입니다. 흑5로 왼쪽 위 백 돌에 다가가자(이를 '걸침'이라 합니다) 백6은 아래쪽에서 그 돌을 조였고, 흑7로 옆으로 자리를 넓히자 백8로 위쪽 변에 먼저 자리를 잡았습니다. 서로 서두르지 않는 침착한 출발이었습니다.",
+   "이 판은 백의 2집반승으로 끝났고, 조치훈은 7번기 끝에 기성을 내주었습니다. 그러나 휠체어에 앉아 끝까지 버틴 그의 바둑은 지금도 '목숨을 건 승부'로 전합니다."
+  ],
+  "lit": "외로움을 숨긴 채 엄하게 버티던 B사감처럼, 바둑판 앞의 조치훈도 아픈 몸을 꼿꼿이 세웠습니다.",
+  "sources": [
+   "https://Www.wikipedia.org/wiki/Cho_Chikun",
+   "https://homepages.cwi.nl/~aeb/go/games/games/Cho_Chikun/tournaments/Kisei.html",
+   "https://www.khan.co.kr/article/200803181725005",
+   "https://github.com/yenw/computer-go-dataset (기보: Professional/pro1940-1999.zip → pro1940-1999.txt, GN 1986-01-16a)"
+  ]
+ },
+ "food": {
+  "name": "쌍화(만두)",
+  "hanja": "雙花",
+  "work": "쌍화점",
+  "writer": "작자 미상(고려가요)",
+  "year": "고려 충렬왕 무렵(13세기 말)",
+  "where": "고려 개경의 만두 가게",
+  "img": "img/2026-11-30-food.jpg",
+  "video": "img/2026-11-30-food.mp4",
+  "alt": "나무 찜통 뚜껑을 연 자리에 둥글고 하얀 만두가 소복이 담겨 있고, 곁에 간장 종지와 놋수저가 놓였다. 찜통에서 김이 피어오르고 창밖으로 눈발이 날린다",
+  "ai": "A round bamboo steamer, lid lifted, filled with plump white round steamed buns with pleated tops; a small dish of soy sauce and a brass spoon beside it on a low wooden table; steam rising, snow falling outside a paper window. No people.",
+  "quote": "쌍화점에 쌍화 사러 갔더니 회회아비 내 손목을 쥐더이다",
+  "quote_by": "「쌍화점」 첫 연, 만두 가게에 간 여인의 노래(『악장가사』, 현대어로 풀어 씀)",
+  "body": [
+   "고려가요 「쌍화점」은 '쌍화점에 쌍화 사러 갔더니'로 시작합니다. 만두 가게에 간 여인의 손목을 '회회아비', 곧 서역에서 온 상인이 잡았다는 노래지요. 이어지는 연에서는 절과 우물, 술집으로 자리를 옮겨 가며 고려 사회의 흐트러진 모습을 거침없이 풍자합니다. 노랫말은 조선 시대 『악장가사』에 실려 전합니다.",
+   "노래 속 '쌍화'는 밀가루 반죽에 소를 넣어 찐 만두 무리로 보는 견해가 많습니다. 원나라와 오가던 고려 후기, 서역 상인들이 개경에 가게를 열고 이런 음식을 팔았으리라 짐작하지요. 조선 중기 장계향이 쓴 조리서 『음식디미방』에도 밀가루를 술로 부풀려 소를 넣고 찌는 '상화' 만드는 법이 나옵니다.",
+   "만두의 시작을 두고는 여러 설이 있습니다. 가장 널리 알려진 이야기는 중국 삼국 시대 제갈량이 남쪽 정벌에서 돌아오다 강을 건널 때, 사람 머리 대신 밀가루 반죽에 고기를 넣어 빚은 것을 제물로 바쳤다는 전설이지요. 사실이라기보다 이름에 얽힌 옛이야기로 보는 편이 좋겠습니다.",
+   "손목을 잡힌 여인의 노래는 아슬아슬하지만, 그 속에서 우리는 칠백 년 전 개경 장터의 김 오르는 찜통을 봅니다. 먼 나라 사람이 빚어 팔던 낯선 음식이, 이제는 겨울이면 누구나 찾는 우리 음식이 되었지요."
+  ],
+  "try": "오늘 저녁엔 찐만두 한 접시를 앞에 두고, 칠백 년 전 개경 쌍화점의 찜통을 떠올려 보세요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0034180",
+   "https://mediahub.seoul.go.kr/archives/188343",
+   "https://weekly.khan.co.kr/article/7510",
+   "https://encykorea.aks.ac.kr/Article/E0027423"
+  ],
+  "short": {
+   "hook": "고려가요 「쌍화점」, 칠백 년 전 노래 속 만두 가게 이야기예요.",
+   "lines": [
+    "'쌍화점에 쌍화 사러 갔더니.' 고려 사람들이 부르던 노래의 첫 줄이에요.",
+    "여기서 쌍화는 밀가루 반죽에 소를 넣어 찐 만두 무리로 보는 견해가 많아요.",
+    "원나라와 오가던 고려 후기, 서역 상인들이 개경에 가게를 열고 이런 음식을 팔았으리라 짐작하지요.",
+    "조선 중기 조리서 『음식디미방』에도 밀가루를 부풀려 소를 넣고 찌는 상화 만드는 법이 나와요.",
+    "만두가 어디서 시작됐는지는 여러 설이 있어요. 제갈량이 강물에 바쳤다는 전설도 그중 하나지요.",
+    "먼 나라에서 온 낯선 음식이, 이제는 겨울마다 찾는 우리 음식이 되었네요."
+   ],
+   "outro": "오늘 문학늬우스에서 쌍화점 만두 이야기를 더 만나 보세요.",
+   "thumb": [
+    "칠백 년 전",
+    "만두 가게"
+   ],
+   "title": "고려가요 「쌍화점」 노래 속 만두 가게, 쌍화는 무엇일까 | 문학 한술 #쌍화점 #만두 #고려가요 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "그립다 / 말을 할까 / 하니 그리워",
+   "writer": "김소월",
+   "work": "가는 길",
+   "year": 1923,
+   "note": "망설이던 말이 있다면, 오늘은 짧게라도 꺼내 보세요. 그리움은 말할수록 따뜻해져요.",
+   "sources": [
+    "https://www.korean.go.kr/nkview/nknews/200207/48_8.html",
+    "https://Www.Wikipedia.org/wiki/Kim_Sowol"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "문 열자 선뜻! / 먼 산이 이마에 차라.",
+   "writer": "정지용",
+   "work": "춘설",
+   "year": 1939,
+   "note": "아침에 창문을 열고 바깥 공기를 한 번 깊이 들이마셔 보세요. 정신이 선뜻 맑아져요.",
+   "sources": [
+    "https://www.korean.go.kr/nkview/nklife/2006_1/2006_0109.pdf",
+    "https://ko.wikisource.org/wiki/%EC%A0%95%EC%A7%80%EC%9A%A9_%EC%8B%9C%EC%A7%91"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "범",
+   "text": "인생은 살기 어렵다는데 / 시가 이렇게 쉽게 씌어지는 것은 / 부끄러운 일이다.",
+   "writer": "윤동주",
+   "work": "쉽게 씌어진 시",
+   "year": 1942,
+   "note": "쉽게 지나친 하루라도 괜찮아요. 오늘은 잠들기 전 한 번 돌아보는 시간을 가져 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%ED%95%98%EB%8A%98%EA%B3%BC_%EB%B0%94%EB%9E%8C%EA%B3%BC_%EB%B3%84%EA%B3%BC_%EC%8B%9C_(1948%EB%85%84)/%EC%89%BD%EA%B2%8C_%EC%94%A8%EC%9B%8C%EC%A7%84_%EC%8B%9C",
+    "https://v.daum.net/v/20160305112609068"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "음악이 사랑의 양식이라면, 계속 연주하라.",
+   "orig": "If music be the food of love, play on;",
+   "translator": "금로동 옮김",
+   "writer": "윌리엄 셰익스피어",
+   "work": "십이야(1막 1장)",
+   "year": 1601,
+   "note": "좋아하는 음악을 한 곡 틀어 두고 하루를 시작해 보세요. 마음이 조금 넉넉해져요.",
+   "sources": [
+    "https://www.folger.edu/explore/shakespeares-works/twelfth-night/read/1/1/",
+    "https://shakespeare.mit.edu/twelfth_night/twelfth_night.1.1.html"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "아름다움은 진리, 진리는 아름다움",
+   "orig": "Beauty is truth, truth beauty",
+   "translator": "금로동 옮김",
+   "writer": "존 키츠",
+   "work": "그리스 항아리에 부치는 노래(Ode on a Grecian Urn)",
+   "year": 1819,
+   "note": "오늘 눈에 띈 아름다운 것 하나를 오래 바라보세요. 거기에도 참된 것이 숨어 있어요.",
+   "sources": [
+    "https://rpo.library.utoronto.ca/poems/ode-grecian-urn",
+    "https://www.poetryfoundation.org/poems/44477/ode-on-a-grecian-urn"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "대추 볼 붉은 골에 밤은 어이 듣드리며 / 벼 벤 그루에 게는 어이 내리는고",
+   "writer": "황희",
+   "work": "대추 볼 붉은 골에(시조)",
+   "year": "조선 초기",
+   "note": "늦가을 넉넉함을 누려 보세요. 따뜻한 밥 한 그릇에도 고마움이 담겨 있어요.",
+   "sources": [
+    "https://www.koreadaily.com/article/20230504204823607",
+    "https://www.imaeil.com/page/view/2024101516404976476"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "모란이 피기까지는 / 나는 아직 나의 봄을 기다리고 있을 테요",
+   "writer": "김영랑",
+   "work": "모란이 피기까지는",
+   "year": 1934,
+   "note": "기다리는 일이 있다면 조급해하지 마세요. 저마다의 봄은 제때 와요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0018473",
+    "https://www.korean.go.kr/nkview/nknews/200410/75_8.html"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "수레 멈추고 앉아 늦은 단풍 숲을 즐기니 / 서리 맞은 잎이 이월 꽃보다 붉구나",
+   "orig": "停車坐愛楓林晚 / 霜葉紅於二月花",
+   "translator": "금로동 옮김",
+   "writer": "두목",
+   "work": "산행(山行)",
+   "year": "9세기",
+   "note": "바쁜 걸음을 잠깐 멈추고 늦가을 나무를 올려다보세요. 끝물의 빛도 꽃만큼 고와요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shan_Xing",
+    "https://ja.wikibooks.org/wiki/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E5%9B%BD%E8%AA%9E%E7%B7%8F%E5%90%88/%E6%BC%A2%E6%96%87/%E5%B1%B1%E8%A1%8C"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "보는 이 없이 붉게 피어나 / 쓸쓸한 바람에 향기를 흘려보내는 꽃이 얼마나 많은가",
+   "orig": "Full many a flower is born to blush unseen, / And waste its sweetness on the desert air.",
+   "translator": "금로동 옮김",
+   "writer": "토머스 그레이",
+   "work": "시골 교회 묘지에서 쓴 비가(Elegy Written in a Country Churchyard)",
+   "year": 1751,
+   "note": "알아주는 이 없어도 오늘 한 일은 향기로 남아요. 묵묵히 애쓴 나를 다독여 주세요.",
+   "sources": [
+    "https://rpo.library.utoronto.ca/poems/elegy-written-country-churchyard",
+    "https://www.britannica.com/EBchecked/topic/184135/An-Elegy-Written-in-a-Country-Church-Yard"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "산속 스님이 달빛이 탐나 / 물 긷는 병 속에 달까지 길어 담았네",
+   "orig": "山僧貪月色 / 幷汲一甁中",
+   "translator": "금로동 옮김",
+   "writer": "이규보",
+   "work": "영정중월(詠井中月)",
+   "year": "고려",
+   "note": "좋은 것을 꼭 쥐려 하기보다, 오늘은 바라보며 즐기는 여유를 가져 보세요.",
+   "sources": [
+    "https://sgsg.hankyung.com/article/2025060687471",
+    "https://www.khan.co.kr/article/200206141610161"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "가을 / 바이올린들의 / 긴 흐느낌",
+   "orig": "Les sanglots longs / Des violons / De l'automne",
+   "translator": "금로동 옮김",
+   "writer": "폴 베를렌",
+   "work": "가을의 노래(Chanson d'automne)",
+   "year": 1866,
+   "note": "쓸쓸한 기분이 들어도 괜찮아요. 오늘은 그 마음을 음악 한 곡에 실어 흘려보내세요.",
+   "sources": [
+    "https://poets.org/poem/chanson-dautomne",
+    "https://Www.Wikipedia.org/wiki/Chanson_d%27automne"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "늙으신 어머님을 강릉에 두고 / 서울로 홀로 가는 이 마음",
+   "orig": "慈親鶴髮在臨瀛 / 身向長安獨去情",
+   "translator": "금로동 옮김",
+   "writer": "신사임당",
+   "work": "유대관령망친정(踰大關嶺望親庭)",
+   "year": "16세기",
+   "note": "멀리 있는 가족에게 안부 전화 한 통 걸어 보세요. 짧은 목소리도 큰 선물이 돼요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0041335",
+    "https://www.imaeil.com/page/view/2013062714305789296"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   7,
+   7
+  ],
+  "words": [
+   {
+    "n": 3,
+    "dir": "across",
+    "r": 2,
+    "c": 2,
+    "a": "페어플레이",
+    "clue": "정정당당한 경기 태도"
+   },
+   {
+    "n": 5,
+    "dir": "across",
+    "r": 4,
+    "c": 0,
+    "a": "회회아비",
+    "clue": "「쌍화점」에서 손목을 잡은 서역 상인"
+   },
+   {
+    "n": 8,
+    "dir": "across",
+    "r": 5,
+    "c": 3,
+    "a": "단편소설",
+    "clue": "짧은 길이의 소설"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 3,
+    "a": "휠체어",
+    "clue": "다친 조치훈이 앉아 대국한 의자"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 0,
+    "c": 5,
+    "a": "러브레터",
+    "clue": "B사감이 질색하던 연애편지"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 2,
+    "c": 2,
+    "a": "페소아",
+    "clue": "여러 다른 이름으로 시를 쓴 포르투갈 시인"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 3,
+    "c": 0,
+    "a": "면회",
+    "clue": "친오빠라도 좀처럼 허락받지 못한 만남"
+   },
+   {
+    "n": 6,
+    "dir": "down",
+    "r": 4,
+    "c": 3,
+    "a": "비단창",
+    "clue": "달빛 드는 창, 사창(紗窓)"
+   },
+   {
+    "n": 7,
+    "dir": "down",
+    "r": 4,
+    "c": 6,
+    "a": "춘설",
+    "clue": "'문 열자 선뜻!' 정지용의 시"
+   },
+   {
+    "n": 9,
+    "dir": "down",
+    "r": 5,
+    "c": 5,
+    "a": "소금",
+    "clue": "강경애의 단편, 간도로 간 여인의 고난"
+   }
+  ]
+ }
+}

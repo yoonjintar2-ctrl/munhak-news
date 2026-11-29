@@ -1,0 +1,126 @@
+{
+ "name": "food-2026-11-30",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "고려가요 쌍화점, 칠백 년 전 노래 속 만두 가게 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "고려가요 쌍화점, 칠백 년 전 노래 속 만두 가게 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "쌍화점에 쌍화 사러 갔더니. 고려 사람들이 부르던 노래의 첫 줄이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "쌍화점에 쌍화 사러 갔더니. 고려 사람들이 부르던 노래의 첫 줄이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "여기서 쌍화는 밀가루 반죽에 소를 넣어 찐 만두 무리로 보는 견해가 많아요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "여기서 쌍화는 밀가루 반죽에 소를 넣어 찐 만두 무리로 보는 견해가 많아요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "원나라와 오가던 고려 후기, 서역 상인들이 개경에 가게를 열고 이런 음식을 팔았으리라 짐작하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "원나라와 오가던 고려 후기, 서역 상인들이 개경에 가게를 열고 이런 음식을 팔았으리라 짐작하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "조선 중기 조리서 음식디미방에도 밀가루를 부풀려 소를 넣고 찌는 상화 만드는 법이 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "조선 중기 조리서 음식디미방에도 밀가루를 부풀려 소를 넣고 찌는 상화 만드는 법이 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "만두가 어디서 시작됐는지는 여러 설이 있어요. 제갈량이 강물에 바쳤다는 전설도 그중 하나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "만두가 어디서 시작됐는지는 여러 설이 있어요. 제갈량이 강물에 바쳤다는 전설도 그중 하나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "먼 나라에서 온 낯선 음식이, 이제는 겨울마다 찾는 우리 음식이 되었네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "먼 나라에서 온 낯선 음식이, 이제는 겨울마다 찾는 우리 음식이 되었네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t0",
+   "text": "오늘 문학늬우스에서 쌍화점 만두 이야기를 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t1",
+   "text": "오늘 문학늬우스에서 쌍화점 만두 이야기를 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
