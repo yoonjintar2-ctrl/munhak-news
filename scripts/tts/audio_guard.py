@@ -78,8 +78,9 @@ def main(mode, D, q, outdir):
     if mode == 'site':
         for sec in ('sentence', 'poem', 'novel', 'writer', 'day'):
             check(sec, os.path.join(outdir, f'{D}-{sec}.mp3'), glob.glob(os.path.join(mn, f'{sec}_*_t0.wav')), ref, 2.0, bad)
-        for k in ('classic', 'modern'):
-            check(k, os.path.join(outdir, f'{D}-{k}.mp3'), glob.glob(os.path.join(sh, f'{k}_*_t0.wav')), ref, 2.0, bad)
+        for k in ('classic', 'modern'):   # 쇼츠 대본이 없는 날은 1분 코너도 mnews 작업에서 만들어짐(12/1) → 거기 원본으로 확인
+            src = glob.glob(os.path.join(sh, f'{k}_*_t0.wav')) or glob.glob(os.path.join(mn, f'{k}_*_t0.wav'))
+            check(k, os.path.join(outdir, f'{D}-{k}.mp3'), src, ref, 2.0, bad)
     else:
         check('food', os.path.join(outdir, f'{D}-food.mp4'), glob.glob(os.path.join(fd, '*_t0.wav')), ref, 3.0, bad)
         for k in ('classic', 'modern'):
