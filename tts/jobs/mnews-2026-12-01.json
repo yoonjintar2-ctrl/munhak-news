@@ -1,0 +1,1792 @@
+{
+ "name": "mnews-2026-12-01",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "sentence_00_t0",
+   "text": "오늘의 문장, 허균의 홍길동전. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_00_t1",
+   "text": "오늘의 문장, 허균의 홍길동전. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t0",
+   "text": "아버지를 아버지라 부르지 못하고, 형을 형이라 부르지 못하니 어찌 사람이라 하겠습니까. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t1",
+   "text": "아버지를 아버지라 부르지 못하고, 형을 형이라 부르지 못하니 어찌 사람이라 하겠습니까. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t0",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t1",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t0",
+   "text": "서자로 태어나 아버지와 형을 제 이름으로 부르지 못하는 설움을 토해 낸 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t1",
+   "text": "서자로 태어나 아버지와 형을 제 이름으로 부르지 못하는 설움을 토해 낸 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t0",
+   "text": "사람을 태어난 자리로 나누는 신분 제도가 가장 가까운 가족 사이까지 갈라놓았음을 보여 주지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t1",
+   "text": "사람을 태어난 자리로 나누는 신분 제도가 가장 가까운 가족 사이까지 갈라놓았음을 보여 주지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t0",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t1",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t0",
+   "text": "달 밝은 가을밤, 잠 못 들던 어린 길동이 뜰에서 칼을 들고 거닐다 아버지 홍 판서와 마주칩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t1",
+   "text": "달 밝은 가을밤, 잠 못 들던 어린 길동이 뜰에서 칼을 들고 거닐다 아버지 홍 판서와 마주칩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t0",
+   "text": "왜 자지 않느냐 묻는 아버지 앞에 엎드려 쏟아 놓는 하소연입니다(경판본을 현대어로 풀어 씀). 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t1",
+   "text": "왜 자지 않느냐 묻는 아버지 앞에 엎드려 쏟아 놓는 하소연입니다(경판본을 현대어로 풀어 씀). 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t0",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t1",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t0",
+   "text": "아버지를 아버지라, 형을 형이라처럼 같은 꼴의 말을 짝지어 되풀이해, 너무나 당연한 일조차 금지된 처지를 또렷하게 세웁니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t1",
+   "text": "아버지를 아버지라, 형을 형이라처럼 같은 꼴의 말을 짝지어 되풀이해, 너무나 당연한 일조차 금지된 처지를 또렷하게 세웁니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t0",
+   "text": "끝의 물음은 대답 대신 세상의 부당함을 되묻게 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t1",
+   "text": "끝의 물음은 대답 대신 세상의 부당함을 되묻게 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t0",
+   "text": "오늘의 시, 토머스 하디의 어둠 속의 지빠귀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t1",
+   "text": "오늘의 시, 토머스 하디의 어둠 속의 지빠귀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t0",
+   "text": "나는 잡목 숲 사립문에 기대어 섰다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t1",
+   "text": "나는 잡목 숲 사립문에 기대어 섰다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t0",
+   "text": "서리가 유령처럼 잿빛이던 때,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t1",
+   "text": "서리가 유령처럼 잿빛이던 때,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t0",
+   "text": "겨울의 찌꺼기가 쓸쓸히 흐려 놓고 있었다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t1",
+   "text": "겨울의 찌꺼기가 쓸쓸히 흐려 놓고 있었다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t0",
+   "text": "기울어 가는 낮의 눈을. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t1",
+   "text": "기울어 가는 낮의 눈을. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t0",
+   "text": "엉킨 덩굴 줄기들이 하늘에 금을 그어. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t1",
+   "text": "엉킨 덩굴 줄기들이 하늘에 금을 그어. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t0",
+   "text": "끊어진 수금의 줄 같았고,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t1",
+   "text": "끊어진 수금의 줄 같았고,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t0",
+   "text": "가까이 서성이던 사람들은 모두. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t1",
+   "text": "가까이 서성이던 사람들은 모두. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t0",
+   "text": "저마다 집 안 난롯불을 찾아가 버렸다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t1",
+   "text": "저마다 집 안 난롯불을 찾아가 버렸다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t0",
+   "text": "땅의 날카로운 윤곽은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t1",
+   "text": "땅의 날카로운 윤곽은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t0",
+   "text": "몸을 뻗고 누운 한 세기의 주검 같았다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t1",
+   "text": "몸을 뻗고 누운 한 세기의 주검 같았다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t0",
+   "text": "흐린 구름 지붕은 그의 무덤,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t1",
+   "text": "흐린 구름 지붕은 그의 무덤,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t0",
+   "text": "바람은 그를 위한 곡소리. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t1",
+   "text": "바람은 그를 위한 곡소리. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t0",
+   "text": "싹 트고 태어나는 오래된 맥박은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t1",
+   "text": "싹 트고 태어나는 오래된 맥박은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t0",
+   "text": "딱딱하게 오그라들어 메말랐고,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t1",
+   "text": "딱딱하게 오그라들어 메말랐고,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t0",
+   "text": "땅 위의 모든 넋이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t1",
+   "text": "땅 위의 모든 넋이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t0",
+   "text": "나처럼 열기를 잃은 듯했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t1",
+   "text": "나처럼 열기를 잃은 듯했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t0",
+   "text": "그때 문득 한 목소리가 솟았다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t1",
+   "text": "그때 문득 한 목소리가 솟았다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t0",
+   "text": "머리 위 앙상한 잔가지 사이에서,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t1",
+   "text": "머리 위 앙상한 잔가지 사이에서,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t0",
+   "text": "끝없는 기쁨을 담아. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t1",
+   "text": "끝없는 기쁨을 담아. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t0",
+   "text": "온 마음으로 부르는 저녁 노래가. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t1",
+   "text": "온 마음으로 부르는 저녁 노래가. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t0",
+   "text": "늙은 지빠귀 한 마리, 연약하고 여위고 작은 것이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t1",
+   "text": "늙은 지빠귀 한 마리, 연약하고 여위고 작은 것이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t0",
+   "text": "돌풍에 깃털이 헝클어진 채. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t1",
+   "text": "돌풍에 깃털이 헝클어진 채. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_23_t0",
+   "text": "그렇게 제 영혼을 내던지기로 한 것이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_23_t1",
+   "text": "그렇게 제 영혼을 내던지기로 한 것이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_24_t0",
+   "text": "짙어 가는 어스름 위로. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_24_t1",
+   "text": "짙어 가는 어스름 위로. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_25_t0",
+   "text": "그토록 황홀한 소리로. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_25_t1",
+   "text": "그토록 황홀한 소리로. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_26_t0",
+   "text": "노래할 까닭이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_26_t1",
+   "text": "노래할 까닭이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_27_t0",
+   "text": "땅 위의 것들 어디에도,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_27_t1",
+   "text": "땅 위의 것들 어디에도,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_28_t0",
+   "text": "멀리에도 가까이에도 적혀 있지 않았기에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_28_t1",
+   "text": "멀리에도 가까이에도 적혀 있지 않았기에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_29_t0",
+   "text": "나는 생각할 수 있었다, 그의 행복한. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_29_t1",
+   "text": "나는 생각할 수 있었다, 그의 행복한. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_30_t0",
+   "text": "저녁 인사 노래 속에 떨리며 흐르는 것은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_30_t1",
+   "text": "저녁 인사 노래 속에 떨리며 흐르는 것은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_31_t0",
+   "text": "그는 알고 나는 모르는. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_31_t1",
+   "text": "그는 알고 나는 모르는. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_32_t0",
+   "text": "어떤 복된 희망이라고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_32_t1",
+   "text": "어떤 복된 희망이라고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_33_t0",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_33_t1",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_34_t0",
+   "text": "천구백 년 십이 월, 한 세기가 저무는 때에 쓴 시입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_34_t1",
+   "text": "천구백 년 십이 월, 한 세기가 저무는 때에 쓴 시입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_35_t0",
+   "text": "앞의 두 연은 얼어붙은 들판을 한 세기의 주검으로 보는 화자의 마음을, 뒤의 두 연은 그 위로 느닷없이 터져 나온 늙은 새의 노래를 그립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_35_t1",
+   "text": "앞의 두 연은 얼어붙은 들판을 한 세기의 주검으로 보는 화자의 마음을, 뒤의 두 연은 그 위로 느닷없이 터져 나온 늙은 새의 노래를 그립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_36_t0",
+   "text": "연마다 긴 행과 짧은 행을 번갈아 두어 걸음처럼 또박또박 읽히지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_36_t1",
+   "text": "연마다 긴 행과 짧은 행을 번갈아 두어 걸음처럼 또박또박 읽히지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_37_t0",
+   "text": "희망을 그는 알고 나는 모르는 것으로 남겨 두는 끝맺음에, 쉽게 위로하지 않는 하디의 정직함이 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_37_t1",
+   "text": "희망을 그는 알고 나는 모르는 것으로 남겨 두는 끝맺음에, 쉽게 위로하지 않는 하디의 정직함이 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t0",
+   "text": "오늘의 소설 구절, 이광수의 무정. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t1",
+   "text": "오늘의 소설 구절, 이광수의 무정. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t0",
+   "text": "어둡던 세상이 평생 어두울 것이 아니요, 무정하던 세상이 평생 무정할 것이 아니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t1",
+   "text": "어둡던 세상이 평생 어두울 것이 아니요, 무정하던 세상이 평생 무정할 것이 아니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t0",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t1",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t0",
+   "text": "소설의 맨 끝 대목입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t1",
+   "text": "소설의 맨 끝 대목입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t0",
+   "text": "유학길에 함께 오른 형식과 선형, 영채와 병욱은 삼랑진에서 큰물을 만나 수재민을 위한 음악회를 엽니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t1",
+   "text": "유학길에 함께 오른 형식과 선형, 영채와 병욱은 삼랑진에서 큰물을 만나 수재민을 위한 음악회를 엽니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t0",
+   "text": "이야기는 그 뒤 몇 해를 건너뛰어, 공부를 마치고 돌아올 그들을 그리며 이 문장으로 끝을 맺지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t1",
+   "text": "이야기는 그 뒤 몇 해를 건너뛰어, 공부를 마치고 돌아올 그들을 그리며 이 문장으로 끝을 맺지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t0",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t1",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t0",
+   "text": "무정은 흔히 한국 최초의 근대 장편소설로 불립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t1",
+   "text": "무정은 흔히 한국 최초의 근대 장편소설로 불립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t0",
+   "text": "옛 약혼자 영채와 부잣집 딸 선형 사이에서 흔들리던 영어 교사 이형식의 이야기가, 끝에서는 배워서 세상을 밝히자는 다짐으로 넓어지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t1",
+   "text": "옛 약혼자 영채와 부잣집 딸 선형 사이에서 흔들리던 영어 교사 이형식의 이야기가, 끝에서는 배워서 세상을 밝히자는 다짐으로 넓어지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t0",
+   "text": "마지막 문장은 ~할 것이 아니요, ~할 것이 아니다를 겹쳐 어둠에서 빛으로 돌아서는 리듬을 만들고, 제목의 무정을 스스로 지웁니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t1",
+   "text": "마지막 문장은 ~할 것이 아니요, ~할 것이 아니다를 겹쳐 어둠에서 빛으로 돌아서는 리듬을 만들고, 제목의 무정을 스스로 지웁니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t0",
+   "text": "작가가 뒷날 친일의 길을 걸었다는 사실도 함께 기억해야 할 작품입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t1",
+   "text": "작가가 뒷날 친일의 길을 걸었다는 사실도 함께 기억해야 할 작품입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t0",
+   "text": "오늘의 문인, 허균. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t1",
+   "text": "오늘의 문인, 허균. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t0",
+   "text": "강릉에서 허엽의 아들로 태어났고, 허난설헌의 동생입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t1",
+   "text": "강릉에서 허엽의 아들로 태어났고, 허난설헌의 동생입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t0",
+   "text": "손곡 이달에게 시를 배웠고 과거에 급제해 벼슬길에 올랐지만, 거침없는 언행으로 여러 번 자리에서 물러났지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t1",
+   "text": "손곡 이달에게 시를 배웠고 과거에 급제해 벼슬길에 올랐지만, 거침없는 언행으로 여러 번 자리에서 물러났지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t0",
+   "text": "누이의 시를 모아 중국 사신에게 보여 세상에 알린 것도 그였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t1",
+   "text": "누이의 시를 모아 중국 사신에게 보여 세상에 알린 것도 그였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_04_t0",
+   "text": "천육백십팔 년 역모 혐의로 처형되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_04_t1",
+   "text": "천육백십팔 년 역모 혐의로 처형되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t0",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t1",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t0",
+   "text": "구백사십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t1",
+   "text": "구백사십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t0",
+   "text": "알렉시아스를 쓴 비잔틴의 공주 안나 콤니니, 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t1",
+   "text": "알렉시아스를 쓴 비잔틴의 공주 안나 콤니니, 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t0",
+   "text": "천팔십삼 년 오늘, 비잔틴 황제 알렉시오스 일세의 맏딸 안나 콤니니가 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t1",
+   "text": "천팔십삼 년 오늘, 비잔틴 황제 알렉시오스 일세의 맏딸 안나 콤니니가 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t0",
+   "text": "뒷날 아버지의 치세를 적은 역사서 알렉시아스를 써, 여성이 쓴 이른 시기의 역사서 저자로 손꼽히지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t1",
+   "text": "뒷날 아버지의 치세를 적은 역사서 알렉시아스를 써, 여성이 쓴 이른 시기의 역사서 저자로 손꼽히지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t0",
+   "text": "삼십구 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t1",
+   "text": "삼십구 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t0",
+   "text": "조반니의 방의 제임스 볼드윈, 프랑스 남부에서 눈을 감다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t1",
+   "text": "조반니의 방의 제임스 볼드윈, 프랑스 남부에서 눈을 감다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t0",
+   "text": "천구백팔십칠 년 오늘, 미국 작가 제임스 볼드윈이 프랑스 생폴드방스의 집에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t1",
+   "text": "천구백팔십칠 년 오늘, 미국 작가 제임스 볼드윈이 프랑스 생폴드방스의 집에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t0",
+   "text": "산에 올라 고하라, 조반니의 방 같은 소설과 날카로운 에세이로 인종과 정체성을 정면으로 썼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t1",
+   "text": "산에 올라 고하라, 조반니의 방 같은 소설과 날카로운 에세이로 인종과 정체성을 정면으로 썼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t0",
+   "text": "일분 고전, 김만중의 구운몽. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t1",
+   "text": "일분 고전, 김만중의 구운몽. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t0",
+   "text": "스승 앞에서 한눈을 판 젊은 스님이, 인간 세상에 다시 태어나 부귀영화를 다 누려 보는 이야기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t1",
+   "text": "스승 앞에서 한눈을 판 젊은 스님이, 인간 세상에 다시 태어나 부귀영화를 다 누려 보는 이야기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t0",
+   "text": "옛날 중국 형산의 연화봉에 육관대사라는 큰스님이 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t1",
+   "text": "옛날 중국 형산의 연화봉에 육관대사라는 큰스님이 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t0",
+   "text": "수백 명의 제자 가운데 가장 총명한 이는 성진이라는 젊은 스님이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t1",
+   "text": "수백 명의 제자 가운데 가장 총명한 이는 성진이라는 젊은 스님이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t0",
+   "text": "어느 날 대사는 성진을 동정호 용왕에게 심부름 보냈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t1",
+   "text": "어느 날 대사는 성진을 동정호 용왕에게 심부름 보냈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t0",
+   "text": "용왕은 성진을 반기며 술을 권했고, 성진은 사양하다 못해 몇 잔을 받아 마셨습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t1",
+   "text": "용왕은 성진을 반기며 술을 권했고, 성진은 사양하다 못해 몇 잔을 받아 마셨습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t0",
+   "text": "얼굴이 달아오른 채 산으로 돌아오던 길, 좁은 돌다리 위에서 성진은 여덟 선녀와 마주쳤습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t1",
+   "text": "얼굴이 달아오른 채 산으로 돌아오던 길, 좁은 돌다리 위에서 성진은 여덟 선녀와 마주쳤습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t0",
+   "text": "위부인의 심부름으로 대사를 찾아왔던 선녀들이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t1",
+   "text": "위부인의 심부름으로 대사를 찾아왔던 선녀들이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t0",
+   "text": "성진은 길을 비켜 달라며 너스레를 떨다가, 복숭아꽃 한 가지를 던져 여덟 개의 구슬로 바꾸어 선녀들에게 건넸습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t1",
+   "text": "성진은 길을 비켜 달라며 너스레를 떨다가, 복숭아꽃 한 가지를 던져 여덟 개의 구슬로 바꾸어 선녀들에게 건넸습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t0",
+   "text": "선녀들은 웃으며 구슬을 받아 들고 하늘로 날아갔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t1",
+   "text": "선녀들은 웃으며 구슬을 받아 들고 하늘로 날아갔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t0",
+   "text": "그날 밤 선방에 앉은 성진은 도무지 마음을 잡을 수 없었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t1",
+   "text": "그날 밤 선방에 앉은 성진은 도무지 마음을 잡을 수 없었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t0",
+   "text": "눈앞에 선녀들의 얼굴이 어른거렸고, 차라리 세상에 나가 벼슬하고 이름을 떨치며 사는 편이 낫지 않을까 하는 생각이 들었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t1",
+   "text": "눈앞에 선녀들의 얼굴이 어른거렸고, 차라리 세상에 나가 벼슬하고 이름을 떨치며 사는 편이 낫지 않을까 하는 생각이 들었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t0",
+   "text": "이를 알아챈 대사는 성진을 크게 꾸짖고 저승으로 보냈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t1",
+   "text": "이를 알아챈 대사는 성진을 크게 꾸짖고 저승으로 보냈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t0",
+   "text": "여덟 선녀도 함께 끌려와, 모두 인간 세상에 다시 태어나게 되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t1",
+   "text": "여덟 선녀도 함께 끌려와, 모두 인간 세상에 다시 태어나게 되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t0",
+   "text": "성진은 회남 땅 양 처사의 아들 양소유로 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t1",
+   "text": "성진은 회남 땅 양 처사의 아들 양소유로 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t0",
+   "text": "열다섯 살에 과거를 보러 길을 떠난 그는, 화음현의 버드나무 아래에서 시를 읊다가 누각 창가의 진채봉과 마음을 나누었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t1",
+   "text": "열다섯 살에 과거를 보러 길을 떠난 그는, 화음현의 버드나무 아래에서 시를 읊다가 누각 창가의 진채봉과 마음을 나누었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t0",
+   "text": "난리 통에 그녀와 헤어진 뒤에는 낙양의 이름난 기생 계섬월을 만났지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t1",
+   "text": "난리 통에 그녀와 헤어진 뒤에는 낙양의 이름난 기생 계섬월을 만났지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t0",
+   "text": "가는 곳마다 아름답고 재주 있는 여인들이 그를 기다리고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t1",
+   "text": "가는 곳마다 아름답고 재주 있는 여인들이 그를 기다리고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t0",
+   "text": "서울에서는 여도사로 꾸며 거문고를 타며 재상의 딸 정경패를 만났고, 과거에 장원으로 급제했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t1",
+   "text": "서울에서는 여도사로 꾸며 거문고를 타며 재상의 딸 정경패를 만났고, 과거에 장원으로 급제했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t0",
+   "text": "이어 전쟁터에 나가 큰 공을 세웠고, 황제의 누이 난양공주와도 혼인하게 되었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t1",
+   "text": "이어 전쟁터에 나가 큰 공을 세웠고, 황제의 누이 난양공주와도 혼인하게 되었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t0",
+   "text": "그렇게 두 아내와 여섯 첩을 거느린 양소유는 마침내 승상의 자리에 올라 세상의 부귀영화를 남김없이 누렸습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t1",
+   "text": "그렇게 두 아내와 여섯 첩을 거느린 양소유는 마침내 승상의 자리에 올라 세상의 부귀영화를 남김없이 누렸습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t0",
+   "text": "세월이 흘러 늙은 양소유는 벼슬을 내려놓고 산속 별궁으로 물러났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t1",
+   "text": "세월이 흘러 늙은 양소유는 벼슬을 내려놓고 산속 별궁으로 물러났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t0",
+   "text": "어느 가을날 그는 여덟 부인과 함께 높은 누대에 올라 술잔을 기울였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t1",
+   "text": "어느 가을날 그는 여덟 부인과 함께 높은 누대에 올라 술잔을 기울였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t0",
+   "text": "멀리 옛 임금들의 무덤이 보였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t1",
+   "text": "멀리 옛 임금들의 무덤이 보였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t0",
+   "text": "양소유는 퉁소를 꺼내 불다가 문득 쓸쓸해졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t1",
+   "text": "양소유는 퉁소를 꺼내 불다가 문득 쓸쓸해졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t0",
+   "text": "저 영웅들도 끝내 흙이 되었는데, 우리 인생도 한바탕 꿈처럼 지나가는 것이 아니겠느냐고 말이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t1",
+   "text": "저 영웅들도 끝내 흙이 되었는데, 우리 인생도 한바탕 꿈처럼 지나가는 것이 아니겠느냐고 말이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t0",
+   "text": "일분 현대문학, 줌파 라히리의 일시적인 문제. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t1",
+   "text": "일분 현대문학, 줌파 라히리의 일시적인 문제. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t0",
+   "text": "날마다 한 시간씩 전기가 끊기는 닷새 동안, 서먹해진 부부가 어둠 속에서 서로에게 비밀을 하나씩 털어놓는 이야기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t1",
+   "text": "날마다 한 시간씩 전기가 끊기는 닷새 동안, 서먹해진 부부가 어둠 속에서 서로에게 비밀을 하나씩 털어놓는 이야기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t0",
+   "text": "보스턴의 한 조용한 동네에 사는 부부 쇼바와 슈쿠마르에게 전력 회사의 안내문이 날아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t1",
+   "text": "보스턴의 한 조용한 동네에 사는 부부 쇼바와 슈쿠마르에게 전력 회사의 안내문이 날아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t0",
+   "text": "눈보라에 끊어진 전선을 고치느라, 닷새 동안 저녁 여덟 시부터 한 시간씩 전기를 끊는다는 내용이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t1",
+   "text": "눈보라에 끊어진 전선을 고치느라, 닷새 동안 저녁 여덟 시부터 한 시간씩 전기를 끊는다는 내용이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t0",
+   "text": "둘 다 인도계인 이 부부는 몇 해 전만 해도 이웃이 부러워할 만큼 다정했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t1",
+   "text": "둘 다 인도계인 이 부부는 몇 해 전만 해도 이웃이 부러워할 만큼 다정했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t0",
+   "text": "그러나 그 안내문을 함께 읽을 무렵, 두 사람은 한집에 사는 낯선 사람처럼 지내고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t1",
+   "text": "그러나 그 안내문을 함께 읽을 무렵, 두 사람은 한집에 사는 낯선 사람처럼 지내고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t0",
+   "text": "부부 사이는 반년 전부터 얼어붙어 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t1",
+   "text": "부부 사이는 반년 전부터 얼어붙어 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t0",
+   "text": "슈쿠마르가 학회에 가 있던 사이, 쇼바가 예정보다 일찍 아기를 낳았는데 아기는 숨을 쉬지 않은 채 태어났던 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t1",
+   "text": "슈쿠마르가 학회에 가 있던 사이, 쇼바가 예정보다 일찍 아기를 낳았는데 아기는 숨을 쉬지 않은 채 태어났던 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t0",
+   "text": "그 뒤로 쇼바는 일에 파묻혀 밤늦게 돌아왔고, 박사 논문을 붙든 슈쿠마르는 집에 틀어박혀 혼자 저녁을 지었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t1",
+   "text": "그 뒤로 쇼바는 일에 파묻혀 밤늦게 돌아왔고, 박사 논문을 붙든 슈쿠마르는 집에 틀어박혀 혼자 저녁을 지었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t0",
+   "text": "예전에 쇼바가 부엌 찬장 가득 채워 두던 식재료는 하나둘 줄어 갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t1",
+   "text": "예전에 쇼바가 부엌 찬장 가득 채워 두던 식재료는 하나둘 줄어 갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t0",
+   "text": "둘은 같은 집에서 서로를 피해 다녔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t1",
+   "text": "둘은 같은 집에서 서로를 피해 다녔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t0",
+   "text": "정전 첫날 밤, 두 사람은 촛불을 켜고 오랜만에 한 식탁에 마주 앉았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t1",
+   "text": "정전 첫날 밤, 두 사람은 촛불을 켜고 오랜만에 한 식탁에 마주 앉았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t0",
+   "text": "쇼바가 어린 시절 인도 외가에서 전기가 나가면 하던 놀이를 꺼냈지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t1",
+   "text": "쇼바가 어린 시절 인도 외가에서 전기가 나가면 하던 놀이를 꺼냈지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t0",
+   "text": "어둠 속에서 서로에게 한 번도 말하지 않은 것을 하나씩 털어놓자는 것이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t1",
+   "text": "어둠 속에서 서로에게 한 번도 말하지 않은 것을 하나씩 털어놓자는 것이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t0",
+   "text": "슈쿠마르는 잠깐 망설이다 고개를 끄덕였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t1",
+   "text": "슈쿠마르는 잠깐 망설이다 고개를 끄덕였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t0",
+   "text": "촛불이 흔들리는 동안, 둘은 반년 만에 처음으로 서로의 목소리에 귀를 기울였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t1",
+   "text": "촛불이 흔들리는 동안, 둘은 반년 만에 처음으로 서로의 목소리에 귀를 기울였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t0",
+   "text": "고백은 작고 우스운 것부터 시작되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t1",
+   "text": "고백은 작고 우스운 것부터 시작되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t0",
+   "text": "쇼바는 처음 그의 집에 갔던 날 그의 주소록을 몰래 펼쳐 자기 이름이 적혀 있는지 보았다고 했고, 슈쿠마르는 첫 데이트 날 웨이터에게 팁 주는 것을 잊어 이튿날 다시 찾아갔다고 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t1",
+   "text": "쇼바는 처음 그의 집에 갔던 날 그의 주소록을 몰래 펼쳐 자기 이름이 적혀 있는지 보았다고 했고, 슈쿠마르는 첫 데이트 날 웨이터에게 팁 주는 것을 잊어 이튿날 다시 찾아갔다고 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t0",
+   "text": "밤마다 고백이 이어지자 두 사람은 저녁 여덟 시를 기다리게 되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t1",
+   "text": "밤마다 고백이 이어지자 두 사람은 저녁 여덟 시를 기다리게 되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t0",
+   "text": "낮 동안 슈쿠마르는 오늘 밤엔 무엇을 털어놓을지 곰곰이 고르곤 했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t1",
+   "text": "낮 동안 슈쿠마르는 오늘 밤엔 무엇을 털어놓을지 곰곰이 고르곤 했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t0",
+   "text": "어둠 속에서는 서로의 얼굴을 보지 않아도 되었기에 말이 쉬웠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t1",
+   "text": "어둠 속에서는 서로의 얼굴을 보지 않아도 되었기에 말이 쉬웠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t0",
+   "text": "나흘째 밤, 이야기를 마친 두 사람은 오랜만에 서로를 끌어안았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t1",
+   "text": "나흘째 밤, 이야기를 마친 두 사람은 오랜만에 서로를 끌어안았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t0",
+   "text": "슈쿠마르는 어쩌면 이 정전이 둘을 다시 이어 주고 있는지도 모른다고 생각했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t1",
+   "text": "슈쿠마르는 어쩌면 이 정전이 둘을 다시 이어 주고 있는지도 모른다고 생각했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t0",
+   "text": "닷새째 저녁, 전력 회사에서 공사가 일찍 끝났다는 소식이 왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t1",
+   "text": "닷새째 저녁, 전력 회사에서 공사가 일찍 끝났다는 소식이 왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t0",
+   "text": "그래도 슈쿠마르는 촛불을 준비했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t1",
+   "text": "그래도 슈쿠마르는 촛불을 준비했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t0",
+   "text": "그런데 쇼바는 촛불을 켜는 대신 전등을 켰습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t1",
+   "text": "그런데 쇼바는 촛불을 켜는 대신 전등을 켰습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t0",
+   "text": "그리고 오늘은 불을 켜 둔 채 할 말이 있다고 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t1",
+   "text": "그리고 오늘은 불을 켜 둔 채 할 말이 있다고 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
