@@ -631,14 +631,5 @@
     "clue": "소설 속 '나'의 단짝"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-11-29-classic.mp3",
-  "day": "audio/2026-11-29-day.mp3",
-  "modern": "audio/2026-11-29-modern.mp3",
-  "novel": "audio/2026-11-29-novel.mp3",
-  "poem": "audio/2026-11-29-poem.mp3",
-  "sentence": "audio/2026-11-29-sentence.mp3",
-  "writer": "audio/2026-11-29-writer.mp3"
  }
 }
