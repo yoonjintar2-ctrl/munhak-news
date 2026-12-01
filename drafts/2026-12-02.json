@@ -1,0 +1,645 @@
+{
+ "date": "2026-12-02",
+ "no": 20,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 둘째 날, 수요일 아침입니다. 독자 신청으로 심훈의 「그날이 오면」 전문을 싣고, 신동엽은 '껍데기는 가라' 외칩니다. 1분 문학은 담장 너머 시 한 수로 시작된 사랑 「이생규장전」과, 기억을 잃어 가는 아내 곁의 남편 이야기 「곰이 산을 넘어오다」예요.",
+ "sentence": {
+  "text": "껍데기는 가라. 사월도 알맹이만 남고 껍데기는 가라.",
+  "speaker": "시의 화자",
+  "work": "껍데기는 가라",
+  "writer": "신동엽",
+  "year": 1967,
+  "origin": "국내",
+  "meaning": "겉만 번지르르한 것, 거짓과 허세는 물러가고 참된 알맹이만 남으라는 외침입니다. 시인은 4·19 혁명의 순수한 뜻만은 끝까지 지켜 내자고 말하지요.",
+  "context": "1967년 『52인 시집』에 실린 시의 첫 연입니다. 4·19의 '사월'에 이어 동학농민운동의 '곰나루'를 불러내고, 끝에서는 한라에서 백두까지 '쇠붙이'도 물러가라고 외칩니다(저작권이 살아 있어 짧게 인용).",
+  "craft": "'껍데기는 가라'를 연마다 되풀이해 구호처럼 몸에 새기게 합니다. 껍데기와 알맹이, 쇠붙이와 흙가슴처럼 단단한 짝말로 무엇을 버리고 무엇을 지킬지 단번에 갈라 보이지요.",
+  "sources": [
+   "https://korean.go.kr/nkview/nknews/200408/73_8.html",
+   "https://www.khan.co.kr/article/201612301957035/amp",
+   "https://pressian.com/pages/articles/45325"
+  ]
+ },
+ "poem": {
+  "title": "그날이 오면",
+  "writer": "심훈",
+  "year": 1930,
+  "origin": "국내",
+  "request": "독자 신청작",
+  "book": "1930년 3월 1일에 지었으나 일제 검열로 생전에 시집으로 묶이지 못했고, 작가가 세상을 떠난 뒤 1949년 유고 시집 『그날이 오면』에 실렸습니다",
+  "public_domain": true,
+  "translator": null,
+  "lines": [
+   "그날이 오면 그날이 오며는",
+   "삼각산(三角山)이 일어나 더덩실 춤이라도 추고",
+   "한강(漢江) 물이 뒤집혀 용솟음칠 그날이,",
+   "이 목숨이 끊기기 전에 와 주기만 할 양이면",
+   "나는 밤하늘에 날으는 까마귀와 같이",
+   "종로(鐘路)의 인경(人磬)을 머리로 들이받아 울리오리다.",
+   "두개골(頭蓋骨)은 깨어져 산산(散散) 조각이 나도",
+   "기뻐서 죽사오매 오히려 무슨 한(恨)이 남으오리까.",
+   "",
+   "그날이 와서 오오 그날이 와서",
+   "육조(六曹) 앞 넓은 길을 울며 뛰며 뒹굴어도",
+   "그래도 넘치는 기쁨에 가슴이 미어질 듯하거든",
+   "드는 칼로 이 몸의 가죽이라도 벗겨서",
+   "커다란 북을 만들어 들쳐 메고는",
+   "여러분의 행렬(行列)에 앞장을 서오리다.",
+   "우렁찬 그 소리를 한 번이라도 듣기만 하면",
+   "그 자리에 거꾸러져도 눈을 감겠소이다."
+  ],
+  "img": "img/2026-12-02-poem.jpg",
+  "video": "img/2026-12-02-poem.mp4",
+  "alt": "새벽빛이 드는 1930년대 종로 큰길, 두루마기 차림의 청년이 커다란 북을 등에 메고 앞장서 걷고, 저고리·치마 차림의 여인과 학생모를 쓴 소년이 두 팔을 번쩍 들어 환호한다. 뒤로 종각의 큰 종과 멀리 세 봉우리 산이 보이고, 까마귀가 날고 종이 흔들린다",
+  "ai": "Dawn on a wide 1930s Seoul street: a young Korean man in a long white durumagi coat carries a large barrel drum on his back and leads the way, a woman in hanbok (short jeogori jacket and long full chima skirt, no sash) and a boy in a student cap raise both arms in joy. A bell pavilion with a big bronze bell behind, three-peaked mountain in the distance, crows flying.",
+  "analysis": "3·1운동 11주년 되는 날 쓴 시입니다. '그날', 곧 광복의 날이 오면 삼각산이 춤추고 한강이 용솟음친다는 커다란 심상으로 열어, 종로의 인경(큰 종)을 머리로 들이받고 제 가죽으로 북을 만들겠다는 섬뜩할 만큼 뜨거운 다짐으로 치닫습니다. '그날이 오면'과 '그날이 와서'로 두 연이 짝을 이루며 기다림이 기쁨의 행진으로 바뀌지요. '~오리다', '~소이다' 같은 공손한 끝말이 오히려 결의를 무겁게 합니다.",
+  "oneline": "기다리는 마음이 이토록 뜨거워서, 백 년 가까이 지난 지금도 손이 데일 것 같습니다.",
+  "sources": [
+   "https://ko.wikisource.org/wiki/%EA%B7%B8%EB%82%A0%EC%9D%B4_%EC%98%A4%EB%A9%B4/%EB%82%98%EC%9D%98_%EA%B0%95%EC%82%B0%EC%9D%B4%EC%97%AC",
+   "https://www.seouland.com/arti/culture/culture_general/987.html",
+   "https://www.wikitree.co.kr/articles/1151766",
+   "https://m.news.nate.com/view/20260811n25953"
+  ]
+ },
+ "novel": {
+  "title": "소설가 구보씨의 일일",
+  "writer": "박태원",
+  "year": 1934,
+  "origin": "국내",
+  "where": "1934년 『조선중앙일보』에 연재한 중편소설",
+  "quote": "어머니는 아들이 제 방에서 나와 마루 끝에 놓인 구두를 신고,",
+  "translator": null,
+  "img": "img/2026-12-02-novel.jpg",
+  "video": "img/2026-12-02-novel.mp4",
+  "alt": "1930년대 경성의 기와집 마당, 양복에 중절모를 쓴 청년이 단장을 들고 대문 쪽으로 걸어 나가고, 마루 끝에 선 저고리·치마 차림의 어머니가 손을 들어 무언가 묻는다. 빨랫줄의 옷과 감나무 잎, 장독대가 보인다",
+  "ai": "Two people in a 1930s Korean tiled-roof house courtyard: a young man in a Western suit and fedora holds a walking cane and walks toward the wooden gate without looking back, his mother in hanbok (short jeogori jacket and long full chima skirt, no sash) stands on the wooden veranda raising one hand. Laundry line, persimmon tree, earthenware jars.",
+  "context": "소설의 첫 문장입니다(저작권이 살아 있어 앞부분만 짧게). 직업도 아내도 없는 젊은 소설가 구보는 오늘도 단장을 들고 집을 나서고, 어머니는 그 뒷모습을 보며 아들의 끼니와 장가를 걱정하지요. 구보는 한낮부터 이튿날 새벽까지 다방과 전차, 경성역을 떠돌게 됩니다.",
+  "analysis": "주인공이 아니라 어머니의 눈으로 시작하는 첫 문장이 묘합니다. 쉼표로 길게 이어지는 문장은 구보의 느릿한 걸음과 끝없는 생각을 닮았지요. 큰 사건 없이 도시를 떠도는 하루를 따라가며 그때그때 떠오르는 기억과 관찰을 그대로 적는 방식으로, 1930년대 경성 모더니즘 소설을 대표하는 작품이 되었습니다.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0030129",
+   "https://sgsg.hankyung.com/article/2008101362651",
+   "https://www.seoul.co.kr/news/2020/07/06/20200706022001"
+  ]
+ },
+ "writer": {
+  "name": "심훈",
+  "life": "1901–1936",
+  "bio": "지금의 서울 흑석동에서 태어났습니다. 경성제일고보 학생으로 3·1운동에 나섰다가 옥살이를 했고, 중국을 거쳐 돌아와 신문기자로 일하며 영화 「먼동이 틀 때」를 만들었지요. 충남 당진에 내려가 쓴 『상록수』가 1935년 동아일보 현상 공모에 당선되었으나, 이듬해 장티푸스로 세상을 떠났습니다.",
+  "works": [
+   "상록수",
+   "그날이 오면",
+   "직녀성"
+  ],
+  "link": "오늘의 시 「그날이 오면」을 썼습니다. 생전에 펴내려던 시집은 검열에 막혔고, 원고는 그가 떠난 뒤에야 책이 되었지요.",
+  "img": "img/2026-12-02-writer.png",
+  "alt": "얼굴 세부 없이 그린, 양복 차림의 청년이 원고 뭉치를 들고 창가에 선 실루엣 펜화",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0033979",
+   "https://library.ltikorea.or.kr/node/208",
+   "https://www.Wikipedia.org/wiki/Sim_Hun"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "심훈의 시집 『그날이 오면』은 작가가 살아 있을 때 나왔다.",
+   "a": "X",
+   "why": "생전에 펴내려 했지만 검열에 막혔고, 그가 세상을 떠난 뒤인 1949년에야 유고 시집으로 나왔습니다."
+  },
+  {
+   "q": "「이생규장전」은 김시습의 『금오신화』에 실린 작품이다.",
+   "a": "O",
+   "why": "『금오신화』에 전하는 다섯 편 가운데 하나로, 산 사람과 죽은 이의 사랑을 그렸지요."
+  },
+  {
+   "q": "「바베트의 만찬」을 쓴 카렌 블릭센은 『아웃 오브 아프리카』의 작가이기도 하다.",
+   "a": "O",
+   "why": "케냐 농장 시절을 돌아본 『아웃 오브 아프리카』(1937)를 쓴 바로 그 작가입니다. 이자크 디네센이라는 필명으로도 썼지요."
+  }
+ ],
+ "trivia_sources": [
+  "https://encykorea.aks.ac.kr/Article/E0033979",
+  "https://encykorea.aks.ac.kr/Article/E0044643",
+  "https://www.britannica.com/topic/Babettes-Feast-by-Dinesen"
+ ],
+ "calendar": "1963년 12월 2일 — 『벨 칸토』의 미국 작가 앤 패칫, 로스앤젤레스에서 태어나다",
+ "calendar_sources": [
+  "https://www.britannica.com/biography/Ann-Patchett",
+  "https://en.wikipedia.org/wiki/Ann_Patchett"
+ ],
+ "onthisday": [
+  {
+   "year": "1985",
+   "title": "「높은 창」의 시인 필립 라킨, 헐에서 눈을 감다",
+   "body": "1985년 오늘, 영국 시인 필립 라킨이 세상을 떠났습니다. 30년 가까이 헐 대학 도서관장으로 일하며 『성령강림절 결혼식』, 『높은 창』 같은 시집을 냈고, 계관시인 자리를 사양한 일로도 알려졌지요.",
+   "sources": [
+    "https://www.britannica.com/biography/Philip-Larkin",
+    "https://poets.org/node/45717"
+   ]
+  },
+  {
+   "year": "1958",
+   "title": "『바르도의 링컨』의 조지 손더스, 태어나다",
+   "body": "1958년 오늘, 미국 소설가 조지 손더스가 텍사스 애머릴로에서 태어났습니다. 짧고 기묘한 단편들로 이름을 알렸고, 첫 장편 『바르도의 링컨』으로 2017년 부커상을 받았지요.",
+   "sources": [
+    "https://www.britannica.com/biography/George-Saunders",
+    "https://en.wikipedia.org/wiki/George_Saunders"
+   ]
+  }
+ ],
+ "classic": {
+  "title": "이생규장전",
+  "title_hanja": "李生窺墻傳",
+  "writer": "김시습",
+  "year": "15세기",
+  "origin": "국내",
+  "where": "한문 단편소설. 『금오신화』에 실린 다섯 편 가운데 하나로, 김시습이 경주 금오산에 머물며 지은 것으로 전함",
+  "oneline": "담장 너머로 시 한 수를 던진 선비와, 죽어서도 그를 찾아온 아내의 사랑 이야기.",
+  "img": "img/2026-12-02-classic.jpg",
+  "video": "img/2026-12-02-classic.mp4",
+  "alt": "봄날 기와 담장 밖, 도포에 유건을 쓴 젊은 선비가 담 너머를 엿보고, 담 안 꽃나무 사이 누각에서 저고리·치마 차림의 처녀가 수놓던 손을 멈추고 고개를 든다. 꽃잎이 날리고 버들가지가 흔들린다",
+  "ai": "Two people separated by a low Korean tiled-roof stone wall in spring: a young scholar in a white robe and black scholar's cap peeks over the wall, inside the garden a young woman in hanbok (short jeogori jacket and long full chima skirt, no sash) sits in a small pavilion with embroidery, looking up. Blossoming trees, falling petals, willow.",
+  "story": [
+   "고려 말, 송도에 이생이라는 젊은 선비가 살았습니다. 열여덟 살, 생김새가 훤하고 재주가 뛰어난 그는 날마다 국학에 글을 배우러 다녔지요. 가는 길에는 선죽리의 이름난 집안 최씨 댁이 있었습니다. 높은 담장 너머로는 늘 꽃나무가 늘어진 아름다운 뜰이 보였어요. 제목의 '규장(窺墻)'이 바로 '담장 안을 엿본다'는 뜻이랍니다.",
+   "어느 날 이생이 담장 아래서 쉬다가 안을 엿보았습니다. 꽃 사이 누각에서 한 처녀가 수를 놓다 말고 시를 읊고 있었지요. 최씨 댁 딸, 최랑이었습니다. 마음을 빼앗긴 이생은 시를 지어 담장 너머로 던졌습니다. 얼마 뒤 처녀의 답장이 날아왔어요. 날이 저물면 만나자는 말이었습니다. 담 하나를 사이에 두고, 종이 한 장이 두 사람의 운명을 바꿔 놓은 셈이지요.",
+   "그날 밤 이생은 담을 넘었습니다. 두 사람은 뜰의 작은 누각에서 시를 주고받으며 사랑을 맹세했고, 그 뒤로도 이생은 밤마다 담을 넘었지요. 그러나 비밀은 오래가지 않았습니다. 아들이 밤마다 집을 비우는 것을 안 이생의 아버지는 크게 꾸짖고, 그를 멀리 영남의 농장으로 보내 버렸습니다.",
+   "이생이 아무 말 없이 사라지자 최랑은 그리움에 앓아누웠습니다. 걱정하던 부모가 딸의 방에서 이생과 주고받은 시를 찾아냈지요. 딸의 마음을 안 최씨 부부는 중매를 넣었지만, 이생의 아버지는 두 집안의 형편이 다르다며 처음엔 거절했습니다. 몇 번을 거듭 청한 끝에야 혼인이 이루어졌어요. 담장을 몰래 넘던 사랑이 마침내 대문으로 들어선 것입니다.",
+   "다시 만난 두 사람은 부부가 되어 서로를 아끼며 살았습니다. 이생은 과거에도 급제했지요. 그런데 신축년, 홍건적이 송도로 쳐들어왔습니다. 집안 사람들은 뿔뿔이 흩어졌고, 최랑은 도적에게 붙잡혀 끝까지 몸을 지키려다 목숨을 잃었습니다. 이생은 겨우 몸을 숨겨 살아남았어요.",
+   "난리가 끝나고 이생이 옛집으로 돌아왔을 때, 집은 잿더미가 되어 있었습니다. 이생이 홀로 무너진 누각에 기대 한숨짓던 밤, 멀리서 발소리가 들려왔지요. 다가온 사람은 바로 최랑이었습니다. 이생은 아내가 이미 이 세상 사람이 아님을 알면서도, 그 손을 차마 놓을 수 없었습니다. 그리움이 죽음의 경계마저 넘어 버린 밤이었지요."
+  ],
+  "ending": "두 사람은 몇 해를 다시 함께 살았습니다. 최랑이 일러 준 곳에서 부모의 유골을 찾아 장사 지내고, 이생은 벼슬도 마다한 채 아내 곁만 지켰지요. 어느 날 최랑은 저승에서 허락한 때가 다 되었다며 눈물로 작별하고 사라졌습니다. 이생은 아내의 뼈를 거두어 묻어 주고, 그리움에 병들어 몇 달 뒤 세상을 떠났습니다.",
+  "why": "죽음조차 갈라놓지 못한 사랑을 전란의 상처 위에 그린, 우리 소설사의 첫머리에 놓이는 작품입니다. 담 너머로 오간 시 한 수가 이야기를 여는 것도 아름답지요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0044643",
+   "https://ko.wikisource.org/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90:Hojelei/%EA%B8%88%EC%98%A4%EC%8B%A0%ED%99%94/%EC%9D%B4%EC%83%9D%EA%B7%9C%EC%9E%A5%EC%A0%84",
+   "https://itwiki.kr/w/%EA%B8%88%EC%98%A4%EC%8B%A0%ED%99%94"
+  ],
+  "scenes": [
+   {
+    "after": 2,
+    "img": "img/2026-12-02-classic-s1.jpg",
+    "video": "img/2026-12-02-classic-s1.mp4",
+    "alt": "달밤 꽃나무 뜰의 작은 누각, 도포 차림 선비와 저고리·치마 차림 처녀가 마주 앉아 종이에 쓴 시를 주고받는다. 등롱이 흔들리고 꽃잎이 진다",
+    "ai": "Two people at night in a small Korean garden pavilion under a full moon: a young scholar in a white robe hands a folded poem to a young woman in hanbok (short jeogori jacket and long full chima skirt, no sash), both smiling shyly. Paper lantern, blossoming tree, petals."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-02-classic-s2.jpg",
+    "video": "img/2026-12-02-classic-s2.mp4",
+    "alt": "방 안, 이불 위에 힘없이 누운 처녀 곁에서 어머니가 시가 적힌 종이 뭉치를 들어 보이고, 갓 쓴 아버지가 놀라 들여다본다. 문풍지와 촛불이 흔들린다",
+    "ai": "Inside a Joseon-era Korean room: a pale young woman lies ill on a floor mattress, her mother in hanbok holds up a bundle of poem papers, her father in a black gat hat leans in surprised. Candle, paper sliding door."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-02-classic-s3.jpg",
+    "video": "img/2026-12-02-classic-s3.mp4",
+    "alt": "달빛 아래 반쯤 무너진 누각과 불탄 기둥 사이, 홀로 앉은 선비에게 소복 차림의 여인이 다가와 손을 내민다. 마른 풀과 옅은 안개가 흔들린다",
+    "ai": "Two people under moonlight among the ruins of a burned Korean house: a grieving young scholar sits alone by a broken pavilion, a woman in a pale white hanbok (short jeogori jacket and long full chima skirt, no sash) approaches and reaches out her hand. Mist, dry grass."
+   }
+  ]
+ },
+ "modern": {
+  "title": "곰이 산을 넘어오다",
+  "title_orig": "The Bear Came Over the Mountain",
+  "writer": "앨리스 먼로",
+  "year": 1999,
+  "origin": "국외",
+  "where": "단편소설, 1999년 12월 『뉴요커』 발표. 소설집 『미움, 우정, 구애, 사랑, 결혼』(2001)에 실림",
+  "oneline": "요양원에서 다른 남자를 아끼게 된 아내를 위해, 남편이 그 남자를 되찾아 오려 애쓰는 이야기.",
+  "img": "img/2026-12-02-modern.jpg",
+  "video": "img/2026-12-02-modern.mp4",
+  "alt": "요양원 휴게실, 카드 탁자에 앉은 휠체어의 노신사 곁에서 흰머리 여인이 카드를 짚어 주고, 그 뒤에서 외투 차림 노신사가 꽃다발을 든 채 멈춰 서 있다. 창밖 눈발과 화분 잎이 흔들린다",
+  "ai": "Three elderly people in a bright nursing home lounge in winter: a white-haired woman in a cardigan leans close to a man in a wheelchair at a card table, helping him with his cards; behind them a tall older man in a winter coat stands still holding a bouquet of flowers. Snow outside the window.",
+  "story": [
+   "캐나다 온타리오의 작은 도시. 은퇴한 대학교수 그랜트와 아내 피오나는 반세기 가까이 함께 살았습니다. 피오나는 언제나 가볍고 엉뚱한 사람이었지요. 젊은 날 청혼도 그녀가 먼저, 반쯤 장난처럼 했습니다. 결혼하면 재미있지 않겠느냐고요.",
+   "일흔 무렵부터 피오나의 기억이 조금씩 새기 시작했습니다. 하던 말을 잊고, 익숙한 길에서 길을 잃기도 했지요. 결국 피오나는 요양원 메도레이크에 들어가기로 합니다. 정작 담담한 쪽은 피오나였고, 마음이 무너지는 쪽은 그랜트였습니다.",
+   "요양원에는 규칙이 있었습니다. 새로 온 사람이 적응하도록 첫 한 달은 가족이 찾아올 수 없다는 것이었지요. 한 달 뒤 꽃을 들고 간 그랜트는 낯선 광경을 봅니다. 피오나가 휠체어를 탄 남자 오브리 곁에 꼭 붙어 앉아 카드놀이를 거들고 있었던 거예요. 그녀는 그랜트를 친절하지만 낯선 손님처럼 대했습니다. 정말로 그를 잊은 것인지, 잊은 척 놀이를 하는 것인지 그랜트는 알 수 없었지요.",
+   "그랜트는 날마다 요양원을 찾았습니다. 피오나와 오브리는 늘 함께였고, 그랜트는 그 곁을 맴도는 구경꾼이 되었지요. 그는 지난날을 떠올립니다. 교수 시절 그는 젊은 여학생들과 여러 번 바람을 피웠고, 피오나는 그 시절을 묵묵히 지나왔습니다. 이제는 그가 밀려나 지켜보는 쪽이 된 것이지요.",
+   "그러던 어느 날 오브리의 아내 매리언이 남편을 집으로 데려가 버립니다. 요양원은 매리언이 집을 비운 동안 잠시 맡긴 곳이었거든요. 오브리가 떠나자 피오나는 눈에 띄게 시들어 갔습니다. 밥을 거르고 눈물만 흘리다 기운을 잃어, 더 아픈 사람들이 머무는 위층으로 옮겨질 처지가 되었지요. 그랜트는 아내가 다른 남자를 그리워하며 시드는 모습을 그저 지켜볼 수밖에 없었습니다.",
+   "그랜트는 아내를 위해 이상한 결심을 합니다. 오브리의 집을 찾아가, 남편을 요양원에 다시 데려와 달라고 매리언에게 부탁하기로요. 빈틈없고 현실적인 매리언은 단칼에 거절합니다. 돈이 너무 든다고요. 그런데 그날 밤, 매리언에게서 전화가 걸려 옵니다. 주말 댄스 모임에 함께 가지 않겠느냐는 전화였습니다. 아내의 행복을 위해 아내가 아끼는 남자를 데려오려는 남편, 이상하고도 쓸쓸한 거래가 시작되려 하고 있었지요."
+  ],
+  "ending": "얼마 뒤 그랜트는 오브리가 다시 올 거라는 소식을 품고 피오나를 찾아갑니다. 그런데 그날 피오나는 그를 똑바로 알아봅니다. 당신은 그냥 떠나 버릴 수도 있었는데 나를 버리지 않았다고 말하며 그를 끌어안지요. 그랜트는 아내를 안은 채, 하려던 말을 잠시 접어 둡니다. 그 순간만큼은 두 사람이 오래전 그 젊은 부부 같았습니다.",
+  "why": "기억을 잃어 가는 아내 곁에서 남편이 뒤늦게 사랑을 배우는 이야기입니다. 영화 「어웨이 프롬 허」(2006)의 원작이며, 먼로는 2013년 노벨문학상을 받았지요.",
+  "sources": [
+   "https://www.ebsco.com/research-starters/literature-and-writing/bear-came-over-mountain-alice-munro",
+   "https://www.litcharts.com/lit/the-bear-came-over-the-mountain/summary",
+   "https://mookseandgripes.com/reviews/2013/10/14/alice-munro-the-bear-came-over-the-mountain/",
+   "https://www.nybooks.com/articles/2002/01/17/artship/"
+  ],
+  "scenes": [
+   {
+    "after": 0,
+    "img": "img/2026-12-02-modern-s1.jpg",
+    "video": "img/2026-12-02-modern-s1.mp4",
+    "alt": "눈 덮인 시골 들판 길, 털모자와 긴 외투 차림의 노부부가 나란히 걷다 여인이 장난스럽게 남편을 돌아보며 손짓한다. 자작나무 가지와 눈발이 흔들린다",
+    "ai": "Two people walking side by side on a snowy country path in Ontario: an elderly woman in a knit hat and long coat turns playfully to her husband in a parka, gesturing as she talks. Birch trees, falling snow, a wooden fence."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-02-modern-s2.jpg",
+    "video": "img/2026-12-02-modern-s2.mp4",
+    "alt": "요양원 창가 의자에 흰머리 여인이 홀로 앉아 손수건으로 눈가를 누르고, 빈 휠체어가 곁에 놓여 있다. 창밖 눈발과 커튼이 흔들린다",
+    "ai": "An elderly white-haired woman sits alone by a nursing home window, pressing a handkerchief to her eyes, an empty wheelchair beside her. Snow falling outside, curtains moving."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-02-modern-s3.jpg",
+    "video": "img/2026-12-02-modern-s3.mp4",
+    "alt": "작은 주택 부엌, 앞치마 차림의 단발 여인이 팔짱을 끼고 서서 고개를 젓고, 맞은편 외투 차림 노신사가 모자를 손에 쥐고 무언가 부탁한다. 주전자 김과 시계 추가 흔들린다",
+    "ai": "Two people in a small suburban kitchen: a practical middle-aged woman with short hair in an apron stands with arms crossed shaking her head, an older man in a winter coat holds his hat in both hands, asking a favor. Kettle steaming, wall clock."
+   }
+  ]
+ },
+ "man": {
+  "kind": "운동선수",
+  "name": "아베베 비킬라",
+  "sub": "마라톤 · 에티오피아 · 1932–1973 · 올림픽 마라톤 첫 2연패",
+  "img": "img/2026-12-02-man.jpg",
+  "video": "img/2026-12-02-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "밤의 로마, 횃불이 늘어선 돌길을 맨발의 마라톤 선수가 카메라 쪽으로 달려오고, 길가 관중이 손을 흔든다. 뒤로 커다란 개선문 아치가 보이고 횃불 불꽃이 흔들린다(실제 인물 아님)",
+  "ai": "A barefoot marathon runner in a dark singlet and shorts runs toward the viewer at night on an ancient Roman stone road lined with torches, spectators waving behind barriers, a large triumphal arch in the background. Seen from a distance, no facial detail.",
+  "bio": "에티오피아 시골에서 태어나 황제 근위대 병사로 일하며 달리기를 시작했습니다. 1960년 로마 올림픽 마라톤에 맨발로 나서 우승해 세계를 놀라게 했고, 4년 뒤 도쿄에서는 맹장 수술을 받은 지 몇 주 만에 다시 금메달을 땄지요. 사고로 몸이 마비된 뒤에도 운동을 놓지 않았습니다.",
+  "feats": [
+   {
+    "when": "1960.9.10 로마",
+    "text": "맨발로 42.195km를 달려 2시간 15분 16초, 당시 세계 최고 기록으로 우승했습니다. 아프리카 흑인 선수의 첫 올림픽 금메달로 꼽히지요."
+   },
+   {
+    "when": "1964.10.21 도쿄",
+    "text": "이번엔 신발을 신고 2시간 12분 11초 세계 최고 기록으로 우승, 올림픽 마라톤 첫 2연패를 이뤘습니다."
+   },
+   {
+    "when": "1969~1970",
+    "text": "자동차 사고로 하반신이 마비되었지만, 이듬해 영국 스토크맨더빌 장애인 경기대회에 양궁 선수로 나섰습니다."
+   },
+   {
+    "when": "1973.10.25",
+    "text": "마흔한 살에 뇌출혈로 세상을 떠났습니다. 고국 에티오피아는 그를 국민 영웅으로 기립니다."
+   }
+  ],
+  "sources": [
+   "https://www.britannica.com/biography/Abebe-Bikila",
+   "https://worldathletics.org/competitions/heritage/news/abebe-bikila-1960-olympic-marathon-victory",
+   "https://olympics.com/en/athletes/abebe-bikila",
+   "https://en.wikipedia.org/wiki/Abebe_Bikila"
+  ]
+ },
+ "food": {
+  "name": "메추라기 석관 요리",
+  "hanja": "Cailles en Sarcophage",
+  "work": "바베트의 만찬",
+  "writer": "카렌 블릭센",
+  "year": "1958",
+  "where": "19세기 후반 노르웨이 바닷가 마을 베를레보그",
+  "img": "img/2026-12-02-food.jpg",
+  "video": "img/2026-12-02-food.mp4",
+  "alt": "촛불이 켜진 흰 식탁보 위, 바삭한 페이스트리 그릇 안에 통메추라기가 눕혀진 접시와 포도주잔·은촛대가 놓여 있다. 창밖으로 눈 덮인 바닷가 마을이 보이고 촛불과 김이 흔들린다",
+  "ai": "A candlelit dinner table with a white tablecloth in a 19th-century Norwegian parlor: a plate with a golden flaky puff pastry shell holding a whole roasted quail glazed with dark sauce, crystal wine glasses, silver candlesticks. Window to a snowy fishing village at night.",
+  "quote": "메추라기 석관 요리(Cailles en Sarcophage)",
+  "quote_by": "「바베트의 만찬」, 만찬에 온 장군이 오래전 파리에서 맛본 요리를 알아보는 대목",
+  "body": [
+   "카렌 블릭센의 「바베트의 만찬」에서, 노르웨이 바닷가 마을의 경건한 두 자매 집에는 파리에서 피난 온 바베트가 일합니다. 열두 해 동안 말린 대구와 빵 수프 같은 소박한 음식만 끓이던 그는 복권으로 1만 프랑을 얻자, 그 돈을 모두 들여 세상을 떠난 목사의 탄생 100주년 만찬을 차리지요. 그날 상에 오른 요리 가운데 하나가 메추라기 석관 요리였습니다.",
+   "'사르코파주'는 돌로 만든 관이라는 뜻입니다. 바삭하게 구운 페이스트리 그릇을 관처럼 삼아 그 안에 메추라기를 눕히고 진한 소스를 끼얹는 요리지요. 1987년 덴마크 영화에서는 푸아그라와 송로버섯을 채운 메추라기로 재현되어, 19세기 파리 고급 요리의 화려함을 한 접시에 담았습니다.",
+   "영화가 아카데미 외국어영화상을 받은 뒤, 세계 곳곳의 요리사와 독자들이 이 요리를 다시 만들어 보곤 했습니다. 소설 속 장군은 이 요리를 파리의 이름난 식당 '카페 앙글레'에서 맛본 적이 있다고 떠올리지요. 그 식당의 요리사가 바로 바베트였습니다.",
+   "맛을 죄처럼 여기던 마을 사람들은 음식 이야기는 한마디도 하지 않기로 다짐하고 식탁에 앉았지만, 만찬이 끝날 무렵 오랜 앙금을 풀고 서로 손을 맞잡습니다. 돈을 다 써 버린 바베트는 예술가는 결코 가난하지 않다고 말하지요. 한 끼의 식사가 한 사람의 예술이 되는 순간입니다."
+  ],
+  "try": "오늘 한술 — 저녁 한 끼만은 좋아하는 사람을 위해 천천히 차려 보세요.",
+  "sources": [
+   "https://www.britannica.com/topic/Babettes-Feast-by-Dinesen",
+   "https://www.slate.com/articles/life/food/2013/07/cailles_en_sarcophage_babette_s_feast_s_richest_most_expensive_dish_made.html",
+   "https://www.criterion.com/current/posts/2842-babettes-feast-mercy-and-truth-have-met-together",
+   "https://public.wsu.edu/~delahoyd/food/babette.html"
+  ],
+  "short": {
+   "hook": "카렌 블릭센의 「바베트의 만찬」, 복권으로 받은 1만 프랑을 한 끼에 다 쓴 요리사가 있어요.",
+   "lines": [
+    "노르웨이 바닷가 마을, 경건한 두 자매 집에서 열두 해 동안 소박한 수프만 끓이던 하녀 바베트.",
+    "복권에 당첨되자 그녀는 그 돈을 모두 들여 프랑스식 만찬을 차립니다.",
+    "그 상에 오른 요리가 메추라기 석관 요리, 바삭한 페이스트리 그릇을 관처럼 삼아 메추라기를 눕힌 요리예요.",
+    "손님으로 온 장군은 파리의 이름난 식당에서 먹던 바로 그 맛을 알아보지요.",
+    "그 식당의 요리사가 바로 바베트였습니다."
+   ],
+   "outro": "오늘 문학늬우스에서 바베트의 만찬 이야기를 더 만나 보세요.",
+   "thumb": [
+    "1만 프랑을",
+    "한 끼에 쓴 요리사"
+   ],
+   "title": "「바베트의 만찬」 메추라기 석관 요리, 복권 1만 프랑을 한 끼에 쓴 요리사 | 문학 한술 #바베트의만찬 #카렌블릭센 #소설속음식 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "산모퉁이를 돌아 논가 외딴 우물을 홀로 찾아가선 / 가만히 들여다봅니다.",
+   "writer": "윤동주",
+   "work": "자화상",
+   "year": 1939,
+   "note": "바쁜 날일수록 잠깐 혼자가 되어 내 마음을 들여다보세요. 생각보다 맑게 비칠 거예요.",
+   "sources": [
+    "https://www.korean.go.kr/nkview/nklife/1998_3/8-11.html"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "내해 좋다 하고 남 싫은 일 하지 말며 / 남이 한다 하고 의 아니면 좇지 마라 / 우리는 천성을 지키어 생긴 대로 하리라",
+   "writer": "변계량",
+   "work": "내해 좋다 하고(시조)",
+   "year": "15세기 초",
+   "note": "남 따라 하기보다 나답게 가는 길이 오래 갑니다. 오늘은 내 속도를 믿어 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%EA%B8%80%EB%A1%9C%EB%B2%8C_%EC%84%B8%EA%B3%84_%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84/%EC%96%B8%EC%96%B4I%C2%B7%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%95%99%C2%B7%EB%85%BC%EC%88%A0/%EA%B3%A0%EB%A0%A4-%EC%A1%B0%EC%84%A0%EC%9D%98_%EB%AC%B8%ED%95%99/%EC%A1%B0%EC%84%A0_%EC%A0%84%EA%B8%B0_%EB%AC%B8%ED%95%99/%EA%B0%80%EC%82%AC_%EB%AC%B8%ED%95%99"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "범",
+   "text": "천 리 끝까지 바라보고 싶어 / 다시 한 층 누각을 오른다",
+   "orig": "欲窮千里目 / 更上一層樓",
+   "translator": "금로동 옮김",
+   "writer": "왕지환",
+   "work": "등관작루(登鸛雀樓)",
+   "year": "8세기",
+   "note": "조금만 더 올라가면 보이는 풍경이 달라져요. 오늘 한 계단만 더 디뎌 보세요.",
+   "sources": [
+    "https://chinesenotes.com/poem_tower.html",
+    "https://eastasiastudent.net/china/classical/wang-zhihuan-stork-tower/"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "홍진에 묻힌 분네 이내 생애 어떠한고",
+   "writer": "정극인",
+   "work": "상춘곡(賞春曲)",
+   "year": "15세기",
+   "note": "먼지 낀 하루에도 내 삶을 한 번 돌아볼 틈은 있어요. 오늘은 잠깐 창밖 하늘을 보세요.",
+   "sources": [
+    "https://www.jjan.kr/article/20190612678087",
+    "https://sgsg.hankyung.com/article/2018060815781"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "그러나 위험이 있는 곳에 / 구원하는 것도 자란다.",
+   "orig": "Wo aber Gefahr ist, wächst / Das Rettende auch.",
+   "translator": "금로동 옮김",
+   "writer": "프리드리히 횔덜린",
+   "work": "파트모스(Patmos)",
+   "year": 1803,
+   "note": "어려운 일 곁에는 늘 그걸 넘을 실마리도 함께 자라요. 오늘은 그 실마리를 찾아보세요.",
+   "sources": [
+    "https://www.poemhunter.com/poem/patmos",
+    "https://www.evangelisch.de/blogs/spiritus/171618/22-06-2020"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "봄 가을 없이 밤마다 돋는 달도 / '예전엔 미처 몰랐어요.'",
+   "writer": "김소월",
+   "work": "예전엔 미처 몰랐어요",
+   "year": 1925,
+   "note": "날마다 곁에 있던 것이 오늘 문득 새로 보일지 몰라요. 익숙한 것에 한 번 더 눈길을 주세요.",
+   "sources": [
+    "https://www.korean.go.kr/nkview/nknews/200206/47_8.html"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "두류산 양단수를 예 듣고 이제 보니 / 도화 뜬 맑은 물에 산영조차 잠겼에라 / 아이야 무릉이 어디메뇨 나는 옌가 하노라",
+   "writer": "조식",
+   "work": "두류산 양단수를(시조)",
+   "year": "16세기",
+   "note": "멀리서 찾던 좋은 곳이 바로 여기일 수도 있어요. 오늘 머무는 자리를 아껴 보세요.",
+   "sources": [
+    "https://m.seoul.co.kr/news/2017/09/16/20170916016001",
+    "https://sgsg.hankyung.com/article/2024042689341"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "구슬이 바위에 떨어진들 / 끈이야 끊어지겠습니까",
+   "orig": "구스리 바회예 디신들 / 긴힛뚠 그츠리잇가",
+   "writer": "작자 미상(고려가요)",
+   "work": "서경별곡(西京別曲)",
+   "year": "고려",
+   "note": "겉모습은 깨져도 이어 둔 마음은 남아요. 오늘은 오래된 인연에게 안부를 건네 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%EA%B8%80%EB%A1%9C%EB%B2%8C_%EC%84%B8%EA%B3%84_%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84/%EC%96%B8%EC%96%B4I%C2%B7%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%95%99%C2%B7%EB%85%BC%EC%88%A0/%EA%B3%A0%EB%A0%A4-%EC%A1%B0%EC%84%A0%EC%9D%98_%EB%AC%B8%ED%95%99/%EA%B3%A0%EB%A0%A4%EC%8B%9C%EB%8C%80_%EB%AC%B8%ED%95%99/%EA%B3%A0%EB%A0%A4_%ED%9B%84%EA%B8%B0",
+    "https://encykorea.aks.ac.kr/Article/E0027581"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "세상은 하느님의 장엄으로 가득 차 있다.",
+   "orig": "The world is charged with the grandeur of God.",
+   "translator": "금로동 옮김",
+   "writer": "제라드 맨리 홉킨스",
+   "work": "하느님의 장엄(God's Grandeur)",
+   "year": 1877,
+   "note": "회색빛 아침에도 세상 어딘가는 반짝이고 있어요. 오늘은 작은 빛 하나를 찾아보세요.",
+   "sources": [
+    "https://poetryfoundation.org/poems/44395/gods-grandeur",
+    "https://rpo.library.utoronto.ca/poems/gods-grandeur"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "봄이 혈관 속 시내처럼 흘러 / 돌, 돌, 시내 가차운 언덕에 / 개나리, 진달래, 노―란 배추꽃",
+   "writer": "윤동주",
+   "work": "봄",
+   "year": 1942,
+   "note": "추운 날에도 몸 안에는 봄처럼 흐르는 기운이 있어요. 따뜻한 물 한 잔으로 깨워 보세요.",
+   "sources": [
+    "https://www.wikitree.co.kr/articles/253023"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "꿈을 꼭 붙잡아요",
+   "orig": "Hold fast to dreams",
+   "translator": "금로동 옮김",
+   "writer": "랭스턴 휴스",
+   "work": "꿈(Dreams)",
+   "year": 1923,
+   "note": "작은 꿈이라도 손에서 놓지 마세요. 오늘은 그 꿈에 한 줄이라도 다가가 봐요.",
+   "sources": [
+    "https://poets.org/poem/dreams",
+    "https://scalar.lehigh.edu/african-american-poetry-a-digital-anthology/langston-hughes-dreams-1923"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "유채꽃이여 / 달은 동쪽에 해는 서쪽에",
+   "orig": "菜の花や / 月は東に / 日は西に",
+   "translator": "금로동 옮김",
+   "writer": "요사 부손",
+   "work": "하이쿠",
+   "year": 1774,
+   "note": "하루가 저물고 또 떠오르는 사이에 서 있는 오늘을 넉넉히 누려 보세요.",
+   "sources": [
+    "https://www.kahaku.go.jp/exhibitions/tour/nande/k-05.htm",
+    "https://www.asahi-net.or.jp/~jc1y-ishr/buson/NanohanaBuson3.html"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   11,
+   7
+  ],
+  "words": [
+   {
+    "n": 2,
+    "dir": "across",
+    "r": 1,
+    "c": 4,
+    "a": "도서관",
+    "clue": "라킨이 30년 가까이 일한 곳"
+   },
+   {
+    "n": 5,
+    "dir": "across",
+    "r": 3,
+    "c": 0,
+    "a": "금오신화",
+    "clue": "「이생규장전」이 실린 한문 소설집"
+   },
+   {
+    "n": 7,
+    "dir": "across",
+    "r": 4,
+    "c": 3,
+    "a": "상춘곡",
+    "clue": "정극인의 봄 노래 가사"
+   },
+   {
+    "n": 8,
+    "dir": "across",
+    "r": 5,
+    "c": 0,
+    "a": "요리사",
+    "clue": "바베트의 진짜 직업"
+   },
+   {
+    "n": 10,
+    "dir": "across",
+    "r": 7,
+    "c": 0,
+    "a": "원고",
+    "clue": "심훈 시집이 검열로 붉은 줄이 그어진 것"
+   },
+   {
+    "n": 13,
+    "dir": "across",
+    "r": 8,
+    "c": 1,
+    "a": "전기소설",
+    "clue": "기이한 일을 다룬 옛 소설 갈래(傳奇)"
+   },
+   {
+    "n": 15,
+    "dir": "across",
+    "r": 9,
+    "c": 4,
+    "a": "가사",
+    "clue": "「상춘곡」 같은 조선의 긴 노래 갈래"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 4,
+    "a": "송도",
+    "clue": "이생과 최랑이 살던 고려의 도읍"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 1,
+    "c": 5,
+    "a": "서경별곡",
+    "clue": "구슬과 끈을 노래한 고려가요"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 2,
+    "c": 3,
+    "a": "자화상",
+    "clue": "우물을 들여다보는 윤동주의 시"
+   },
+   {
+    "n": 6,
+    "dir": "down",
+    "r": 3,
+    "c": 1,
+    "a": "오브리",
+    "clue": "휠체어를 탄 요양원의 남자"
+   },
+   {
+    "n": 8,
+    "dir": "down",
+    "r": 5,
+    "c": 0,
+    "a": "요양원",
+    "clue": "피오나가 스스로 들어간 곳"
+   },
+   {
+    "n": 9,
+    "dir": "down",
+    "r": 5,
+    "c": 2,
+    "a": "사랑",
+    "clue": "이생과 최랑을 죽음 너머로 이은 것"
+   },
+   {
+    "n": 11,
+    "dir": "down",
+    "r": 7,
+    "c": 1,
+    "a": "고전",
+    "clue": "오래도록 읽히는 옛 작품"
+   },
+   {
+    "n": 12,
+    "dir": "down",
+    "r": 7,
+    "c": 4,
+    "a": "소설가",
+    "clue": "구보의 직업"
+   },
+   {
+    "n": 14,
+    "dir": "down",
+    "r": 8,
+    "c": 2,
+    "a": "기자",
+    "clue": "심훈이 신문사에서 한 일"
+   },
+   {
+    "n": 16,
+    "dir": "down",
+    "r": 9,
+    "c": 5,
+    "a": "사월",
+    "clue": "4·19 혁명이 일어난 달"
+   }
+  ]
+ }
+}
