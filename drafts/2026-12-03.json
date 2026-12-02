@@ -1,0 +1,618 @@
+{
+ "date": "2026-12-03",
+ "no": 21,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 셋째 날, 목요일 아침입니다. 기형도는 '사랑을 잃고 나는 쓰네' 하고 적고, 정지용은 겨울밤 홀로 유리창을 닦습니다. 1분 문학은 주인이 바뀔 때마다 갈아탄 의사 「꺼삐딴 리」와, 딸의 일생을 미리 알게 된 언어학자의 「네 인생의 이야기」예요.",
+ "sentence": {
+  "text": "사랑을 잃고 나는 쓰네 / 잘 있거라, 짧았던 밤들아",
+  "speaker": "시의 화자",
+  "work": "빈집",
+  "writer": "기형도",
+  "year": 1989,
+  "origin": "국내",
+  "meaning": "사랑이 끝난 자리에서 화자는 울지 않고 '쓴다'고 말합니다. 잃어버린 것들을 하나씩 불러 작별 인사를 건네는 일, 그것이 곧 시 쓰기라는 고백이지요.",
+  "context": "기형도가 세상을 떠난 1989년에 나온 유고 시집 『입 속의 검은 잎』에 실린 「빈집」의 첫머리입니다. 화자는 밤과 겨울 안개, 촛불과 흰 종이에 차례로 작별하고 끝내 문을 잠급니다(저작권이 살아 있어 짧게 인용).",
+  "craft": "'잘 있거라'를 되풀이하며 떠나보낼 것들을 하나씩 호명합니다. 떠나는 쪽이 오히려 문을 잠그는 마지막 장면에서, 이별은 빈집에 갇힌 사랑이라는 서늘한 그림으로 남지요.",
+  "sources": [
+   "https://www.korean.go.kr/nkview/nknews/200403/68_8.html",
+   "https://encykorea.aks.ac.kr/Article/E0079623",
+   "https://www.seoul.co.kr/news/1994/03/02/19940302013001"
+  ]
+ },
+ "poem": {
+  "title": "유리창 1",
+  "writer": "정지용",
+  "year": 1930,
+  "origin": "국내",
+  "book": "1930년 『조선지광』에 발표했고, 1935년 첫 시집 『정지용 시집』에 실렸습니다",
+  "public_domain": true,
+  "translator": null,
+  "lines": [
+   "유리(琉璃)에 차고 슬픈 것이 어른거린다.",
+   "열없이 붙어 서서 입김을 흐리우니",
+   "길들은 양 언 날개를 파다거린다.",
+   "지우고 보고 지우고 보아도",
+   "새까만 밤이 밀려 나가고 밀려와 부딪치고,",
+   "물 먹은 별이, 반짝, 보석처럼 백힌다.",
+   "밤에 홀로 유리를 닦는 것은",
+   "외로운 황홀한 심사이어니,",
+   "고운 폐혈관이 찢어진 채로",
+   "아아, 늬는 산(山)새처럼 날아갔구나!"
+  ],
+  "img": "img/2026-12-03-poem.jpg",
+  "video": "img/2026-12-03-poem.mp4",
+  "alt": "겨울밤 방 안, 창가에 선 남자가 유리창에 입김을 불고 손바닥으로 닦는다. 창밖 검은 하늘에 별이 반짝이고 작은 새 한 마리가 멀리 날아가며, 책상 위 등잔불이 흔들린다",
+  "ai": "A lonely Korean man in a 1930s white shirt and dark vest stands at a window at night, breathing on the cold glass and wiping it with his palm. Outside: dark sky with bright stars and a small bird flying away. Oil lamp on a wooden desk, frost on the window corners.",
+  "analysis": "어린 자식을 잃은 슬픔을 담은 시로 널리 읽힙니다. 유리창은 아이가 떠난 바깥과 화자가 남은 안쪽을 가르는 벽이면서, 입김으로 흐렸다 닦으며 그 너머를 다시 들여다보는 통로이지요. '차고 슬픈 것', '언 날개', '물 먹은 별'처럼 슬픔을 사물로 바꿔 울음을 꾹 누르고, '외로운 황홀한 심사'라는 모순된 말로 그리움에 잠긴 순간을 붙잡습니다. 아껴 둔 감정은 마지막 '아아'에서야 터져 나옵니다.",
+  "oneline": "닦을수록 또렷해지는 것은 별이 아니라 그리움이라는 걸, 이 시에서 배웠습니다.",
+  "sources": [
+   "https://www.korean.go.kr/nkview/nknews/200107/36_8.html",
+   "https://dh.aks.ac.kr/~dh_edu/wiki/index.php/%EC%A0%95%EC%A7%80%EC%9A%A9(1902)",
+   "https://brunch.co.kr/@poesy/652"
+  ]
+ },
+ "novel": {
+  "title": "어둠의 심연",
+  "title_orig": "Heart of Darkness",
+  "writer": "조지프 콘래드",
+  "year": 1899,
+  "origin": "국외",
+  "where": "1899년 영국 『블랙우드 매거진』에 세 번에 나눠 실린 중편소설",
+  "quote": "그는 어떤 모습, 어떤 환영을 향해 속삭이듯 외쳤다. 숨결에 지나지 않는 외침을 두 번. \"끔찍하구나! 끔찍해!\"",
+  "orig": "He cried in a whisper at some image, at some vision—he cried out twice, a cry that was no more than a breath: \"The horror! The horror!\"",
+  "translator": "금로동 옮김",
+  "img": "img/2026-12-03-novel.jpg",
+  "video": "img/2026-12-03-novel.mp4",
+  "alt": "안개 낀 열대 강 위의 낡은 외륜 증기선, 선원 모자를 쓴 턱수염 사내가 난간을 붙잡고 짙은 밀림 쪽을 바라본다. 굴뚝 연기가 피어오르고 물결과 야자수 잎이 흔들린다",
+  "ai": "A small old paddle steamer on a misty tropical river at dusk, a European sailor in a white captain's cap and jacket grips the rail and stares toward the dense dark jungle. Smoke rising from the funnel, palm fronds, still water. Seen from a distance.",
+  "context": "콩고강 상류 교역소에서 상아를 거둬들이며 신처럼 군림하던 커츠가, 그를 데리러 온 배 안에서 숨을 거두기 직전 남긴 말입니다. 선원 말로가 그 마지막 순간을 지켜보지요. 이야기 전체는 템스강 어귀에 머문 배 위에서 말로가 동료들에게 들려주는 회상입니다.",
+  "analysis": "이야기 속에 이야기를 넣은 액자 구조라, 독자는 말로의 목소리를 거쳐서만 커츠를 만납니다. 그래서 커츠는 끝까지 안개처럼 흐릿하고 그만큼 더 무섭지요. '끔찍하다'는 외침이 자기 죄인지, 사람 마음속 어둠인지, 문명이라 불린 식민 지배인지 콘래드는 끝내 밝히지 않습니다. 훗날 치누아 아체베는 이 소설이 아프리카 사람들을 배경처럼 다룬다고 비판했고, 그 논쟁까지 이 작품을 읽는 일이 되었습니다.",
+  "sources": [
+   "https://www.britannica.com/topic/Heart-of-Darkness",
+   "https://standardebooks.org/ebooks/joseph-conrad/heart-of-darkness/text/part-3",
+   "https://en.wikipedia.org/wiki/Heart_of_Darkness"
+  ]
+ },
+ "writer": {
+  "name": "기형도",
+  "life": "1960–1989",
+  "bio": "경기도 옹진군 연평도에서 태어나 광명에서 자랐습니다. 연세대학교를 나와 중앙일보 기자로 일하던 1985년, 동아일보 신춘문예에 「안개」가 당선되며 등단했지요. 1989년 3월 스물아홉 살에 서울 종로의 한 심야 극장에서 숨진 채 발견되었고, 두 달 뒤 첫 시집이 유고 시집으로 나왔습니다.",
+  "works": [
+   "입 속의 검은 잎",
+   "안개",
+   "엄마 걱정"
+  ],
+  "link": "오늘의 문장 「빈집」을 썼습니다. 그가 직접 묶지 못한 첫 시집 『입 속의 검은 잎』은 지금도 젊은 독자들 손에서 손으로 건너가고 있지요.",
+  "img": "img/2026-12-03-writer.png",
+  "alt": "얼굴 세부 없이 그린, 긴 외투 차림의 청년이 안개 낀 겨울 가로등 아래 수첩을 들고 선 실루엣 펜화",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0079623",
+   "https://klwave.or.kr/klw/authors/201169/authorsView.do",
+   "https://en.wikipedia.com/wiki/Ki_Hyung-do"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "『어둠의 심연』의 조지프 콘래드는 영어를 모국어로 쓰며 자란 영국 태생 작가다.",
+   "a": "X",
+   "why": "지금의 우크라이나 베르디치우에서 폴란드인 부모에게서 태어났습니다. 스무 살 넘어 영국 배를 타며 영어를 익혔고, 그 영어로 소설을 썼지요."
+  },
+  {
+   "q": "전광용의 소설 제목 「꺼삐딴 리」의 '꺼삐딴'은 러시아 말에서 온 낱말이다.",
+   "a": "O",
+   "why": "영어 '캡틴'처럼 우두머리를 뜻하는 러시아 말 '카피탄'을 소리 나는 대로 적은 것으로, 시대마다 줄을 갈아탄 이인국 박사를 비꼬는 별명입니다."
+  },
+  {
+   "q": "테드 창의 「네 인생의 이야기」는 영화 「컨택트」(원제 Arrival)의 원작이다.",
+   "a": "O",
+   "why": "드니 빌뇌브 감독이 2016년 영화로 옮겼고, 우리나라에서는 「컨택트」라는 제목으로 개봉했습니다."
+  }
+ ],
+ "trivia_sources": [
+  "https://www.britannica.com/biography/Joseph-Conrad",
+  "https://encykorea.aks.ac.kr/Article/E0011236",
+  "https://en.wikipedia.org/wiki/Story_of_Your_Life"
+ ],
+ "calendar": "1857년 12월 3일 — 『어둠의 심연』의 조지프 콘래드, 지금의 우크라이나 베르디치우에서 태어나다",
+ "calendar_sources": [
+  "https://www.britannica.com/biography/Joseph-Conrad",
+  "https://en.wikipedia.org/wiki/Joseph_Conrad"
+ ],
+ "onthisday": [
+  {
+   "year": "1920",
+   "title": "「승무」의 시인 조지훈, 경북 영양에서 태어나다",
+   "body": "1920년 오늘, 시인 조지훈이 경북 영양 주실마을에서 태어났습니다. 박목월·박두진과 함께 펴낸 『청록집』(1946)으로 '청록파'라 불렸고, 「승무」·「낙화」처럼 고요하고 단아한 시를 남겼지요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0052655",
+    "https://library.ltikorea.or.kr/writer/200673"
+   ]
+  },
+  {
+   "year": "1947",
+   "title": "「욕망이라는 이름의 전차」, 브로드웨이에서 막을 올리다",
+   "body": "1947년 오늘, 테네시 윌리엄스의 희곡 「욕망이라는 이름의 전차」가 뉴욕 에설 배리모어 극장에서 첫 공연을 했습니다. 엘리아 카잔이 연출하고 젊은 말런 브랜도가 스탠리를 맡았으며, 이듬해 퓰리처상을 받았지요.",
+   "sources": [
+    "https://www.history.com/this-day-in-history/december-3/a-streetcar-named-desire-opens-on-broadway",
+    "https://www.ibdb.com/broadway-show/a-streetcar-named-desire-1290"
+   ]
+  }
+ ],
+ "classic": {
+  "title": "꺼삐딴 리",
+  "writer": "전광용",
+  "year": 1962,
+  "origin": "국내",
+  "where": "1962년 『사상계』에 발표한 단편소설. 그해 동인문학상을 받음",
+  "oneline": "일제, 소련군, 미국 — 주인이 바뀔 때마다 재빨리 갈아탄 한 의사의 생존기.",
+  "img": "img/2026-12-03-classic.jpg",
+  "video": "img/2026-12-03-classic.mp4",
+  "alt": "1950년대 서울의 개인 병원 진료실, 가운을 입은 콧수염 의사가 수술을 마치고 창가에 서서 은빛 회중시계 뚜껑을 열어 들여다본다. 벽시계 추와 창밖 전깃줄의 참새가 흔들린다",
+  "ai": "A middle-aged Korean doctor in a white coat and round glasses stands by the window of his 1950s private clinic in Seoul, opening a silver pocket watch on a chain and checking the time with a satisfied look. Medicine cabinet, examination bed, wall clock.",
+  "story": [
+   "1950년대 서울, 외과 의사 이인국 박사는 수술을 마치고 손을 씻은 뒤 낡은 회중시계를 꺼냅니다. 젊은 날부터 지녀 온 이 시계는 그가 건너온 세월을 모두 함께 건너온 물건이지요. 오늘 그는 미국 대사관의 브라운 씨를 만나러 갈 참입니다. 시계 바늘을 들여다보는 그의 머릿속으로 지난 일들이 하나둘 떠오릅니다. 시계는 오늘도 한 치 어긋남 없이 째깍거리고 있었지요.",
+   "일제강점기에도 그는 잘나가는 의사였습니다. 집에서는 식구들에게 일본말만 쓰게 했고, '국어 상용의 집'이라는 표창 액자를 자랑스레 걸어 두었지요. 가난해 보이거나 사상범으로 의심받는 환자는 진찰도 하지 않고 돌려보냈습니다. 그에게 중요한 것은 오직 힘 있는 쪽의 눈에 들어 편히 사는 일이었어요.",
+   "해방이 되자 세상이 뒤집혔습니다. 그가 살던 북쪽에는 소련군이 들어왔고, 이인국은 친일파로 몰려 감옥에 갇혔지요. 하지만 그는 무너지지 않았습니다. 감방에서 러시아 말을 귀동냥으로 익히고, 앓는 사람들을 돌보며 의사 솜씨를 드러냈어요. 살아남는 법이라면 그는 누구보다 잘 알았으니까요. 감옥 안에서도 그는 누구에게 고개를 숙여야 할지부터 살폈습니다.",
+   "기회는 곧 왔습니다. 소련군 장교 스텐코프의 얼굴에 난 혹을 이인국이 말끔히 떼어 준 것이지요. 장교의 신임을 얻은 그는 풀려났고, 아들을 모스크바로 유학까지 보냈습니다. 그를 부르는 이름도 '꺼삐딴 리'가 되었어요. 일본말이 있던 자리를 이제 러시아 말이 차지한 것입니다.",
+   "그러나 전쟁이 터지자 그는 다시 짐을 쌌습니다. 남쪽으로 내려와 서울에서 병원을 연 것이지요. 이번에 필요한 것은 영어였습니다. 그는 미국 사람들과 어울리며 영어를 갈고닦았고, 미국에 유학 간 딸은 미국인과 결혼하겠다는 편지를 보내왔어요. 잠시 언짢았던 이인국은 곧 다른 계산을 시작합니다.",
+   "이제 그의 목표는 미국이었습니다. 미 국무성의 초청을 받아 건너가면 새 시대의 줄을 단단히 잡을 수 있을 테니까요. 이인국은 아껴 온 고려청자 꽃병을 조심스레 싸 들고 브라운 씨의 사무실 문을 두드립니다. 청자를 받아 든 브라운의 눈이 반짝이는 것을, 그는 놓치지 않았지요. 그는 속으로 이번에도 줄을 잘 섰다고 생각했습니다."
+  ],
+  "ending": "브라운은 흡족해하며 미국행을 돕겠다고 약속합니다. 대사관을 나선 이인국은 맑은 하늘을 올려다보며 속으로 중얼거리지요. 일본 사람들 틈에서도, 소련 사람들 속에서도 살아남았는데 미국 사람이라고 다르겠느냐고. 그는 가벼운 걸음으로 거리로 나섭니다. 시대가 몇 번을 바뀌어도, 그는 늘 이기는 쪽에 서 있었습니다.",
+  "why": "기회주의자의 처세를 날카롭게 비꼬면서, 그런 사람이 오히려 잘 사는 세상을 고발합니다. 해방과 전쟁을 거친 현대사가 회중시계 하나에 고스란히 담겼지요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0011236",
+   "https://library.ltikorea.or.kr/node/331",
+   "https://encykorea.aks.ac.kr/Article/E0049252"
+  ],
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-03-classic-s1.jpg",
+    "video": "img/2026-12-03-classic-s1.mp4",
+    "alt": "일제강점기 양옥 응접실, 양복 차림 의사가 벽에 걸린 표창 액자를 흐뭇하게 올려다보고, 저고리·치마 차림 아내와 교복 입은 아들이 소파 곁에 서 있다. 축음기 나팔과 커튼이 흔들린다",
+    "ai": "Two adults and a boy in a 1940s Korean Western-style parlor: a proud doctor in a three-piece suit looks up at a framed certificate on the wall, his wife in Korean hanbok: short jeogori jacket and long full chima skirt, no sash and a boy in a black school uniform stand by a sofa. Gramophone, lace curtains."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-03-classic-s2.jpg",
+    "video": "img/2026-12-03-classic-s2.mp4",
+    "alt": "소박한 진료실, 흰 가운의 의사가 둥근 의자에 앉은 군복·군모 차림 장교의 뺨을 살펴보고, 장교는 한 팔을 들어 보인다. 난로 위 주전자 김과 전등갓이 흔들린다",
+    "ai": "Two men in a simple 1940s clinic room: a Korean doctor in a white coat examines the cheek of a Soviet army officer in an olive uniform and cap seated on a round stool, the officer raises one hand. Steaming kettle, hanging lamp."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-03-classic-s3.jpg",
+    "video": "img/2026-12-03-classic-s3.mp4",
+    "alt": "1950년대 사무실, 양복 차림 의사가 두 손으로 비취색 청자 꽃병을 내밀고, 책상 뒤 곱슬머리 미국인 관리가 일어나 반기며 손을 뻗는다. 선풍기 날개와 창밖 깃발이 흔들린다",
+    "ai": "Two men in a 1950s office: a Korean doctor in a suit and glasses offers a celadon vase with both hands, a tall blond American official in a shirt and tie rises from behind a desk reaching for it with delight. Desk fan, window with a fluttering flag."
+   }
+  ]
+ },
+ "modern": {
+  "title": "네 인생의 이야기",
+  "title_orig": "Story of Your Life",
+  "writer": "테드 창",
+  "year": 1998,
+  "origin": "국외",
+  "where": "1998년 SF 선집 『스타라이트 2』에 처음 실린 중편. 네뷸러상을 받았고 영화 「컨택트」의 원작이 됨",
+  "oneline": "외계인의 글자를 배우던 언어학자가, 아직 태어나지 않은 딸의 일생을 미리 알게 되는 이야기.",
+  "img": "img/2026-12-03-modern.jpg",
+  "video": "img/2026-12-03-modern.mp4",
+  "alt": "커다란 둥근 화면 같은 거울 장치 앞, 스웨터 차림 여성 언어학자가 손을 들어 화면에 떠오른 동그라미 문자를 가리키고, 화면 너머 다리 여럿 달린 생명체의 그림자가 천천히 움직인다. 칠판과 녹음기, 서류가 놓였다",
+  "ai": "A woman linguist in a sweater stands in front of a huge round glowing screen, raising her hand to point at a circular ink-like symbol on it. Behind the glass a dim shape of a tall seven-legged creature. A whiteboard, a tape recorder, papers on a table.",
+  "story": [
+   "어느 날 지구 하늘에 낯선 우주선들이 나타납니다. 우주선은 궤도에 머물고, 땅 곳곳에는 커다란 거울처럼 생긴 장치가 놓였지요. 그 '거울' 너머에는 다리 일곱 개가 몸통을 빙 둘러 달린 생명체가 있었습니다. 사람들은 그들을 '헵타포드'라고 불렀어요. 미국 정부는 언어학자 루이즈 뱅크스에게 그들과 말을 트는 일을 맡깁니다.",
+   "루이즈는 물리학자 게리와 한 조가 되어 날마다 거울 앞에 앉습니다. 헵타포드의 말소리는 사람이 흉내 낼 수 없었어요. 그래서 루이즈는 글자로 방향을 틉니다. 그들의 문자는 한 줄로 읽어 나가는 글이 아니라, 문장 전체가 한 덩어리로 그려진 커다란 그림 같았지요. 첫 획을 긋는 순간 이미 문장의 끝까지 알고 있어야 쓸 수 있는 글이었습니다. 두 사람은 몇 달 동안 그 그림 같은 글자를 하나하나 모아 낱말의 목록을 늘려 갑니다.",
+   "이 이야기는 루이즈가 딸에게 건네는 말로도 흘러갑니다. 딸이 처음 걸음을 떼던 날, 사춘기가 되어 방문을 쾅 닫던 날, 다 자라서 전화로 수다를 떨던 날. 그런데 이상하게도 그 기억들은 모두 '앞으로 일어날 일'처럼 말해집니다. 딸은 아직 태어나지 않았거든요.",
+   "게리는 헵타포드가 물리 법칙을 이해하는 방식도 다르다는 걸 알아냅니다. 빛이 물속으로 들어가며 꺾일 때, 사람은 원인과 결과로 설명하지요. 그런데 헵타포드는 빛이 가장 빨리 닿는 길을 '골랐다'고 봅니다. 출발하기 전에 이미 도착점을 아는 셈이에요. 그들은 시간을 처음부터 끝까지 한꺼번에 내다보며 생각했던 것입니다.",
+   "헵타포드의 글을 익힐수록 루이즈의 머릿속도 달라집니다. 앞날의 일이 지난 기억처럼 떠오르기 시작한 것이지요. 그녀는 이제 알고 있습니다. 게리와 사랑에 빠져 딸을 낳게 되리라는 것을. 그리고 그 딸이 스물다섯 살에 산에 오르다 사고로 세상을 떠나리라는 것도.",
+   "어느 날 헵타포드들은 아무 설명 없이 거울과 함께 떠나 버립니다. 그들이 왜 왔는지는 끝내 아무도 모르지요. 그리고 달 밝은 어느 저녁, 게리가 루이즈에게 조심스레 묻습니다. 아기를 갖고 싶으냐고. 모든 것을 미리 알고 있는 루이즈는 어떤 대답을 할까요?"
+  ],
+  "ending": "루이즈는 '네'라고 대답합니다. 기쁨이 얼마나 크고 슬픔이 얼마나 깊을지 다 알면서도, 그녀는 그 길을 고르지요. 헵타포드에게 미래는 바꾸는 것이 아니라 그대로 살아 내는 것이었으니까요. 그렇게 루이즈는 딸에게 말합니다. 네 인생의 이야기를 처음부터 끝까지 다 알고서, 너를 맞이했다고.",
+  "why": "언어가 생각을 바꾼다는 물음과 엄마의 사랑을 한 이야기 안에 겹쳐 놓았습니다. 끝을 알고도 사랑하겠느냐는 질문이 오래 남지요. 영화 「컨택트」와 견주어 읽어도 좋습니다.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Story_of_Your_Life",
+   "https://www.britannica.com/biography/Ted-Chiang",
+   "https://www.npr.org/2016/11/11/501202681/arrival-authors-approach-to-science-fiction-slow-steady-and-successful"
+  ],
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-03-modern-s1.jpg",
+    "video": "img/2026-12-03-modern-s1.mp4",
+    "alt": "거울 장치 앞 탁자, 스웨터 차림 여성과 안경 쓴 남성 물리학자가 나란히 앉아 동그라미 문자를 종이에 따라 그리며 서로를 돌아본다. 화면 속 고리 문자가 천천히 번진다",
+    "ai": "Two people at a table in front of a huge glowing round screen: a woman linguist in a knit sweater and a man physicist with glasses sit side by side, copying a circular ink symbol onto paper and turning to each other excited. Lamp, notebooks, coffee cups."
+   },
+   {
+    "after": 2,
+    "img": "img/2026-12-03-modern-s2.jpg",
+    "video": "img/2026-12-03-modern-s2.mp4",
+    "alt": "햇살 드는 거실 러그 위, 무릎 꿇은 엄마가 두 팔을 벌리고 아장아장 첫걸음을 떼는 아기를 기다린다. 창가 커튼과 모빌이 흔들린다",
+    "ai": "A bright living room: a mother in a cardigan kneels on a rug with arms open, smiling, as her toddler daughter takes her very first wobbly steps toward her. Sunny window with curtains, a hanging mobile, a sofa and a bookshelf."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-03-modern-s3.jpg",
+    "video": "img/2026-12-03-modern-s3.mp4",
+    "alt": "보름달 뜬 저녁 마당, 나무 의자에 나란히 앉은 남녀 가운데 안경 쓴 남자가 몸을 돌려 조심스레 무언가를 묻고, 여자는 달을 올려다본다. 풀벌레 등불과 나뭇잎이 흔들린다",
+    "ai": "Two people sitting side by side on wooden patio chairs at night under a big full moon: a man turns toward the woman and gently asks something, the woman looks up at the moon with a calm, tender face. Garden lantern, potted plants, leaves."
+   }
+  ]
+ },
+ "go": {
+  "title": "「알파고를 닮은 3·3」 흑7",
+  "game": "2017 바둑의 미래 서밋 제1국 (커제-알파고)",
+  "date": "2017-05-23",
+  "black": "커제 9단",
+  "white": "알파고",
+  "result": "백 0.5점 승(중국 규칙)",
+  "moves": "cp dd qq qd fq nd cc dc",
+  "from": 1,
+  "to": 8,
+  "key": 7,
+  "key_label": "C17",
+  "lead": "인간 최강으로 불리던 열아홉 살 커제가, 알파고에게서 배운 수로 알파고에게 맞선 첫 판.",
+  "body": [
+   "2017년 5월 23일, 중국 저장성 우전에서 커제 9단과 알파고의 세 판 대결이 시작됐습니다. 이세돌 9단과의 대국 이듬해, 한층 강해진 알파고와 당시 세계 1위가 마주 앉은 자리였지요.",
+   "그림은 첫 여덟 수입니다. 흑3은 오른쪽 아래 귀의 3·3(가장자리에서 셋째 줄끼리 만나는 점)에 자리를 잡았고, 흑7은 백이 화점(넷째 줄 점)에 둔 왼쪽 위 귀 밑으로 곧장 파고들었습니다. 이렇게 일찍 3·3에 들어가는 수는 한때 '너무 서두른다'고 여겨졌지만, 알파고가 즐겨 둔 뒤로 프로들이 앞다퉈 따라 쓰게 되었지요.",
+   "결과는 백 알파고의 0.5점 차 승리. 커제는 남은 두 판도 내주었고, 알파고는 이 대회를 끝으로 공식 대국에서 물러났습니다."
+  ],
+  "lit": "끝을 알고도 그 길을 고른 「네 인생의 이야기」의 루이즈처럼, 질 줄 알면서도 세 판을 끝까지 둔 커제가 있었습니다.",
+  "sources": [
+   "https://www.khan.co.kr/article/201705231241001/amp",
+   "https://en.wikipedia.org/wiki/AlphaGo_versus_Ke_Jie",
+   "https://m.seoul.co.kr/news/2017/05/27/20170527500035",
+   "https://github.com/yenw/computer-go-dataset (기보: AI/AlphaGo 2.0/KJ vs AG - G1 - English.sgf, RD[2017-05-23] RE[W+0.5])"
+  ]
+ },
+ "man": {
+  "kind": "운동선수",
+  "name": "고상돈",
+  "sub": "산악인 · 대한민국 · 1948–1979 · 한국인 첫 에베레스트 등정",
+  "img": "img/2026-12-03-man.jpg",
+  "video": "img/2026-12-03-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "눈 덮인 높은 산 정상 능선, 두꺼운 방한복에 배낭을 멘 등반가가 얼음도끼를 쥔 팔을 번쩍 들고 카메라 쪽을 향해 서 있다. 꽂아 둔 깃발과 룽다 같은 천 조각이 바람에 펄럭이고 구름이 흐른다(실제 인물 아님)",
+  "ai": "A mountaineer in a thick down suit, goggles and a backpack stands on a snowy summit ridge raising an ice axe high with one arm, facing the viewer. A small flag on a pole and strings of cloth flapping in strong wind, sea of clouds below. Seen from a distance, no facial detail.",
+  "bio": "1948년 제주에서 태어나 청주에서 자라며 산에 빠졌습니다. 1977년 김영도 대장이 이끈 에베레스트 원정대 대원으로 나서 9월 15일 정상에 올라, 한국 사람 처음으로 세계 최고봉을 밟았지요. 2년 뒤 북미 최고봉 매킨리(지금의 데날리)에 오른 뒤 내려오다 사고로 세상을 떠났습니다.",
+  "feats": [
+   {
+    "when": "1977.9.15 에베레스트",
+    "text": "해발 8,848m 정상에 올라 무전으로 '여기는 정상, 더 이상 오를 곳이 없다'고 알렸습니다. 한국은 세계에서 여덟 번째 에베레스트 등정국이 되었지요."
+   },
+   {
+    "when": "1977 원정",
+    "text": "몇 달에 걸친 원정에서 대원들이 길을 닦고 짐을 날라 마지막 공격조로 그를 올려 보냈습니다. 정상은 한 사람이 밟았지만, 등정은 모두의 것이었지요."
+   },
+   {
+    "when": "1979.5 매킨리",
+    "text": "북미 최고봉 정상에 오른 뒤 하산하다 동료와 함께 추락해 서른 살 남짓한 나이에 세상을 떠났습니다."
+   },
+   {
+    "when": "한라산",
+    "text": "고향 제주 한라산 기슭에 묻혔고, 그 곁에는 그를 기리는 비가 서 있습니다."
+   }
+  ],
+  "quote": "여기는 정상, 더 이상 오를 곳이 없다.",
+  "quote_by": "1977년 9월 15일, 에베레스트 정상에서 보낸 무전",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0003683",
+   "https://brunch.co.kr/@556ea1180fdb460/74",
+   "https://publications.americanalpineclub.org/articles/12197858900",
+   "https://www.summitpost.org/ko-sang-don-s-memorial/446071/c-",
+   "https://www.seoul.co.kr/news/2023/10/22/20231022500015"
+  ]
+ },
+ "food": {
+  "name": "군참새",
+  "work": "서울, 1964년 겨울",
+  "writer": "김승옥",
+  "year": "1965",
+  "where": "1964년 겨울밤, 서울 거리의 포장마차 선술집",
+  "img": "img/2026-12-03-food.jpg",
+  "video": "img/2026-12-03-food.mp4",
+  "alt": "겨울밤 포장마차 안 나무 판대, 꼬치에 꿴 작은 새구이 몇 개가 접시에 놓였고 옆에 어묵 꼬치가 꽂힌 국물 냄비와 소주잔·주전자가 있다. 카바이드 불빛이 흔들리고 국물에서 김이 오르며 천막이 바람에 펄럭인다",
+  "ai": "Inside a 1960s Korean street tent bar at night: on a wooden counter a small plate of tiny whole roasted sparrows on bamboo skewers, glazed dark brown; a steaming pot of fish-cake skewers in broth, small soju glasses and a tin kettle. Carbide lamp, canvas tent flaps.",
+  "quote": "오뎅과 군참새와 세 가지 종류의 술 등을 팔고 있고",
+  "quote_by": "소설 첫머리, 겨울밤 거리에 나타나는 선술집을 그리는 대목",
+  "body": [
+   "김승옥의 「서울, 1964년 겨울」은 거리의 포장마차에서 시작합니다. 구청 병사계에서 일하는 스물다섯 살 '나'와 대학원생 '안'은 그곳에서 처음 만나 군참새를 안주로 술잔을 기울이며, 어느 가로등이 꺼져 있다는 식의 쓸데없는 이야기를 주고받지요. 작은 참새구이는 낯선 두 사람이 겨울밤을 견디는 안주였습니다.",
+   "포장마차는 한국전쟁 뒤 먹고살기 힘든 시절, 손수레에 천막을 씌운 거리 술집으로 퍼졌다고 알려져 있습니다. 카바이드 불을 밝히고 오뎅이나 참새구이 같은 값싼 안주에 소주를 팔았지요. 참새는 털을 뽑아 손질한 뒤 통째로 굽거나 꼬치에 꿰어 구웠고, 뼈째 오독오독 씹어 먹었습니다.",
+   "참새구이는 1970년대 초 무렵까지 서울 포장마차의 인기 안주였다가 차츰 메뉴에서 사라졌다고 전해집니다. 지금은 옛 술꾼들의 추억 속 이름으로 남았지요. 함께 팔던 '오뎅'은 일본에서 들어온 말이라, 국립국어원은 '어묵'으로 다듬어 쓰기를 권하고 있습니다.",
+   "그날 밤 두 사람은 아내를 잃은 서른 대여섯 살 사내와 함께 여관에 들고, 이튿날 아침 사내는 끝내 깨어나지 못합니다. 구운 참새와 뜨거운 국물로 잠시 몸을 녹였어도, 1964년 서울의 겨울은 서로를 붙잡아 주지 못했지요. 천막 한 장이 막아 준 건 바람뿐이었습니다."
+  ],
+  "try": "오늘 한술 — 추운 저녁, 따끈한 어묵 국물 한 컵으로 언 손을 녹여 보세요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0027958",
+   "https://blog.namanecard.com/pojangmacha-korean-tent-bar-history-ko/",
+   "https://www.wikitree.co.kr/articles/1037280",
+   "https://en.wikipedia.org/wiki/Pojangmacha"
+  ],
+  "short": {
+   "hook": "김승옥의 「서울, 1964년 겨울」, 겨울밤 포장마차에서 처음 만난 두 사내가 군참새를 안주로 술을 마셔요.",
+   "lines": [
+    "소설은 이렇게 시작합니다. 밤이 되면 거리에 나타나는 선술집, 오뎅과 군참새를 파는 포장마차.",
+    "구청 직원 '나'와 대학원생 '안'은 그곳에서 처음 만나, 쓸데없는 이야기로 겨울밤을 버팁니다.",
+    "군참새는 털을 뽑아 통째로 굽거나 꼬치에 꿴 참새구이, 뼈째 오독오독 씹어 먹던 값싼 안주였어요.",
+    "1970년대 초 무렵까지 서울 포장마차의 인기 안주였다가, 차츰 메뉴에서 사라졌다고 전해집니다.",
+    "천막 한 장 아래 잠시 몸을 녹이던 그 밤, 1964년 서울의 겨울은 참 추웠습니다."
+   ],
+   "outro": "오늘 문학늬우스에서 그 겨울밤 포장마차 이야기를 더 만나 보세요.",
+   "thumb": [
+    "포장마차에서",
+    "사라진 안주"
+   ],
+   "title": "「서울, 1964년 겨울」 군참새, 포장마차에서 사라진 안주 | 문학 한술 #김승옥 #서울1964년겨울 #소설속음식 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "밤이면 밤마다 나의 거울을 / 손바닥으로 발바닥으로 닦아 보자.",
+   "writer": "윤동주",
+   "work": "참회록",
+   "year": 1942,
+   "note": "하루를 마치고 마음의 거울을 한 번 닦아 보세요. 내일의 내가 조금 더 또렷해질 거예요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%EC%B0%B8%ED%9A%8C%EB%A1%9D"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "산은 옛 산이로되 물은 옛 물이 아니로다 / 주야에 흐르거든 옛 물이 있을쏘냐 / 인걸도 물과 같아야 가고 아니 오노매라",
+   "writer": "황진이",
+   "work": "산은 옛 산이로되(시조)",
+   "year": "16세기",
+   "note": "흘러간 것을 붙잡기보다 오늘 곁에 있는 사람에게 다정한 말 한마디를 건네 보세요.",
+   "sources": [
+    "https://repository.sungshin.ac.kr/bitstream/2025.oak/7352/2/%ed%99%a9%ec%a7%84%ec%9d%b4%20%ec%8b%9c%ec%a1%b0%ec%9d%98%20%ea%b5%90%ec%88%98%20%c2%b7%20%ed%95%99%ec%8a%b5%20%eb%b0%a9%ec%95%88%20%ec%97%b0%ea%b5%ac.pdf"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "범",
+   "text": "꽃이 지기로소니 / 바람을 탓하랴",
+   "writer": "조지훈",
+   "work": "낙화",
+   "year": 1946,
+   "note": "일이 뜻대로 안 풀린 날엔 남 탓 대신 숨을 한 번 고르세요. 지는 꽃도 아름답습니다.",
+   "sources": [
+    "https://kbmaeil.com/article/202004200276734",
+    "https://sgsg.hankyung.com/article/2024030864911"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "책만 한 군함은 없다네 / 우리를 먼 땅으로 데려가 줄",
+   "orig": "There is no Frigate like a Book / To take us Lands away",
+   "translator": "금로동 옮김",
+   "writer": "에밀리 디킨슨",
+   "work": "책만 한 군함은 없다네(There is no Frigate like a Book)",
+   "year": "1873년경",
+   "note": "멀리 떠나고 싶은 날엔 책 한 권을 펼쳐 보세요. 몇 쪽이면 다른 나라에 닿아 있을 거예요.",
+   "sources": [
+    "https://www.poetryfoundation.org/poems/52199/there-is-no-frigate-like-a-book-1286"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "비가 온다 / 오누나 / 오는 비는 / 올지라도 한 닷새 왔으면 좋지.",
+   "writer": "김소월",
+   "work": "왕십리",
+   "year": 1923,
+   "note": "서두르지 않아도 괜찮은 날이에요. 내리는 비처럼 천천히, 오래 머물러 보세요.",
+   "sources": [
+    "https://m.seoul.co.kr/news/plan/2022/09/16/20220916015001"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "자비는 억지로 짜내는 것이 아니라 / 하늘에서 땅으로 부드러운 비처럼 떨어지는 것",
+   "orig": "The quality of mercy is not strain'd, / It droppeth as the gentle rain from heaven / Upon the place beneath",
+   "translator": "금로동 옮김",
+   "writer": "윌리엄 셰익스피어",
+   "work": "베니스의 상인(4막 1장)",
+   "year": "1596년경",
+   "note": "오늘은 조금 너그러워져 보세요. 먼저 건넨 이해가 비처럼 돌아옵니다.",
+   "sources": [
+    "https://poets.org/poem/merchant-venice-act-iv-scene-i-quality-mercy-not-strained",
+    "https://en.wikipedia.org/wiki/The_quality_of_mercy"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "나 하늘로 돌아가리라",
+   "writer": "천상병",
+   "work": "귀천",
+   "year": 1970,
+   "note": "오늘 하루를 '아름다운 소풍'처럼 여겨 보세요. 작은 일에도 웃음이 납니다.",
+   "sources": [
+    "https://seoul.co.kr/news/plan/writer/2021/09/06/20210906022001",
+    "https://dh.aks.ac.kr/Edu/wiki/index.php/천상병"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "어머니, / 당신은 그 먼 나라를 알으십니까?",
+   "writer": "신석정",
+   "work": "그 먼 나라를 알으십니까",
+   "year": "1930년대",
+   "note": "마음속 '먼 나라'를 하나 그려 보세요. 꿈꾸는 곳이 있는 사람은 오늘도 덜 지칩니다.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0071224"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "모든 일에는 때가 있고 / 하늘 아래 모든 뜻에는 시기가 있다",
+   "orig": "To every thing there is a season, and a time to every purpose under the heaven",
+   "translator": "금로동 옮김",
+   "writer": "작자 미상",
+   "work": "구약성경 전도서 3장 1절",
+   "year": "고대",
+   "note": "아직 때가 아니라면 조급해하지 마세요. 기다리는 시간도 일의 일부입니다.",
+   "sources": [
+    "https://biblehub.com/ecclesiastes/3-1.htm"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "그녀는 아름다움 속을 걷네, 밤처럼 / 구름 없는 하늘, 별 가득한 밤처럼",
+   "orig": "She walks in beauty, like the night / Of cloudless climes and starry skies",
+   "translator": "금로동 옮김",
+   "writer": "조지 고든 바이런",
+   "work": "그녀는 아름다움 속을 걷네(She Walks in Beauty)",
+   "year": 1815,
+   "note": "오늘 만난 사람에게서 아름다운 점 하나를 찾아 말해 주세요. 하루가 환해집니다.",
+   "sources": [
+    "https://www.poetryfoundation.org/poems/43844/she-walks-in-beauty"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "내 인생은 수정 계단이 아니었단다",
+   "orig": "Life for me ain't been no crystal stair.",
+   "translator": "금로동 옮김",
+   "writer": "랭스턴 휴스",
+   "work": "어머니가 아들에게(Mother to Son)",
+   "year": 1922,
+   "note": "계단이 거칠어도 한 칸씩 오르면 됩니다. 오늘 오른 한 칸을 칭찬해 주세요.",
+   "sources": [
+    "https://www.poetryfoundation.org/articles/88972/langston-hughes-101"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "한 잔 먹세그려 또 한 잔 먹세그려 / 꽃 꺾어 산 놓고 무진무진 먹세그려",
+   "writer": "정철",
+   "work": "장진주사(將進酒辭)",
+   "year": "16세기",
+   "note": "고단한 한 주, 좋은 사람과 따뜻한 차 한 잔 나누며 천천히 쉬어 가세요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0048822"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   10,
+   8
+  ],
+  "words": [
+   {
+    "n": 2,
+    "dir": "across",
+    "r": 1,
+    "c": 4,
+    "a": "스텐코프",
+    "clue": "혹을 떼어 준 소련군 장교"
+   },
+   {
+    "n": 3,
+    "dir": "across",
+    "r": 2,
+    "c": 2,
+    "a": "콩고강",
+    "clue": "『어둠의 심연』의 배가 거슬러 오른 강"
+   },
+   {
+    "n": 7,
+    "dir": "across",
+    "r": 4,
+    "c": 3,
+    "a": "청록집",
+    "clue": "박목월·박두진·조지훈의 3인 시집"
+   },
+   {
+    "n": 8,
+    "dir": "across",
+    "r": 5,
+    "c": 0,
+    "a": "물리학자",
+    "clue": "게리의 직업"
+   },
+   {
+    "n": 9,
+    "dir": "across",
+    "r": 7,
+    "c": 1,
+    "a": "상아",
+    "clue": "커츠가 거둬들이던 코끼리 엄니"
+   },
+   {
+    "n": 12,
+    "dir": "across",
+    "r": 9,
+    "c": 1,
+    "a": "에베레스트",
+    "clue": "세계에서 가장 높은 산"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 4,
+    "a": "템스강",
+    "clue": "말로가 이야기를 들려주는 배가 머문 강"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 2,
+    "c": 3,
+    "a": "고려청자",
+    "clue": "이인국이 브라운에게 내민 선물"
+   },
+   {
+    "n": 5,
+    "dir": "down",
+    "r": 3,
+    "c": 5,
+    "a": "빈집",
+    "clue": "'가엾은 내 사랑'이 갇힌 곳, 기형도의 시"
+   },
+   {
+    "n": 6,
+    "dir": "down",
+    "r": 4,
+    "c": 1,
+    "a": "퓰리처상",
+    "clue": "「욕망이라는 이름의 전차」가 받은 상"
+   },
+   {
+    "n": 10,
+    "dir": "down",
+    "r": 7,
+    "c": 2,
+    "a": "아체베",
+    "clue": "이 소설을 비판한 나이지리아 작가"
+   },
+   {
+    "n": 11,
+    "dir": "down",
+    "r": 7,
+    "c": 5,
+    "a": "컨택트",
+    "clue": "「네 인생의 이야기」를 옮긴 영화의 우리 제목"
+   }
+  ]
+ }
+}
