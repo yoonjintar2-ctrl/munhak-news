@@ -667,14 +667,5 @@
     "clue": "쓰시마에서 고구마 종자를 보낸 통신사"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-12-01-classic.mp3",
-  "day": "audio/2026-12-01-day.mp3",
-  "modern": "audio/2026-12-01-modern.mp3",
-  "novel": "audio/2026-12-01-novel.mp3",
-  "poem": "audio/2026-12-01-poem.mp3",
-  "sentence": "audio/2026-12-01-sentence.mp3",
-  "writer": "audio/2026-12-01-writer.mp3"
  }
 }
