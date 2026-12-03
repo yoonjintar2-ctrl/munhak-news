@@ -1,0 +1,112 @@
+{
+ "name": "food-2026-12-04",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "김삿갓의 시 한 수, 가난한 집에서 대접받은 멀건 죽 한 그릇에 하늘과 구름이 비쳤어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "김삿갓의 시 한 수, 가난한 집에서 대접받은 멀건 죽 한 그릇에 하늘과 구름이 비쳤어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "삿갓을 쓰고 팔도를 떠돌던 시인 김병연이 어느 산골 가난한 집에서 하룻밤을 묵었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "삿갓을 쓰고 팔도를 떠돌던 시인 김병연이 어느 산골 가난한 집에서 하룻밤을 묵었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "주인이 내온 건 네 다리 소나무 소반 위의 죽 한 그릇. 얼마나 묽었던지 그 속에 하늘빛과 구름 그림자가 어른거렸지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "주인이 내온 건 네 다리 소나무 소반 위의 죽 한 그릇. 얼마나 묽었던지 그 속에 하늘빛과 구름 그림자가 어른거렸지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "부끄러워하는 주인에게 시인은 말합니다. 면목 없다 하지 마오, 나는 물에 거꾸로 비친 청산을 사랑하오. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "부끄러워하는 주인에게 시인은 말합니다. 면목 없다 하지 마오, 나는 물에 거꾸로 비친 청산을 사랑하오. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "죽은 흉년엔 곡식을 아껴 여럿이 나눠 먹던 음식이었고, 궁궐에선 이른 아침 잣죽 같은 귀한 죽을 올리기도 했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "죽은 흉년엔 곡식을 아껴 여럿이 나눠 먹던 음식이었고, 궁궐에선 이른 아침 잣죽 같은 귀한 죽을 올리기도 했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "가진 것 없는 사람이 내놓은 한 그릇을, 시인은 세상에서 가장 넓은 그릇으로 받아 주었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "가진 것 없는 사람이 내놓은 한 그릇을, 시인은 세상에서 가장 넓은 그릇으로 받아 주었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "오늘 문학늬우스에서 김삿갓의 죽 한 그릇 이야기를 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "오늘 문학늬우스에서 김삿갓의 죽 한 그릇 이야기를 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
