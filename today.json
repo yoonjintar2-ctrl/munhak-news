@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "no": 22,
+ "date": "2026-12-05",
+ "no": 23,
  "publisher": {
   "name": "윤진탈",
   "org": "지구별"
@@ -9,628 +9,648 @@
   "name": "금로동",
   "title": "기자"
  },
- "lead": "12월 넷째 날, 금요일 아침입니다. 백석은 눈 맞은 '굳고 정한 갈매나무'를 생각하고, 김소월은 부르다가 죽을 이름을 부릅니다. 1분 문학은 마지막 독 대신 스스로 가마에 든 「독 짓는 늙은이」와, 모든 것을 잃고도 늙은 소와 밭을 가는 위화의 『인생』이에요.",
+ "lead": "12월 다섯째 날, 토요일 아침입니다. 오늘 태어난 크리스티나 로세티는 '나를 기억해 줘요'라고 말하고, 이상화는 '나의 침실로 가자'고 마돈나를 부릅니다. 1분 문학은 궁궐 담장 안의 금지된 사랑 「운영전」과, 기억이 80분뿐인 박사가 수식으로 건네는 사랑 『박사가 사랑한 수식』이에요.",
  "sentence": {
-  "text": "그 드물다는 굳고 정한 갈매나무라는 나무를 생각하는 것이었다",
+  "text": "아, 어린애 가슴처럼 세월 모르는 나의 침실로 가자, 아름답고 오랜 거기로.",
   "speaker": "시의 화자",
-  "work": "남신의주 유동 박시봉방",
-  "writer": "백석",
-  "year": 1948,
+  "work": "나의 침실로",
+  "writer": "이상화",
+  "year": 1923,
   "origin": "국내",
-  "meaning": "모든 것을 잃은 화자가 마지막에 떠올리는 것은 눈을 맞고 홀로 선 갈매나무입니다. 꺾이지 않고 곧게 서 있고 싶은 마음을 나무 한 그루에 기대어 말하는 것이지요.",
-  "context": "해방 뒤 1948년 잡지 『학풍』에 실린 시의 맨 끝 구절입니다. 아내도 집도 없이 남의 집 셋방에 든 화자가 쌀랑한 방에서 자신을 돌아보다 이 나무를 생각하지요(저작권이 살아 있어 짧게 인용).",
-  "craft": "제목이 편지 겉봉의 주소 그대로입니다. 남의 집에 얹혀사는 처지를 주소 한 줄로 보여 준 뒤, 길게 이어지던 자책을 '굳고 정한'이라는 단단한 말 하나로 일으켜 세우지요.",
+  "meaning": "화자가 '마돈나'에게 함께 가자고 청하는 침실은 그냥 방이 아닙니다. 세월도 슬픔도 닿지 않는, 어린아이 가슴처럼 맑은 곳이지요. 괴로운 현실에서 벗어나 다시 태어나고 싶은 간절함이 담겼습니다.",
+  "context": "1923년 동인지 『백조』 3호에 실린 시의 끝 무렵 구절입니다. 밤새 마돈나를 기다리던 화자는 먼동이 트기 전에 오라고 거듭 재촉하다가, 꿈과 목숨이 다르지 않으니 그곳으로 가자고 청하지요.",
+  "craft": "'마돈나'를 거듭 부르는 부름말과 '오너라', '가자' 같은 재촉이 숨 가쁘게 이어집니다. 그 끝에 침실을 '부활의 동굴'이라 부르며, 사랑 노래를 새로 태어나고 싶은 갈망으로까지 끌어올리지요.",
   "sources": [
-   "https://encykorea.aks.ac.kr/Article/E0071114",
-   "https://www.hangyo.com/news/article.html?no=87630"
+   "https://encykorea.aks.ac.kr/Article/E0011428",
+   "https://encykorea.aks.ac.kr/Article/E0044635",
+   "https://ko.wikisource.org/wiki/%EB%B6%84%EB%A5%98:1923%EB%85%84_%EC%9E%91%ED%92%88"
   ]
  },
  "poem": {
-  "title": "초혼(招魂)",
-  "writer": "김소월",
-  "year": 1925,
-  "origin": "국내",
-  "book": "1925년 김소월이 생전에 펴낸 단 한 권의 시집 『진달래꽃』에 실렸습니다",
+  "title": "기억해 줘요",
+  "title_orig": "Remember",
+  "writer": "크리스티나 로세티",
+  "year": 1862,
+  "origin": "국외",
+  "book": "1862년 로세티의 첫 시집 『고블린 시장과 그 밖의 시들』에 실렸습니다",
   "public_domain": true,
-  "translator": null,
+  "translator": "금로동 옮김",
+  "orig_lang": "영어",
   "lines": [
-   "산산이 부서진 이름이여!",
-   "허공중에 헤어진 이름이여!",
-   "불러도 주인 없는 이름이여!",
-   "부르다가 내가 죽을 이름이여!",
+   "기억해 줘요, 내가 멀리 떠나가거든,",
+   "저 고요한 나라로 아주 멀리 떠나가거든.",
+   "당신이 더는 내 손을 잡을 수 없고,",
+   "나도 가려다 반쯤 돌아서 머무를 수 없게 되거든.",
+   "기억해 줘요, 당신이 날마다 들려주던",
+   "우리 앞날의 계획을 더는 말할 수 없게 되거든.",
+   "그저 기억만 해 줘요. 당신도 알지요,",
+   "그때는 타이르기도 빌기도 늦으리란 걸.",
    "",
-   "심중에 남아 있는 말 한마디는",
-   "끝끝내 마저 하지 못하였구나.",
-   "사랑하던 그 사람이여!",
-   "사랑하던 그 사람이여!",
-   "",
-   "붉은 해는 서산마루에 걸리었다.",
-   "사슴의 무리도 슬피 운다.",
-   "떨어져 나가 앉은 산 위에서",
-   "나는 그대의 이름을 부르노라.",
-   "",
-   "설움에 겹도록 부르노라.",
-   "설움에 겹도록 부르노라.",
-   "부르는 소리는 비껴가지만",
-   "하늘과 땅 사이가 너무 넓구나.",
-   "",
-   "선 채로 이 자리에 돌이 되어도",
-   "부르다가 내가 죽을 이름이여!",
-   "사랑하던 그 사람이여!",
-   "사랑하던 그 사람이여!"
+   "그래도 당신이 한동안 나를 잊었다가",
+   "나중에 떠올리게 되거든, 슬퍼하지 말아요.",
+   "어둠과 썩어 감이 내가 한때 품었던 생각의",
+   "자취를 조금이라도 남겨 둔다면,",
+   "당신이 기억하며 슬퍼하는 것보다",
+   "차라리 잊고 웃는 편이 훨씬 나으니까요."
   ],
-  "img": "img/2026-12-04-poem.jpg",
-  "video": "img/2026-12-04-poem.mp4",
-  "alt": "해 질 녘 외딴 바위 봉우리에서 두루마기 차림의 상투 튼 젊은 사내가 두 손을 입가에 모아 먼 능선에 걸린 큰 해 쪽으로 누군가를 부르고, 골짜기에는 사슴 세 마리가 고개를 들썩이며 갈대가 흔들리고 새 한 마리가 난다",
-  "ai": "A lone young Korean man in a long white durumagi coat stands on an isolated mountain peak at sunset, hands cupped around his mouth, calling out toward the vast sky. Red sun on a distant ridge, a few deer in the valley below, reeds bending in the wind.",
-  "analysis": "'초혼'은 사람이 숨을 거두면 지붕에 올라 그 이름을 세 번 부르던 옛 장례 풍속, 고복(皐復)을 가리킵니다. 시인은 그 의식을 빌려 떠난 사람의 이름을 목이 터져라 부르지요. 느낌표가 줄마다 박히고 같은 말이 겹쳐 울리는 동안 부르는 소리는 비껴가기만 하고, 하늘과 땅 사이는 너무 넓습니다. 끝내 돌이 되어도 부르겠다는 마지막 연은 망부석 전설을 떠올리게 하지요.",
-  "oneline": "이름 하나를 이렇게까지 크게 부른 시가 또 있을까요. 읽고 나면 목이 멥니다.",
+  "lines_orig": [
+   "Remember me when I am gone away,",
+   "Gone far away into the silent land;",
+   "When you can no more hold me by the hand,",
+   "Nor I half turn to go yet turning stay.",
+   "Remember me when no more day by day",
+   "You tell me of our future that you plann'd:",
+   "Only remember me; you understand",
+   "It will be late to counsel then or pray.",
+   "",
+   "Yet if you should forget me for a while",
+   "And afterwards remember, do not grieve:",
+   "For if the darkness and corruption leave",
+   "A vestige of the thoughts that once I had,",
+   "Better by far you should forget and smile",
+   "Than that you should remember and be sad."
+  ],
+  "img": "img/2026-12-05-poem.jpg",
+  "video": "img/2026-12-05-poem.mp4",
+  "alt": "가을 나무가 선 언덕길에서 긴 치마에 목도리를 두른 여인이 떠나려다 반쯤 돌아서 손을 들고, 외투 차림의 사내가 한 손을 내밀다 멈춘다. 낙엽이 흩날리고 풀이 흔들리며 새 한 마리가 난다",
+  "ai": "Two people on a quiet English country lane in autumn, 1860s: a young woman in a long dark dress and shawl half turns back while walking away, raising one hand; a young man in a frock coat reaches out a hand toward her. Falling leaves, bare trees, distant hills.",
+  "analysis": "열네 줄 이탈리아식 소네트입니다. 앞 여덟 줄은 '기억해 줘요'를 되풀이하며 붙잡고, 아홉째 줄의 '그래도(Yet)'에서 마음이 돌아서 마지막엔 '잊고 웃어도 좋다'고 놓아줍니다. 로세티가 스무 살이 되기 전 1849년에 썼다고 알려진 시로, 죽음을 '고요한 나라'라 부르는 담담한 말씨 속에 남겨질 사람의 슬픔까지 먼저 헤아리는 배려가 담겼지요.",
+  "oneline": "붙잡던 손을 마지막 여섯 줄에서 스르르 놓아주는 시. 이런 작별 인사를 받으면 오히려 잊을 수가 없잖아요 ㅠㅠ",
   "sources": [
-   "https://ko.wikisource.org/wiki/%EC%A7%84%EB%8B%AC%EB%9E%98%EA%BD%83_(%EC%8B%9C%EC%A7%91)/%EC%B4%88%ED%98%BC",
-   "https://encykorea.aks.ac.kr/Article/E0057085"
+   "https://rpo.library.utoronto.ca/poems/remember",
+   "https://poets.org/poet/christina-rossetti",
+   "https://interestingliterature.com/2016/01/25/a-short-analysis-of-christina-rossettis-remember/"
   ]
  },
  "novel": {
-  "title": "제인 에어",
-  "title_orig": "Jane Eyre",
-  "writer": "샬럿 브론테",
-  "year": 1847,
+  "title": "레 미제라블",
+  "title_orig": "Les Misérables",
+  "writer": "빅토르 위고",
+  "year": 1862,
   "origin": "국외",
-  "where": "1847년 런던 스미스 엘더 출판사에서 '커러 벨'이라는 남자 이름 필명으로 펴낸 장편소설",
-  "quote": "독자여, 나는 그와 결혼했다. 조용한 결혼식이었다. 그와 나, 목사와 서기만이 그 자리에 있었다.",
-  "orig": "Reader, I married him. A quiet wedding we had: he and I, the parson and clerk, were alone present.",
+  "where": "1862년, 위고가 망명지 건지섬에서 완성해 펴낸 장편소설",
+  "quote": "장 발장, 나의 형제여, 당신은 이제 악이 아니라 선에 속한 사람이오. 내가 사는 것은 당신의 영혼이오.",
+  "quote_orig": "Jean Valjean, mon frère, vous n'appartenez plus au mal, mais au bien. C'est votre âme que je vous achète.",
   "translator": "금로동 옮김",
-  "img": "img/2026-12-04-novel.jpg",
-  "video": "img/2026-12-04-novel.mp4",
-  "alt": "비 내리는 창과 불꽃 일렁이는 벽난로, 촛불이 있는 옛 영국 저택 거실에서 안락의자에 눈을 감고 앉은 검은 곱슬머리 사내의 손을, 쪽머리에 긴 치마를 입은 작은 여인이 곁에 서서 맞잡고 있다",
-  "ai": "Two people in a dim English country manor parlor, 1840s: a small young woman in a plain grey dress holds the hand of a broad dark-haired man seated in an armchair by the fireplace, his eyes closed. Fire burning, candles, rain on the window.",
-  "context": "소설의 마지막 장, 38장의 첫 문장입니다. 고아로 자라 가정교사가 된 제인은 손필드 저택 주인 로체스터와 사랑에 빠지지만 결혼식 날 그에게 아내가 있다는 사실을 알고 떠납니다. 몇 해 뒤 저택이 불타 앞을 못 보게 된 그를 찾아가지요.",
-  "analysis": "'독자여'라고 불쑥 말을 거는 이 한 줄에서 주어는 '나'입니다. '그가 나와 결혼했다'가 아니라 '내가 그와 결혼했다'고 적은 것이지요. 가난하고 작고 예쁘지 않은 여자가 자기 이야기의 주인으로 서는 순간입니다. 1847년 남자 이름 필명으로 나온 이 소설은 곧바로 화제가 되었고, 사랑보다 자존을 먼저 고른 여주인공의 목소리는 지금도 낡지 않았습니다.",
+  "img": "img/2026-12-05-novel.jpg",
+  "video": "img/2026-12-05-novel.mp4",
+  "alt": "촛불이 일렁이는 소박한 주교관 방에서 흰머리의 늙은 주교가 은촛대 두 개를 내밀고, 모자에 낡은 조끼 차림의 덥수룩한 사내가 놀란 얼굴로 받으려 손을 뻗는다. 문가에는 제복 입은 헌병이 서 있고, 벽난로 불과 촛불이 흔들린다",
+  "ai": "Three people in a humble 1815 French bishop's dining room: an old white-haired bishop in a black cassock holds out two silver candlesticks, a rough bearded ex-convict in a worn vest and cap reaches out in astonishment, a gendarme in uniform stands by the door. Candles, fireplace.",
+  "context": "열아홉 해 옥살이 끝에 풀려난 장 발장은 어디서도 받아 주지 않다가 미리엘 주교의 집에서 하룻밤을 묵고, 그 밤 은식기를 훔쳐 달아납니다. 헌병에게 붙잡혀 끌려오자 주교는 '은촛대는 왜 두고 갔느냐'며 촛대까지 내주고, 헌병이 떠난 뒤 나직이 이 말을 건네지요.",
+  "analysis": "빵 한 덩이를 훔친 죄로 시작된 열아홉 해가 장 발장을 세상에 대한 미움으로 굳혀 놓았습니다. 주교는 벌 대신 은촛대를 건네며 '산다'는 장사꾼의 말로 그의 영혼을 되사지요. 위고는 이 짧은 장면 하나로, 법이 하지 못한 일을 자비가 해낸다는 소설 전체의 물음을 세웁니다. 은촛대는 끝까지 그의 곁에 남아 마지막 밤에도 불을 밝힙니다.",
   "sources": [
-   "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/text/chapter-38",
-   "https://www.gutenberg.org/ebooks/1260",
-   "https://www.history.com/this-day-in-history/october-19/jane-eyre-is-published",
-   "https://blog.nls.uk/?p=8372"
+   "https://www.gutenberg.org/ebooks/17489",
+   "https://en.wikipedia.org/wiki/Bishop_Myriel",
+   "https://www.britannica.com/biography/Victor-Hugo/Exile-1851-70"
   ]
  },
  "writer": {
-  "name": "백석",
-  "life": "1912–1996",
-  "bio": "본명은 백기행. 평안북도 정주에서 태어나 오산학교를 다녔고, 일본 아오야마 학원에서 영문학을 공부했습니다. 조선일보 기자로 일하던 1936년 시집 『사슴』을 100부만 찍어 냈지요. 평안도 사투리와 음식, 풍속을 그대로 시에 담았고, 해방 뒤 북에 남아 번역과 동시를 쓰다 1996년 세상을 떠났습니다.",
+  "name": "이상화",
+  "life": "1901–1943",
+  "bio": "1901년 대구에서 태어났습니다. 1922년 동인지 『백조』에 참여해 시를 발표했고, 이듬해 도쿄에서 프랑스어를 공부하다 관동 대지진 때 조선인 학살을 겪고 돌아왔지요. 1926년 『개벽』에 「빼앗긴 들에도 봄은 오는가」를 실어 식민지의 아픔을 노래했고, 대구에서 교사로 일하다 1943년 세상을 떠났습니다.",
   "works": [
-   "사슴",
-   "나와 나타샤와 흰 당나귀",
-   "남신의주 유동 박시봉방"
+   "나의 침실로",
+   "빼앗긴 들에도 봄은 오는가",
+   "역천"
   ],
-  "link": "오늘의 문장 「남신의주 유동 박시봉방」을 썼습니다. 북에 남은 탓에 남쪽에서는 오래 이름조차 쓰기 어려웠고, 1988년 해금된 뒤에야 다시 널리 읽히게 되었지요.",
-  "img": "img/2026-12-04-writer.png",
-  "alt": "얼굴 세부 없이 그린, 긴 외투에 곱슬한 머리를 한 청년이 눈 내리는 밤 앙상한 나무 곁에 선 실루엣 펜화",
+  "link": "오늘의 문장 「나의 침실로」를 썼습니다. 탐미적인 사랑 노래로 출발한 시인이 몇 해 뒤 '빼앗긴 들'을 노래하게 되는 길을 함께 떠올려 보면 좋겠어요.",
+  "img": "img/2026-12-05-writer.png",
+  "alt": "얼굴 세부 없이 그린, 짧은 머리에 두루마기를 입은 청년이 밤하늘 초승달 아래 창가에 서 있는 실루엣 펜화",
   "sources": [
-   "https://dh.aks.ac.kr/Edu/wiki/index.php/%EB%B0%B1%EC%84%9D",
-   "https://ko.wikisource.org/wiki/%EC%A0%80%EC%9E%90:%EB%B0%B1%EC%84%9D",
-   "https://www.wikipedia.org/wiki/Baek_Seok",
-   "https://m.seoul.co.kr/news/2012/07/26/20120726031007"
+   "https://encykorea.aks.ac.kr/Article/E0044635",
+   "https://library.ltikorea.or.kr/writer/201112",
+   "https://en.wikipedia.com/wiki/Yi_Sang-hwa"
   ]
  },
  "trivia": [
   {
-   "q": "『제인 에어』는 처음 나올 때 샬럿 브론테의 본명으로 출간되었다.",
+   "q": "크리스티나 로세티의 오빠는 화가이자 시인인 단테 가브리엘 로세티다.",
+   "a": "O",
+   "why": "라파엘 전파를 이끈 화가 단테 가브리엘 로세티가 오빠입니다. 크리스티나는 오빠 그림의 모델이 되기도 했지요."
+  },
+  {
+   "q": "「운영전」은 지은이가 밝혀진 소설이다.",
    "a": "X",
-   "why": "'커러 벨(Currer Bell)'이라는 남자 이름 같은 필명으로 나왔습니다. 동생 에밀리·앤도 '엘리스 벨', '액턴 벨'이라는 필명을 썼지요."
+   "why": "작자 미상의 한문 소설입니다. 선비 유영이 꿈속에서 운영과 김 진사의 이야기를 듣는 몽유록 형식이라 '수성궁몽유록'이라고도 불려요."
   },
   {
-   "q": "시인 백석의 본명은 백기행이다.",
+   "q": "빅토르 위고는 『레 미제라블』을 망명지 건지섬에서 완성했다.",
    "a": "O",
-   "why": "평북 정주에서 태어난 백기행이 '석(石)'이라는 이름으로 시를 썼습니다. 1936년 첫 시집 『사슴』은 100부 한정판이었지요."
-  },
-  {
-   "q": "위화의 소설 『인생』을 옮긴 장이머우 감독의 영화는 칸 영화제에서 상을 받았다.",
-   "a": "O",
-   "why": "1994년 영화 「인생(活着)」은 칸 영화제 심사위원대상을 받았고, 주인공 푸구이를 맡은 거유는 남우주연상을 받았습니다."
+   "why": "나폴레옹 3세에 맞서 망명한 위고는 영국 해협의 건지섬 오트빌 하우스에서 이 소설을 마무리해 1862년에 펴냈습니다."
   }
  ],
  "trivia_sources": [
-  "https://blog.nls.uk/?p=8372",
-  "https://dh.aks.ac.kr/Edu/wiki/index.php/%EB%B0%B1%EC%84%9D",
-  "https://www.festival-cannes.com/en/f/huozhe/",
-  "https://www.wikipedia.org/wiki/To_Live_(1994_film)"
+  "https://en.wikipedia.org/wiki/Christina_Rossetti",
+  "https://encykorea.aks.ac.kr/Article/E0040353",
+  "https://www.britannica.com/biography/Victor-Hugo/Exile-1851-70",
+  "https://museums.gov.gg/hauteville"
  ],
- "calendar": "1875년 12월 4일 — 『두이노의 비가』·『말테의 수기』의 시인 라이너 마리아 릴케, 프라하에서 태어나다",
+ "calendar": "1830년 12월 5일 — 「기억해 줘요」·『고블린 시장』의 시인 크리스티나 로세티, 런던에서 태어나다",
  "calendar_sources": [
-  "https://www.britannica.com/biography/Rainer-Maria-Rilke",
-  "https://poets.org/poet/rainer-maria-rilke",
-  "https://deutschland.de/en/topic/culture/rilke-150-birthday-poet-portrait"
+  "https://www.britannica.com/summary/Christina-Rossetti",
+  "https://poets.org/poet/christina-rossetti",
+  "https://www.poetryfoundation.org/poets/christina-rossetti"
  ],
  "onthisday": [
   {
-   "year": "1795",
-   "title": "『의상철학』의 토머스 칼라일, 스코틀랜드에서 태어나다",
-   "body": "1795년 오늘, 영국 빅토리아 시대의 문필가 토머스 칼라일이 스코틀랜드 에클페한에서 태어났습니다. 『의상철학』, 『프랑스 혁명사』, 『영웅숭배론』으로 한 시대의 사상과 문체에 큰 흔적을 남겼지요.",
+   "year": "1870",
+   "title": "『삼총사』의 알렉상드르 뒤마 세상을 떠나다",
+   "body": "1870년 오늘, 프랑스 작가 알렉상드르 뒤마(아버지)가 디에프 근처 퓌에서 세상을 떠났습니다. 『삼총사』와 『몽테크리스토 백작』으로 신문 연재소설의 황금기를 이끌었고, 2002년 유해가 파리 팡테옹으로 옮겨졌지요.",
    "sources": [
-    "https://www.britannica.com/biography/Thomas-Carlyle",
-    "https://www.nrscotland.gov.uk/research/learning/hall-of-fame/hall-of-fame-a-z/carlyle-thomas",
-    "https://en.wikipedia.org/wiki/Thomas_Carlyle"
+    "https://www.britannica.com/biography/Alexandre-Dumas-pere",
+    "https://en.wikipedia.com/wiki/Alexandre Dumas"
    ]
   },
   {
-   "year": "1835",
-   "title": "『에레혼』의 새뮤얼 버틀러 태어나다",
-   "body": "1835년 오늘, 영국 작가 새뮤얼 버틀러가 태어났습니다. 뉴질랜드 목양 생활을 바탕으로 한 풍자 유토피아 소설 『에레혼』과, 사후에 나온 자전적 소설 『만인의 길』로 빅토리아 시대의 위선을 꼬집었지요.",
+   "year": "1934",
+   "title": "『상실』의 조앤 디디온 태어나다",
+   "body": "1934년 오늘, 미국 작가 조앤 디디온이 캘리포니아 새크라멘토에서 태어났습니다. 날카로운 에세이로 1960년대 미국을 기록했고, 남편을 잃은 한 해를 적은 『상실』로 2005년 전미도서상을 받았지요.",
    "sources": [
-    "https://www.britannica.com/summary/Samuel-Butler-English-author-1835-1902",
-    "https://en.wikipedia.org/wiki/Samuel_Butler_(novelist)",
-    "https://teara.govt.nz/biographies/1b55/butler-samuel"
+    "https://en.wikipedia.com/wiki/Joan Didion",
+    "https://www.britannica.com/facts/Joan-Didion",
+    "https://www.mylifetime.com/she-did-that/december-5-1934-joan-didion-was-born"
    ]
   }
  ],
  "classic": {
-  "title": "독 짓는 늙은이",
-  "writer": "황순원",
-  "year": 1950,
+  "title": "운영전",
+  "title_orig": "雲英傳",
+  "writer": "작자 미상",
+  "year": "17세기 무렵",
   "origin": "국내",
-  "where": "1950년 문예지 『문예』에 발표한 단편소설",
-  "oneline": "아내도, 아들도, 마지막 독도 잃은 늙은 옹기장이가 끝내 가마 속에 무릎을 꿇기까지.",
-  "img": "img/2026-12-04-classic.jpg",
-  "video": "img/2026-12-04-classic.mp4",
-  "alt": "산비탈 긴 오름가마 굴뚝에서 연기가 피어오르는 가운데, 상투에 수염 난 늙은 독장이가 걱정스러운 얼굴로 돌아가는 물레 위 큰 독을 빚고, 곁에 쪼그려 앉은 어린 아들이 지켜본다. 말리는 독들이 줄지어 있고 마른 풀이 흔들린다",
-  "ai": "Two people at a Korean countryside pottery: a thin old potter in white baji jeogori and a head cloth sits at a kick wheel shaping a big brown onggi jar with trembling hands, a small boy squats beside him watching. Long hillside kiln with smoke, rows of drying jars.",
+  "where": "조선 중기 무렵 한문으로 쓰인 작자 미상의 소설. '수성궁몽유록'이라고도 불림",
+  "oneline": "시를 짓던 궁녀와 젊은 선비, 높은 궁궐 담장이 끝내 갈라놓은 사랑을 꿈속에서 듣다.",
+  "img": "img/2026-12-05-classic.jpg",
+  "video": "img/2026-12-05-classic.mp4",
+  "alt": "무너진 담과 깨진 기와가 흩어진 옛 궁터 바위 곁에서 갓 쓴 선비가 술병을 곁에 두고 놀라 돌아보고, 그 앞에 한복 차림의 젊은 여인과 두루마기 입은 젊은 선비가 나란히 서 있다. 버드나무 가지와 풀이 흔들리고 꽃잎이 날린다",
+  "ai": "Three people in the ruins of an old Korean palace garden in spring: a poor scholar in a white robe and black gat hat sits by a rock with a wine bottle, looking up in surprise at a young woman in Korean hanbok: short jeogori jacket and long full chima skirt, no sash, standing beside a young scholar. Broken walls, willow.",
   "story": [
-   "어느 시골 마을, 독을 짓는 송 영감은 열에 들뜬 몸으로 움막에 누워 있습니다. 함께 일하던 젊은 조수와 아내가 눈이 맞아 달아나 버린 뒤였지요. 곁에 남은 것은 어린 아들 당손이와, 굽지 못한 채 늘어선 독들뿐이었습니다. 영감은 이를 악물었습니다. 이번 가마만은 기어이 제 손으로 구워 내야 했으니까요. 아직 굽지 않은 날독은 불에 들어가 봐야 제 쓸모를 알 수 있었지요.",
-   "영감은 비틀거리며 일어나 다시 물레 앞에 앉습니다. 발로 물레를 돌리고 흙을 두드리는 손이 자꾸만 떨렸지요. 흙을 이기고 독의 배를 두드려 고르는 일은 수십 년 해 온 일이었지만, 이번에는 한 개를 빚을 때마다 숨이 턱까지 찼습니다. 당손이는 그런 아버지 곁을 떠나지 않고 지켜보았습니다. 영감은 아들을 보며 생각합니다. 이 독들만 잘 구워지면 겨울을 날 수 있다고, 아이를 남의 손에 맡기지 않아도 된다고요.",
-   "이웃 앵두나뭇집 할머니가 죽을 쑤어 들고 와서는 조심스레 말을 꺼냅니다. 아이를 좋은 집에 양자로 보내면 배곯지 않고 공부도 할 수 있을 거라고요. 영감은 버럭 화를 내며 할머니를 쫓아 보냈습니다. 아내는 떠났어도 아들까지 내줄 수는 없었지요. 그러나 할머니가 돌아간 뒤에도 그 말은 영감의 귀에서 오래 떠나지 않았습니다. 제 몸 하나 가누지 못하는 처지에, 아이를 굶기지 않을 자신이 없었으니까요.",
-   "드디어 가마에 불을 넣는 날이 왔습니다. 영감은 가마 곁에 웅크리고 앉아 밤새 불을 지켜봅니다. 그런데 가마 속에서 '탕, 탕' 독 튀는 소리가 들려왔어요. 하나, 또 하나. 그 소리는 마치 제 몸 어딘가가 갈라지는 소리처럼 들렸지요. 불을 끄고 꺼내 보니 성한 것은 달아난 조수가 빚어 둔 독들이었고, 영감이 빚은 독은 거의 다 깨져 있었습니다.",
-   "영감은 그 자리에 쓰러졌습니다. 며칠을 앓아누운 끝에, 그는 앵두나뭇집 할머니를 불러 아이를 보내겠노라고 말합니다. 아들이 떠나는 날 아침, 영감은 벽 쪽으로 돌아누워 잠든 척했습니다. 차마 얼굴을 볼 수가 없었지요. 마른 손으로 거적을 움켜쥔 채, 영감은 숨소리마저 죽였습니다. 당손이의 발소리가 멀어지고, 움막에는 영감 혼자 남았습니다."
+   "1601년 봄, 가난한 선비 유영은 술 한 병을 들고 옛 수성궁 터를 찾습니다. 세종의 셋째 아들 안평대군이 살던 화려한 궁이었지만, 임진왜란을 겪은 뒤라 깨진 기와와 무너진 담만 남아 있었지요. 홀로 술을 마시다 바위에 기대 잠든 유영이 눈을 떠 보니, 젊은 선비와 아름다운 여인이 그를 반깁니다. 여인은 자신을 운영이라 소개하고, 눈물을 흘리며 지난 이야기를 들려주기 시작합니다.",
+   "안평대군은 궁녀 열 명을 뽑아 시와 글을 가르쳤습니다. 다만 궁 밖 사람과 만나거나 이름이 바깥에 알려지면 죽음을 면치 못한다고 엄히 일렀지요. 궁녀들은 높은 담장 안에서 시를 지으며 자랐고, 그중에서도 운영의 시는 대군이 특히 아끼는 솜씨였습니다. 담장 밖의 봄은 궁녀들에게 종이 위에서만 피는 꽃이었습니다.",
+   "어느 날 젊은 선비 김 진사가 대군을 찾아와 시를 지었습니다. 곁에서 시중을 들던 운영은 그 모습을 보고 단번에 마음을 빼앗기지요. 김 진사도 병풍 너머의 운영을 잊지 못했습니다. 한 번 마주친 눈길이 담장보다 높은 그리움이 되어, 그날부터 두 사람은 같은 병을 앓기 시작합니다. 운영은 밥을 넘기지 못하고 밤마다 잠을 설쳤지요.",
+   "운영은 마음을 담은 편지를 써 궁 밖을 드나드는 무녀를 통해 전하고, 김 진사도 답장을 보냅니다. 마침내 김 진사는 노비 특의 도움을 받아 밤마다 높은 담을 넘어 운영을 찾아오지요. 들킬까 가슴을 졸이면서도, 둘은 담장 안에서 짧은 밤들을 함께 보냅니다. 운영은 이 사랑이 들키는 날이 곧 목숨이 다하는 날이라는 것을 누구보다 잘 알고 있었습니다.",
+   "하지만 궁녀들 사이에 수군거림이 일고, 대군도 운영의 시에 담긴 그리움을 눈치채기 시작합니다. 두 사람은 함께 달아나기로 하고 운영의 재물을 몰래 궁 밖으로 옮기지만, 그 재물을 맡은 특은 욕심을 품고 빼돌려 버립니다. 그리고 특이 떠벌린 말이 돌고 돌아 대군의 귀에까지 들어가지요. 대군은 그동안 운영이 지은 시를 다시 펼쳐 들고, 행간마다 숨은 한 사람을 찾아냅니다.",
+   "노한 대군은 운영과 한방을 쓰던 궁녀 다섯을 뜰에 불러내 엄히 따져 묻습니다. 궁녀들은 한 사람씩 나서 그리움은 죄가 아니라며 운영을 감싸는 글을 올리고, 대군의 노여움도 조금은 누그러지지요. 운영은 별당에 갇힌 채 그 밤을 맞습니다."
   ],
-  "ending": "그날 밤 영감은 기어서 식어 가는 가마 속으로 들어갑니다. 깨진 독 조각들 사이, 제 독이 놓였던 그 자리에 이르러 그는 무릎을 꿇고 앉았지요. 마치 자신이 마지막 남은 한 개의 독이 되려는 듯이. 영감은 그렇게, 다시는 일어나지 않았습니다.",
-  "why": "평생 독을 지어 온 사람이 독과 함께 무너지는 마지막 장면은 장인의 자존과 늙음의 비애를 한꺼번에 보여 줍니다. 짧지만 오래 남는 황순원 단편의 힘이지요.",
-  "sources": [
-   "https://encykorea.aks.ac.kr/Article/E0016038",
-   "https://www.khan.co.kr/article/201203092021065/amp"
-  ],
+  "ending": "그날 밤, 운영은 스스로 세상을 떠납니다. 소식을 들은 김 진사는 절에 가 운영의 넋을 빌고, 재물을 빼돌린 특이 우물에 빠져 죽은 뒤 끝내 식음을 끊고 운영을 따라가지요. 이야기를 마친 두 사람이 사라지고 유영이 깨어나니, 곁에는 이 사연을 적은 책 한 권만 놓여 있었습니다.",
+  "why": "고전소설 대부분이 행복한 결말로 끝나는 것과 달리, 사랑을 막는 담장 앞에서 비극으로 맺습니다. 궁녀가 제 목소리로 제 사랑을 증언하는 드문 소설이에요.",
   "scenes": [
    {
+    "after": 1,
+    "img": "img/2026-12-05-classic-s1.jpg",
+    "video": "img/2026-12-05-classic-s1.mp4",
+    "alt": "궁궐 정자 마루에 한복 차림의 궁녀 셋이 둘러앉아 붓으로 시를 쓰고, 한 궁녀는 종이를 들어 읽는다. 연못 위로 버들가지가 흔들리고 꽃잎이 날린다",
+    "ai": "Three young Korean palace ladies in hanbok: short jeogori jacket and long full chima skirt, no sash, sit on a wooden pavilion floor writing poems with brushes on paper, one holds up a sheet and reads. Lotus pond, willow branches."
+   },
+   {
     "after": 2,
-    "img": "img/2026-12-04-classic-s1.jpg",
-    "video": "img/2026-12-04-classic-s1.mp4",
-    "alt": "초가 방 안에서 머릿수건에 앞치마를 두른 이웃 할머니가 김이 오르는 죽 그릇을 얹은 소반을 두 손으로 내밀자, 멍석에 앉은 늙은 독장이가 찌푸린 얼굴로 고개를 돌리고 아이는 문가에서 지켜본다. 매달린 조롱박이 흔들리고 호롱불이 깜박인다",
-    "ai": "Three people in a poor Korean thatched hut: an old neighbor woman in an apron and head kerchief offers a small tray with a steaming bowl of porridge, a thin old potter in white clothes sitting on a straw mat turns his face away angrily, a small boy watches by the door."
+    "img": "img/2026-12-05-classic-s2.jpg",
+    "video": "img/2026-12-05-classic-s2.mp4",
+    "alt": "병풍과 서안이 놓인 대군의 사랑방에서 두루마기 차림의 젊은 선비가 붓을 들어 시를 쓰고, 그 곁에 무릎 꿇은 궁녀가 벼루를 받치며 살며시 선비를 바라본다. 촛불이 흔들리고 창밖 매화 가지가 흔들린다",
+    "ai": "Two people in a Korean prince's study: a young scholar in a white durumagi robe writes a poem with a brush at a low desk, a young palace lady in hanbok: short jeogori jacket and long full chima skirt, no sash, kneels beside him holding an inkstone, glancing shyly at him. Folding screen, candle."
    },
    {
     "after": 3,
-    "img": "img/2026-12-04-classic-s2.jpg",
-    "video": "img/2026-12-04-classic-s2.mp4",
-    "alt": "달 뜬 밤, 머릿수건을 쓴 늙은 독장이가 환하게 타오르는 가마 아궁이 앞에 쪼그려 앉아 긴 부지깽이를 불 속으로 밀어 넣는다. 불티가 날아오르고 뒤편에는 독들이 그림자처럼 서 있다",
-    "ai": "Night at a long Korean hillside climbing kiln: a thin old potter in a head cloth crouches before the glowing firing mouth, pushing a long stick into the fire. Sparks rising, big onggi jars silhouetted, moon in the sky."
+    "img": "img/2026-12-05-classic-s3.jpg",
+    "video": "img/2026-12-05-classic-s3.mp4",
+    "alt": "달 밝은 밤, 기와를 얹은 높은 궁궐 담에 사다리가 걸리고 갓 쓴 젊은 선비가 담을 넘으려 하며, 아래에서 노비 차림의 사내가 사다리를 붙잡고 망을 본다. 소나무 가지가 흔들리고 구름이 달을 스친다",
+    "ai": "Two men at night by a tall tiled Korean palace wall under a full moon: a young scholar in a white robe and black gat climbs a wooden ladder over the wall, a servant in rough clothes and headband holds the ladder and looks around. Pine trees, clouds."
    },
    {
-    "after": 4,
-    "img": "img/2026-12-04-classic-s3.jpg",
-    "video": "img/2026-12-04-classic-s3.mp4",
-    "alt": "아침빛이 드는 초가 방에서 늙은 독장이가 짚 거적을 덮고 벽 쪽으로 돌아누워 있고, 열린 문으로 할머니가 아이 손을 잡고 나가는데 아이는 아버지 쪽을 돌아본다. 문가의 무명천이 흔들리고 마당 위로 새가 난다",
-    "ai": "Morning in a Korean thatched hut: an old man lies on the floor under a straw mat facing the wall; through the open door an old woman in a head kerchief leads a small boy away by the hand, the boy looks back sadly."
+    "after": 5,
+    "img": "img/2026-12-05-classic-s4.jpg",
+    "video": "img/2026-12-05-classic-s4.mp4",
+    "alt": "궁궐 뜰에 선 대군 앞에서 한복 차림의 궁녀들이 고개를 숙이고 한 궁녀가 두 손으로 글을 올린다. 처마 끝 풍경과 나뭇가지가 흔들린다",
+    "ai": "A Korean prince in a red official robe and black hat stands in a palace courtyard; several palace ladies in hanbok: short jeogori jacket and long full chima skirt, no sash, bow their heads, one offers a written letter with both hands. Eaves, wind bell."
    }
+  ],
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0040353",
+   "https://oak.chosun.ac.kr/bitstream/2020.oak/15145/2/%3C%EC%9A%B4%EC%98%81%EC%A0%84%3E%EC%97%90%20%EB%82%98%ED%83%80%EB%82%9C%20%EC%9A%95%EB%A7%9D%ED%98%84%EC%8B%9C%20%EC%96%91%EC%83%81.pdf"
   ]
  },
  "modern": {
-  "title": "인생",
-  "title_orig": "活着",
-  "writer": "위화",
-  "year": 1993,
+  "title": "박사가 사랑한 수식",
+  "title_orig": "博士の愛した数式",
+  "writer": "오가와 요코",
+  "year": 2003,
   "origin": "국외",
-  "where": "중국 작가 위화(余華)의 장편소설. 1992년 문예지에 실린 뒤 이듬해 책으로 나왔고, 1994년 장이머우 감독이 영화로 옮김",
-  "oneline": "노름으로 집안을 날린 부잣집 아들이, 격동의 반세기 동안 가족을 하나씩 떠나보내며 끝까지 살아 내는 이야기.",
-  "img": "img/2026-12-04-modern.jpg",
-  "video": "img/2026-12-04-modern.mp4",
-  "alt": "노을 진 논에서 굽은 뿔의 늙은 물소가 나무 쟁기를 끌고, 모자·조끼 차림의 마른 노인이 입을 벌려 노래하며 쟁기를 잡고 뒤따르고, 논둑에 중절모 쓴 젊은이가 걸터앉아 듣는다. 물소 꼬리와 버드나무 가지가 흔들리고 새가 난다",
-  "ai": "Two people at a southern Chinese rice field at sunset: a thin old farmer in worn cotton clothes drives an old water buffalo pulling a wooden plow, singing; a young man in a straw hat sits on the field bank listening. Willow trees, distant village roofs.",
+  "where": "일본 작가 오가와 요코의 장편소설. 2004년 제1회 서점대상을 받았고 2006년 영화로 옮겨짐",
+  "oneline": "기억이 80분밖에 머물지 않는 늙은 수학자와 가사도우미 모자가 수와 야구로 쌓아 올린 한 계절.",
+  "img": "img/2026-12-05-modern.jpg",
+  "video": "img/2026-12-05-modern.mp4",
+  "alt": "책과 종이가 쌓인 낡은 서재에서 쪽지가 잔뜩 붙은 양복 차림의 백발 노인이 안경을 쓰고 앉아 손가락으로 공중에 무언가를 그려 보이고, 앞치마를 두른 젊은 여인과 납작한 머리의 소년이 곁에서 바라본다. 창밖 나뭇가지가 흔들리고 쪽지 끝이 팔랑인다",
+  "ai": "Three people in a cluttered old study in Japan: an elderly white-haired mathematician in a worn suit covered with many small paper notes pinned on it, glasses, explains a number with his finger; a young housekeeper in an apron and a ten-year-old boy watch. Books, papers.",
   "story": [
-   "민요를 모으러 시골을 떠돌던 젊은 '나'는 늙은 소와 함께 밭을 가는 노인을 만납니다. 노인은 소를 '푸구이'라고 불렀는데, 그건 노인 자신의 이름이기도 했지요. 나무 그늘에 앉은 노인은 천천히 제 평생을 들려주기 시작합니다. 소가 걸음을 멈추면 노인은 다른 소들의 이름까지 함께 부르며 일을 재촉했어요. 혼자 일하는 소가 서운하지 않도록요.",
-   "젊은 푸구이는 지주 집안의 철없는 도련님이었습니다. 날마다 노름판을 드나들던 그는 결국 집과 땅을 모두 잃었고, 충격을 받은 아버지는 곧 세상을 떠났지요. 아내 자전은 그런 남편을 원망하면서도 곁을 지켰습니다. 푸구이는 땅을 빌려 부치는 가난한 농사꾼이 되었어요. 비단옷을 입던 손으로 처음 쟁기를 잡던 날, 그는 비로소 땅이 얼마나 무거운지 알게 되었습니다.",
-   "어머니의 약을 지으러 성안에 갔던 날, 푸구이는 국민당 군대에 끌려가 전쟁터를 떠돌게 됩니다. 몇 해 만에 겨우 돌아와 보니 어머니는 이미 세상을 떠났고, 딸 펑샤는 열병을 앓은 뒤 말을 잃었지요. 그사이 혁명이 일어나 그의 땅을 따 갔던 사내는 지주로 몰려 처형당했습니다. 땅을 잃은 덕에 푸구이는 오히려 살아남았어요. 세상이 뒤집히는 동안 푸구이는 그저 가족 곁에서 하루하루를 버티는 일만 생각했습니다.",
-   "그러나 시련은 끝나지 않았습니다. 달리기를 잘하던 아들 유칭은 현장 부인의 출산을 돕는다며 피를 뽑다가 너무 많이 뽑혀 숨을 거둡니다. 말 못 하는 펑샤는 착한 사내 얼시를 만나 시집갔지만, 아이를 낳다가 세상을 떠났지요. 오래 앓던 아내 자전도 결국 푸구이의 곁을 떠났습니다. 무덤이 하나씩 늘 때마다 푸구이는 그 곁에 앉아 한참을 말없이 있었습니다.",
-   "푸구이에게 남은 건 사위 얼시와 어린 외손자 쿠건뿐이었습니다. 늙은 푸구이는 아이를 업고 들에 나가며, 그래도 살아 있으니 살아야 한다고 스스로를 다독였지요. 쿠건은 할아버지를 따라 밭에 나와 콩을 줍고, 소를 보며 깔깔 웃는 아이였습니다. 노인의 목소리는 덤덤했고, 듣는 '나'는 아무 말도 할 수 없었습니다."
+   "가사도우미 회사에서 일하는 '나'는 새 집으로 파견됩니다. 집주인은 예순이 넘은 수학 박사. 1975년 교통사고를 당한 뒤로 그의 기억은 딱 80분만 머문다고 했지요. 낡은 양복 곳곳에는 잊으면 안 될 일을 적은 쪽지들이 클립으로 빼곡히 꽂혀 있었습니다. 지금까지 그 집에 갔던 가사도우미만 아홉 명, 모두 오래 버티지 못했다고요.",
+   "박사는 매일 아침 처음 보는 사람처럼 내게 묻습니다. 신발 치수는 몇이냐고, 생일이 언제냐고. 내 생일 2월 20일의 220과, 박사가 대학에서 상으로 받은 손목시계 뒤에 새겨진 284는 '우애수'라고 했어요. 한쪽의 약수를 모두 더하면 다른 쪽이 되는, 서로를 품은 드문 짝이라고요.",
+   "내게 열 살 아들이 있다는 말을 듣자, 박사는 아이를 혼자 두면 안 된다며 학교가 끝나면 이 집으로 오게 하라고 합니다. 머리 꼭대기가 평평한 아이를 보고는 '루트'라는 별명을 붙여 주지요. 어떤 수든 너그럽게 품어 주는 기호라면서요. 그날부터 현관문을 여는 루트를 박사는 매번 처음 만난 듯 두 팔 벌려 반겼습니다.",
+   "셋은 저녁 식탁에서 수 이야기를 나눕니다. 박사는 루트의 숙제를 봐 주고, 수가 얼마나 아름다운지 들려주지요. 셋을 잇는 또 하나의 끈은 야구였습니다. 박사가 아끼는 한신 타이거스의 투수 에나쓰 유타카의 등 번호 28은, 자기 약수를 더하면 자기가 되는 '완전수'였어요. 박사의 기억 속 에나쓰는 아직 공을 던지고 있었지만, 실제로는 오래전에 은퇴한 뒤였지요.",
+   "하지만 별채에 사는 박사의 형수는 아이까지 드나드는 일을 못마땅해하며 나를 그만두게 합니다. 얼마 뒤 루트가 박사를 찾아간 일로 어른들이 맞서 다투던 순간, 박사는 말없이 쪽지 한 장에 수식 하나를 적어 내밀지요. e의 iπ 제곱 더하기 1은 0. 쪽지를 오래 바라보던 형수는 다툼을 거두고, 나는 다시 그 집으로 돌아갑니다.",
+   "루트의 열한 살 생일, 나와 루트는 박사에게 줄 선물로 에나쓰의 야구 카드를 어렵게 구합니다. 셋이 함께 야구장에도 다녀오지요. 그러나 그 무렵부터 박사의 기억은 80분조차 버티지 못하기 시작합니다. 루트는 그런 박사를 위해 조용히 쪽지를 고쳐 꽂아 줍니다."
   ],
-  "ending": "그러나 얼시는 공사장 사고로 목숨을 잃고, 쿠건마저 어린 나이에 세상을 떠납니다. 홀로 남은 푸구이는 도살장에 끌려가던 늙은 소 한 마리를 사서 제 이름을 붙여 주었지요. 해가 지자 노인은 소를 몰고 노래를 흥얼거리며 들판을 걸어갔고, '나'는 그 노랫소리가 멀어질 때까지 바라보았습니다.",
-  "why": "역사는 한 사람에게서 거의 모든 것을 빼앗아 가지만, 소설은 끝까지 '살아 있음' 자체를 붙잡습니다. 원제 '活着'는 '살아간다'는 뜻이지요.",
-  "sources": [
-   "https://en.wikipedia.com/wiki/Xu_Fengxia",
-   "https://www.wikipedia.org/wiki/To_Live_(1994_film)",
-   "https://www.festival-cannes.com/en/f/huozhe/"
-  ],
+  "ending": "결국 박사는 요양 시설로 옮겨 가고, 기억은 1975년에 멈춰 더는 우리를 새로 기억하지 못합니다. 그래도 나와 루트는 박사가 세상을 떠날 때까지 꼬박꼬박 찾아가 수와 야구 이야기를 나누지요. 박사의 목에는 늘 에나쓰의 카드가 걸려 있었습니다. 세월이 흘러, 루트는 수학 선생님이 되었어요.",
+  "why": "기억이 80분밖에 남지 않아도 사랑하고 가르치는 일은 매번 처음부터 다시 할 수 있다고, 수의 아름다움을 빌려 더없이 다정하게 들려주는 소설입니다.",
   "scenes": [
    {
-    "after": 2,
-    "img": "img/2026-12-04-modern-s1.jpg",
-    "video": "img/2026-12-04-modern-s1.mp4",
-    "alt": "흙벽돌 담 대문 앞, 해진 긴 외투에 모자를 쓴 남자가 보따리를 들고 돌아와 서 있고, 쪽머리·긴 치마의 아내는 눈물을 훔치며, 땋은 머리 어린 딸은 엄마 곁에서 그를 바라본다. 암탉이 모이를 쪼고 빨랫줄 옷이 흔들린다",
-    "ai": "Three people at the gate of a mud-brick house in rural 1940s China: a thin man in a tattered long army coat and cap returns holding a cloth bundle, his wife with a hair bun wipes tears, a small girl with a braid stands beside her silently. Hens, laundry line."
+    "after": 1,
+    "img": "img/2026-12-05-modern-s1.jpg",
+    "video": "img/2026-12-05-modern-s1.mp4",
+    "alt": "책이 쌓인 서재 책상 앞에서 쪽지 붙은 양복의 노박사가 손목시계를 풀어 뒷면을 보여 주고, 앞치마 차림의 여인이 몸을 숙여 들여다본다. 탁상 등 불빛과 창밖 나뭇잎이 흔들린다",
+    "ai": "Two people at a cluttered desk in a Japanese study: an elderly mathematician in a suit covered with paper notes shows the back of his wristwatch, a young housekeeper in an apron leans in to look. Desk lamp, stacks of books."
    },
    {
     "after": 3,
-    "img": "img/2026-12-04-modern-s2.jpg",
-    "video": "img/2026-12-04-modern-s2.mp4",
-    "alt": "시골 흙길에서 조끼 입은 짧은 머리 소년이 팔다리를 휘저으며 달려 흙먼지가 뒤로 일고, 길가의 앞치마·모자 차림 아버지가 손을 높이 들어 흔들며 지켜본다. 짚더미와 수레바퀴, 나무가 보인다",
-    "ai": "Two people on a dirt country road in rural 1950s China: a boy in a vest runs fast with dust behind him, his father in a cap and apron stands by the roadside waving a raised hand. Haystack, cart wheel, trees."
+    "img": "img/2026-12-05-modern-s2.jpg",
+    "video": "img/2026-12-05-modern-s2.mp4",
+    "alt": "작은 다다미 거실 밥상에 셋이 둘러앉아, 노박사가 소년의 공책을 가리키며 설명하고 여인은 밥공기를 든 채 웃는다. 선반 위 라디오에서 야구 중계가 흐르고 김이 오른다",
+    "ai": "Three people at a low dinner table in a small Japanese house: an old man in a suit with paper notes points at a boy's notebook, the boy listens, a young mother holds a rice bowl and smiles. An old radio on a shelf, steam rising."
    },
    {
     "after": 4,
-    "img": "img/2026-12-04-modern-s3.jpg",
-    "video": "img/2026-12-04-modern-s3.mp4",
-    "alt": "저녁 콩밭 사이로 대머리에 조끼 차림 할아버지가 어린 손자를 등에 업고 걷고, 고개가 한쪽으로 기운 외투 차림 젊은 남자가 괭이를 들고 나란히 걷는다. 콩 포기가 흔들리고 바구니와 작은 오두막, 새 세 마리가 보인다",
-    "ai": "Three people walking through a bean field at evening in rural China: a bald old grandfather in a vest carries a small grandson on his back, beside him a young man with his head tilted to one side carries a hoe. Basket, small hut, birds."
+    "img": "img/2026-12-05-modern-s3.jpg",
+    "video": "img/2026-12-05-modern-s3.mp4",
+    "alt": "별채 앞마당에서 지팡이를 쥔 기모노 차림의 나이 든 부인과 앞치마의 여인이 맞서 있고, 그 사이에서 노박사가 쪽지 한 장을 내민다. 소년이 뒤에서 지켜보고, 나무 잎과 쪽지가 바람에 흔들린다",
+    "ai": "Four people in a small Japanese garden: an elderly widow in a kimono with a cane and a young housekeeper in an apron face each other tensely, an old mathematician in a suit holds out a small paper note between them, a boy watches. Trees, wind."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-05-modern-s4.jpg",
+    "video": "img/2026-12-05-modern-s4.mp4",
+    "alt": "야구장 관중석에 앉은 노박사와 여인, 소년이 경기장을 내려다보고, 소년이 팔을 번쩍 든다. 조명탑 아래 깃발이 흔들리고 새가 난다",
+    "ai": "Three people sitting in baseball stadium stands at dusk: an old man in a suit, a young mother, and a boy in a cap raising his arm, looking down at the field. Light towers, pennants fluttering."
    }
+  ],
+  "sources": [
+   "https://wikipedia.com/wiki/The_Housekeeper_and_the_Professor",
+   "https://www.shinchosha.co.jp/book/121523/",
+   "https://www.nature.com/articles/460461b",
+   "https://www.wikipedia.org/wiki/Ogawa_Yoko"
   ]
  },
  "go": {
-  "title": "「귀가 붉어진 한 수」 흑127",
-  "game": "1846년 오사카 대국 (슈사쿠-이노우에 겐난 인세키, 이적국)",
-  "date": "1846-09-11",
-  "black": "슈사쿠 4단(훗날 혼인보 슈사쿠)",
-  "white": "이노우에 겐난 인세키 8단",
-  "result": "흑 2집 승(덤 없음)",
-  "moves": "qd dc pq oc cp cf ep qo pe np po pp op qp oq oo pn qq nq on pm om pl mp mq ol pk lq lr kr lp kq qr rr rs mr nr pr ps qs no mo qr rm rl qs lo mn qr qm or ql qj rj ri rk ln mm qi rq jn ls ns gq go ck kc ic pc nj ke og oh pb qb ng mi mj nd ph qg pg hq hr ir iq hp jr fc lc ld mc lb mb md qf pf qh rg rh sh rf sg pj pi oi oj ni qk ok qe kb jb ka jc ob ja la db cc fe cn gr is fq io ji",
-  "from": 121,
-  "to": 127,
-  "key": 127,
-  "key_label": "K11 (A–T without I, row 1 at bottom)",
-  "lead": "열일곱 살 슈사쿠가 판 한가운데 놓은 한 점에, 명인급 고수의 귀가 붉게 달아올랐다.",
+  "title": "「고금에 짝이 없는 묘수」 백68",
+  "game": "1835년 에도 대국 (혼인보 조와-아카보시 인테쓰, 토혈국)",
+  "date": "1835-07-27",
+  "black": "아카보시 인테쓰 7단",
+  "white": "혼인보 조와 (제12세 혼인보)",
+  "result": "백 불계승",
+  "moves": "cp pq qd ed oc eq qo qk qi op iq dn ep dp do dq co eo fp cq bq br cm gr hp en bp ck dl dk el gn cr dr bs fq go ar hn gm hm gl ek hl di io ho fo ch cd lq pn gc qn dc cc ec cf il gp nq ic fd lc bg bf af bi dj eh",
+  "from": 61,
+  "to": 70,
+  "key": 68,
+  "key_label": "B11",
+  "lead": "스물다섯 살 신예가 명인의 세 수에 무너진 판. 대국 뒤 피를 토하고 쓰러졌다는 '토혈국'입니다.",
   "body": [
-   "1846년 일본 오사카. 열일곱 살 4단 슈사쿠(훗날의 혼인보 슈사쿠)가 당대 최강자로 꼽히던 8단 이노우에 겐난 인세키와 마주 앉았습니다. 덤(뒤에 두는 백에게 얹어 주는 점수) 없이 슈사쿠가 흑을 쥔 판이었지요.",
-   "그림은 121~127수입니다. 백126(J5)이 아래쪽 흑 네 점을 노리자, 흑은 그 돌을 곧장 돌보지 않고 판 한가운데 K11로 날아갔습니다. 오른쪽 백의 두터움(튼튼히 쌓인 세력)을 지우고 위쪽 흑 진영을 넓히며, 아래 네 점까지 멀리서 돕는 한 점이었지요.",
-   "구경꾼 대부분은 백이 이겼다고 보았지만, 바둑을 모르는 한 의사가 \"이 수를 보자 겐난의 귀가 붉어졌다\"며 흑의 승리를 점쳤다고 전합니다. 결과는 흑 2집 승. 이 판은 '귀가 붉어진 대국(이적국)', 흑127은 '이적의 묘수'로 불립니다."
+   "1835년 에도(지금의 도쿄). 명인 자리를 두고 혼인보 가문과 이노우에 가문이 맞서자, 이노우에 겐난 인세키는 젊은 제자 아카보시 인테쓰를 내세워 혼인보 조와와 겨루게 했습니다. 흑을 쥔 인테쓰는 초반에 조금 앞섰지요.",
+   "그림은 61~70수입니다. 흑이 왼쪽에서 선수(상대가 꼭 받아야 하는 수)로 이득을 보려 하자 백68이 B11에 놓입니다. 흑이 손을 뺄 수 없는 수였고, 백70까지 이어지며 백은 왼쪽 위를 안정시키고 먼저 둘 권리를 되찾았지요. 백68·70·78은 '고금에 짝이 없는 묘수'로 불립니다.",
+   "판은 백의 불계승으로 끝났습니다. 대국 뒤 인테쓰가 피를 토하고 곧 스물다섯 나이로 세상을 떠났다고 전해 '토혈국'이라 불리지요. 오래 앓던 병 때문이었으리라는 설도 있습니다."
   ],
-  "lit": "가마 앞에서 끝까지 제 독의 소리를 듣던 「독 짓는 늙은이」처럼, 열일곱 슈사쿠도 이 한 점에 판 전체를 걸었습니다.",
+  "lit": "스승의 뜻을 대신 짊어진 젊은 기사처럼, 「운영전」의 궁녀들도 대군의 뜰에서 제 몫의 무게를 졌습니다.",
   "sources": [
-   "https://en.wikipedia.org/wiki/Ear-reddening_game",
-   "https://goproblems.com/2845",
-   "https://www.smartgo.com/pdf/ear_reddening_game.pdf",
-   "https://britgo.org/bgj/01306",
-   "SGF: https://github.com/Slymaster/masame (public/assets/classics/ear-reddening-1846.sgf, DT[1846-09-11] RE[B+2]); 교차 확인 https://github.com/herzbube/littlego (sgf/Famous games/Ear-reddening game.sgf, RE[B+2], 325수 동일)"
+   "https://en.wikipedia.org/wiki/Blood-vomiting_game",
+   "https://en.wikipedia.org/wiki/Akaboshi_Intetsu",
+   "https://en.wikipedia.org/wiki/Hon%27inb%C5%8D_J%C5%8Dwa",
+   "SGF: https://github.com/herzbube/littlego (sgf/Famous games/Blood-vomiting game.sgf, DT[1835-07-27] RE[W+R], 해설 'W68, W70 and W78')"
   ]
  },
  "man": {
-  "kind": "격투가",
-  "name": "룰런 가드너 (Rulon Gardner)",
-  "sub": "레슬링(그레코로만형) · 미국 와이오밍 · 1971– · 2000 시드니 올림픽 금메달",
-  "img": "img/2026-12-04-man.jpg",
-  "video": "img/2026-12-04-man.mp4",
+  "kind": "배우",
+  "name": "리 마빈 (Lee Marvin)",
+  "sub": "미국 배우 · 미 해병대 출신 · 1924–1987 · 「캣 벌루」 아카데미 남우주연상",
+  "img": "img/2026-12-05-man.jpg",
+  "video": "img/2026-12-05-man.mp4",
   "cap": "3D 삽화",
-  "alt": "매달린 조명이 흔들리고 관중들이 작은 깃발을 흔드는 경기장의 둥근 레슬링 매트 위에서 싱글렛을 입은 큰 체구의 레슬러가 정면을 보며 두 팔을 번쩍 들고, 매트 가장자리에는 벗어 둔 레슬링화 한 켤레가 가지런히 놓여 있다(실제 인물 아님)",
-  "ai": "A big heavyweight wrestler in a singlet stands in the middle of a wrestling mat raising both arms in joy, facing the viewer. A pair of wrestling shoes placed neatly at the edge of the mat, crowd stands with small flags, bright arena lights. Seen from a distance, no facial detail.",
-  "bio": "와이오밍 시골 낙농장에서 아홉 남매의 막내로 태어나 새벽마다 소젖을 짜며 자랐습니다. 2000년 시드니 올림픽 그레코로만형 130kg급 결승에서, 13년 동안 국제 대회에서 한 번도 지지 않은 러시아의 알렉산드르 카렐린을 1대0으로 꺾어 세상을 놀라게 했지요.",
+  "alt": "조명등이 흔들리는 영화 촬영장, 삼각대 위 카메라와 접이식 의자 앞에서 철모를 쓰고 군복을 입은 건장한 사내가 정면을 보고 우뚝 서 있고, 뒤로 야자수 세트와 모래 자루가 보인다(실제 인물 아님)",
+  "ai": "A tall rugged man in a WWII marine uniform and helmet stands firmly facing the viewer on an old Hollywood film set: a movie camera on a tripod, a folding director's chair, studio lights, prop palm trees and sandbags. Seen from a distance, no facial detail.",
+  "bio": "뉴욕에서 태어나 열여덟 살에 학교를 그만두고 해병대에 들어갔습니다. 태평양 전선에서 싸우다 1944년 사이판에서 크게 다쳐 퍼플하트 훈장을 받았지요. 제대 뒤 배관공 조수로 일하던 극장에서 아픈 배우 대신 무대에 섰다가 배우가 되었고, 낮고 거친 목소리의 군인·악역 연기로 '진짜 사나이' 배우의 대명사가 되었습니다.",
   "feats": [
    {
-    "when": "2000.9.27 시드니",
-    "text": "올림픽 3연패의 카렐린을 상대로 단 1점을 지켜 냈습니다. '세기의 이변'이라 불린 승리였지요."
+    "when": "1944.6 사이판",
+    "text": "제4해병사단 소총수로 싸우다 총탄에 맞아 좌골신경을 다쳤습니다. 1년 넘게 해군 병원에서 치료받은 뒤 일병으로 전역했지요."
    },
    {
-    "when": "2002.2 눈보라",
-    "text": "설상차를 타다 와이오밍 산속에서 길을 잃고 영하의 밤을 홀로 버텼습니다. 살아 돌아왔지만 동상으로 발가락 하나를 잃었지요."
+    "when": "1966 아카데미",
+    "text": "서부 코미디 「캣 벌루」에서 술에 전 총잡이와 그 쌍둥이 악당 1인 2역으로 아카데미 남우주연상을 받았습니다."
    },
    {
-    "when": "2004 아테네",
-    "text": "다친 몸으로 다시 올림픽에 나가 동메달을 땄고, 경기 뒤 매트 한가운데 신발을 벗어 두고 은퇴를 알렸습니다."
+    "when": "1967 「특공대작전」",
+    "text": "죄수 열두 명을 이끌고 적진에 뛰어드는 라이스먼 소령을 맡아 전쟁 영화의 얼굴이 되었습니다."
    },
    {
-    "when": "2007 호수",
-    "text": "타고 있던 경비행기가 유타주 파월 호수에 떨어졌지만, 차가운 물속을 헤엄쳐 동료들과 함께 살아남았습니다."
+    "when": "1987 알링턴",
+    "text": "세상을 떠난 뒤 알링턴 국립묘지에 묻혔습니다. 비석에는 배우가 아니라 '해병대 일병'이 새겨져 있지요."
    }
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Rulon_Gardner",
-   "https://olympics.com/en/news/blast-from-the-past-the-dairy-farmer-vs-the-russian-bear",
-   "https://olympics.com/en/news/seven-facts-rulon-gardner-wrestling-olympic-champion",
-   "https://www.spokesman.com/stories/2004/aug/26/gardner-leaves-it-on-mat/",
-   "https://www.si.com/olympics/2020/09/24/rulon-gardner-ups-and-downs-20-years-daily-cover"
+   "https://en.wikipedia.org/wiki/Lee_Marvin",
+   "https://warfarehistorynetwork.com/article/lee-marvin-actor-turned-marine-in-world-war-ii/",
+   "https://arlingtoncemetery.net/?p=38653",
+   "https://www.snopes.com/military/marvin.asp"
   ]
  },
  "food": {
-  "name": "죽",
-  "hanja": "粥",
-  "work": "죽 한 그릇(무제)",
-  "writer": "김병연(김삿갓)",
-  "year": "19세기",
-  "where": "조선 후기, 삿갓을 쓰고 전국을 떠돌던 시인이 하룻밤 묵은 산골 가난한 집",
-  "img": "img/2026-12-04-food.jpg",
-  "video": "img/2026-12-04-food.mp4",
-  "alt": "초가 처마 끝 이엉이 흔들리는 산골집 툇마루, 소반 위 흰 사발에 구름 그림자가 비치는 묽은 흰죽이 김을 피우고, 옆 기둥에는 큰 삿갓과 지팡이가 기대어 있으며 너머로 먼 산과 흐르는 구름이 보인다",
-  "ai": "A small four-legged pine wood tray table on the porch of a Korean thatched cottage in the mountains: one plain white porcelain bowl of very thin watery white rice porridge reflecting the sky and clouds, a brass spoon. A large conical bamboo hat and a walking stick lean nearby, faint steam.",
-  "quote": "네 다리 소나무 소반에 죽 한 그릇, 하늘빛과 구름 그림자가 그 속에 함께 어른거리네",
-  "quote_by": "김삿갓이 가난한 집에서 대접받은 멀건 죽을 두고 지었다고 전하는 칠언절구 첫 두 구(四脚松盤粥一器 天光雲影共徘徊, 금로동 옮김)",
+  "name": "김장 김치",
+  "work": "농가월령가",
+  "writer": "정학유",
+  "year": "1816년 무렵(여러 설)",
+  "where": "조선 후기 농가, 음력 시월 겨울 채비",
+  "img": "img/2026-12-05-food.jpg",
+  "video": "img/2026-12-05-food.mp4",
+  "alt": "초가 마당에 놓인 큰 함지에 절인 배추가 쌓이고, 소반 위 사발에 빨간 김칫소와 배추쌈이 놓였다. 곁에는 장독들이 줄지어 서 있고, 감나무 가지 끝 까치밥 감이 흔들리며 흰 김이 오른다",
+  "ai": "A Korean thatched house yard in late autumn: a large wooden basin piled with halved salted napa cabbages, a small tray with a bowl of red chili kimchi filling and a rolled cabbage leaf wrap, rows of brown onggi jars, a persimmon tree with a few orange persimmons, steam.",
+  "quote": "무 배추 캐어 들여 김장을 하오리라 / 앞냇물에 정히 씻어 염담을 맞게 하소",
+  "quote_by": "「농가월령가」 시월령, 겨울 채비를 이르는 대목",
   "body": [
-   "삿갓을 쓰고 조선 팔도를 떠돈 시인 김병연, 곧 김삿갓은 어느 산골 가난한 집에서 하룻밤 신세를 집니다. 주인이 내온 것은 소반 위 죽 한 그릇. 쌀이 귀해 얼마나 묽었던지, 그릇 속에 하늘과 구름이 비쳤다지요. 시인은 그 멀건 죽을 탓하지 않고 시로 받아 적었습니다.",
-   "죽은 곡식을 물에 오래 끓여 무르게 만든 음식으로, 우리 밥상에서 아주 오래된 음식입니다. 곡식을 아껴 여럿이 나눠 먹을 수 있어 흉년이면 묽은 죽으로 끼니를 잇는 일이 많았지요. 한편 궁중과 양반가에서는 이른 아침 '초조반'으로 잣죽·타락죽 같은 귀한 죽을 먹기도 했습니다.",
-   "이 시의 뒤 두 구는 '주인이여, 면목 없다 말하지 마오 / 나는 청산이 물에 거꾸로 비쳐 오는 것을 사랑하오'로 이어진다고 전합니다. 김삿갓의 시는 입에서 입으로 전해진 것이 많아, 어느 것이 그의 손에서 나왔는지는 여러 설이 있지요.",
-   "부끄러워하는 주인에게 시인은 오히려 그 죽 속에서 하늘과 산을 보았다고 말합니다. 가진 것 없는 사람이 내놓은 한 그릇을, 가진 것 없는 나그네가 세상에서 가장 넓은 그릇으로 받아 준 셈이지요. 멀건 죽 위로 구름이 지나갑니다."
+   "「농가월령가」는 정월부터 섣달까지 달마다 농가에서 할 일을 노래한 긴 가사입니다. 음력 시월에 이르면 들일을 마친 집안이 겨울 채비에 나서지요. 무와 배추를 거둬 앞 냇물에 깨끗이 씻고, 짜지도 싱겁지도 않게 간을 맞추라고 일러 줍니다. 겨울 석 달을 버틸 반찬이 이 며칠에 달려 있었던 셈이에요.",
+   "김장은 겨우내 먹을 김치를 한꺼번에 담그는 일입니다. 푸성귀를 구하기 어려운 겨울을 나려고 늦가을에 배추와 무를 소금에 절이고 양념해 독에 담았지요. 지은이 정학유는 다산 정약용의 둘째 아들로, 농사와 살림의 지혜를 달마다 노래로 엮었습니다.",
+   "김장은 한 집만의 일이 아니었습니다. 이웃과 친척이 품앗이로 모여 배추를 절이고 속을 넣었고, 담근 김치를 서로 나누었지요. 이렇게 함께 담그고 나누는 문화가 인정받아, 김장은 2013년 유네스코 인류무형문화유산에 올랐습니다.",
+   "노래 속 농부들은 무 배추를 씻어 간을 맞추며 다가올 추위를 셈합니다. 겨울을 두려워하는 대신 독마다 김치를 채워 함께 넘을 준비를 하는 것이지요. 12월 첫 주말, 어느 골목에서 배추 절이는 냄새가 나거든 이백 년 전 노래 한 줄을 떠올려 보세요."
   ],
-  "try": "오늘 한술 — 쌀 한 줌을 오래 끓인 흰죽에 간장 한 방울, 추운 아침 속을 데워 보세요.",
+  "try": "오늘 한술 — 갓 버무린 배추 속 한 쌈에 따뜻한 수육 한 점, 김장 날의 맛을 작게 흉내 내 보세요.",
   "sources": [
-   "https://weekly.khan.co.kr/article/201012081801551",
-   "https://kyeonggi.com/article/200904160318910",
-   "https://thewiki.kr/w/김삿갓"
+   "https://encykorea.aks.ac.kr/Article/E0013072",
+   "https://dh.aks.ac.kr/Encyves/wiki/index.php/%EC%A0%95%ED%95%99%EC%9C%A0",
+   "https://theme.archives.go.kr/next/koreaOfRecord/gimjang.do",
+   "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=348595",
+   "https://www.khan.co.kr/article/202111241718001"
   ],
   "short": {
-   "hook": "김삿갓의 시 한 수, 가난한 집에서 대접받은 멀건 죽 한 그릇에 하늘과 구름이 비쳤어요.",
+   "hook": "정학유의 「농가월령가」, 이백 년 전 노래에도 김장하는 날이 나와요.",
    "lines": [
-    "삿갓을 쓰고 팔도를 떠돌던 시인 김병연이 어느 산골 가난한 집에서 하룻밤을 묵었습니다.",
-    "주인이 내온 건 네 다리 소나무 소반 위의 죽 한 그릇. 얼마나 묽었던지 그 속에 하늘빛과 구름 그림자가 어른거렸지요.",
-    "부끄러워하는 주인에게 시인은 말합니다. 면목 없다 하지 마오, 나는 물에 거꾸로 비친 청산을 사랑하오.",
-    "죽은 흉년엔 곡식을 아껴 여럿이 나눠 먹던 음식이었고, 궁궐에선 이른 아침 잣죽 같은 귀한 죽을 올리기도 했어요.",
-    "가진 것 없는 사람이 내놓은 한 그릇을, 시인은 세상에서 가장 넓은 그릇으로 받아 주었습니다."
+    "「농가월령가」는 정월부터 섣달까지 달마다 농가가 할 일을 노래한 긴 가사입니다.",
+    "음력 시월이 되면 노래는 이렇게 이릅니다. 무 배추 캐어 들여 김장을 하오리라.",
+    "앞 냇물에 깨끗이 씻고, 짜지도 싱겁지도 않게 간을 맞추라고요.",
+    "김장은 이웃과 친척이 품앗이로 모여 담그고, 담근 김치를 서로 나누는 일이었어요.",
+    "그 나눔의 문화가 인정받아 김장은 2013년 유네스코 인류무형문화유산이 되었습니다."
    ],
-   "outro": "오늘 문학늬우스에서 김삿갓의 죽 한 그릇 이야기를 더 만나 보세요.",
+   "outro": "오늘 문학늬우스에서 이백 년 전 김장 노래를 더 만나 보세요.",
    "thumb": [
-    "멀건 죽 속에",
-    "하늘이 비쳤다"
+    "이백 년 전",
+    "김장하는 날"
    ],
-   "title": "김삿갓 죽 한 그릇, 멀건 죽에 비친 하늘과 구름 | 문학 한술 #김삿갓 #김병연 #한시 #shorts"
+   "title": "농가월령가 김장, 이백 년 전 노래 속 김장하는 날 | 문학 한술 #김장 #농가월령가 #김치 #shorts"
   }
  },
  "zodiac": [
   {
    "key": "rat",
    "animal": "쥐",
-   "text": "갓 거른 술엔 푸른 거품 동동, / 붉은 진흙 작은 화로 하나. / 저물녘 하늘은 눈이라도 올 듯한데 / 한잔하고 가지 않겠나?",
-   "orig": "綠蟻新醅酒,紅泥小火爐。/ 晚來天欲雪,能飲一杯無?",
-   "translator": "금로동 옮김",
-   "writer": "백거이",
-   "work": "문유십구(問劉十九)",
-   "year": 817,
-   "note": "눈 올 듯한 저녁이면 생각나는 사람에게 먼저 '따뜻한 거 한잔할래?' 하고 말을 건네 보세요.",
+   "text": "잘 가노라 닫지 말며 못 가노라 쉬지 말라 / 부디 긋지 말고 촌음을 아껴 쓰라 / 가다가 중지 곧 하면 아니 감만 못하니라",
+   "writer": "김천택(으로 전함)",
+   "work": "잘 가노라 닫지 말며(시조)",
+   "year": "18세기",
+   "note": "빨리 가지 않아도 괜찮아요. 오늘은 하던 일을 한 걸음만 이어 가 보세요.",
    "sources": [
-    "https://tangshi.tuxfamily.org/baijuyi/0075.html",
-    "https://www.stheadline.com/knowledge/3434216/詩詞賞析白居易問劉十九有朋自遠方來-不亦樂乎"
+    "https://ko.wikisource.org/wiki/%EB%B6%84%EB%A5%98:%EC%8B%9C%EC%A1%B0",
+    "https://m.cafe.daum.net/seoul63/BTzO/15"
    ]
   },
   {
    "key": "ox",
    "animal": "소",
-   "text": "산중에 책력도 없이 / 삼동이 하이얗다.",
-   "writer": "정지용",
-   "work": "인동차(忍冬茶)",
-   "year": 1941,
-   "note": "달력 넘기기 바쁜 12월이지만 오늘 하루쯤은 날짜를 잊고 따뜻한 차 한 잔에 천천히 머물러 보세요.",
+   "text": "세상의 선이 자라나는 것은 / 얼마쯤은 역사에 남지 않는 행동들에 기대고 있다",
+   "orig": "for the growing good of the world is partly dependent on unhistoric acts",
+   "translator": "금로동 옮김",
+   "writer": "조지 엘리엇",
+   "work": "미들마치(마지막 장)",
+   "year": 1872,
+   "note": "아무도 모르게 건넨 작은 친절 하나가 오늘 누군가의 하루를 받쳐 줄지도 몰라요.",
    "sources": [
-    "https://ko.wikisource.org/wiki/%EC%A0%95%EC%A7%80%EC%9A%A9_%EC%8B%9C%EC%A7%91",
-    "https://www.korean.go.kr/nkview/nklife/2003_2/2003_0209.pdf"
+    "https://www.britannica.com/topic/Middlemarch",
+    "https://literaturepage.com/read/middlemarch-873.html"
    ]
   },
   {
    "key": "tiger",
    "animal": "호랑이",
-   "text": "겨울엔 슬픈 이야기가 제일이지요.",
-   "orig": "A sad tale's best for winter.",
+   "text": "백두산 돌은 칼을 갈아 다 닳게 하고 / 두만강 물은 말을 먹여 다 마르게 하리 / 사나이 스물에 나라를 평안케 못 하면 / 훗날 누가 대장부라 불러 주랴",
+   "orig": "白頭山石磨刀盡 / 豆滿江水飮馬無 / 男兒二十未平國 / 後世誰稱大丈夫",
    "translator": "금로동 옮김",
-   "writer": "윌리엄 셰익스피어",
-   "work": "겨울 이야기(2막 1장)",
-   "year": 1611,
-   "note": "긴 겨울밤엔 마음에 묵혀 둔 이야기를 꺼내 보세요. 털어놓고 나면 이야기도 조금은 따뜻해집니다.",
+   "writer": "남이",
+   "work": "북정가(北征歌)",
+   "year": "15세기",
+   "note": "마음속 큰 다짐 하나를 소리 내어 말해 보세요. 말이 먼저 등을 밀어 줄 때가 있어요.",
    "sources": [
-    "https://www.sparknotes.com/shakespeare/%E2%80%8Bwinterstale/quotes/theme/storytelling/",
-    "https://www.folger.edu/the-winters-tale"
+    "https://thewiki.kr/w/남이",
+    "https://weekly.khan.co.kr/article/18760"
    ]
   },
   {
    "key": "rabbit",
    "animal": "토끼",
-   "text": "어느 머언 곳의 그리운 소식이기에 / 이 한밤 소리 없이 흩날리느뇨.",
-   "writer": "김광균",
-   "work": "설야(雪夜)",
-   "year": 1938,
-   "note": "첫눈 소식이 들리면 그리운 이에게 짧은 안부 한 줄을 띄워 보세요. 눈처럼 소리 없이 닿을 거예요.",
+   "text": "한 사람의 마음이 부서지지 않게 막을 수 있다면 / 나는 헛되이 산 것이 아니리라",
+   "orig": "If I can stop one heart from breaking, / I shall not live in vain;",
+   "translator": "금로동 옮김",
+   "writer": "에밀리 디킨슨",
+   "work": "한 사람의 마음이 부서지지 않게(If I can stop one heart from breaking)",
+   "year": 1890,
+   "note": "지쳐 보이는 누군가에게 따뜻한 말 한마디를 먼저 건네 보세요.",
    "sources": [
-    "https://sgsg.hankyung.com/article/2008010297771",
-    "https://encykorea.aks.ac.kr/Article/E0071132"
+    "https://americanliterature.com/author/emily-dickinson/poem/if-i-can-stop-one-heart-from-breaking",
+    "https://etc.usf.edu/lit2go/114/the-poems-of-emily-dickinson-series-one/2323/life-poem-6/"
    ]
   },
   {
    "key": "dragon",
    "animal": "용",
-   "text": "서리와 햇살, 참으로 멋진 날! / 아직 졸고 있나요, 사랑스러운 벗이여?",
-   "orig": "Мороз и солнце; день чудесный! / Еще ты дремлешь, друг прелестный —",
+   "text": "신묘한 꾀는 하늘의 이치를 꿰뚫고 / 기묘한 셈은 땅의 이치를 다하였네 / 싸움에 이겨 공이 이미 높으니 / 만족함을 알거든 그만 그치기를",
+   "orig": "神策究天文 / 妙算窮地理 / 戰勝功旣高 / 知足願云止",
    "translator": "금로동 옮김",
-   "writer": "알렉산드르 푸시킨",
-   "work": "겨울 아침(Зимнее утро)",
-   "year": 1829,
-   "note": "추운 아침일수록 창문을 열고 맑은 햇살을 한번 들여 보세요. 아직 자는 이를 다정히 깨워도 좋아요.",
+   "writer": "을지문덕",
+   "work": "여수장우중문시(與隋將于仲文詩)",
+   "year": 612,
+   "note": "잘 풀리는 날일수록 한 걸음 멈추고 '이만하면 됐다'를 말해 보세요.",
    "sources": [
-    "https://znanierussia.ru/articles/%D0%97%D0%B8%D0%BC%D0%BD%D0%B5%D0%B5_%D1%83%D1%82%D1%80%D0%BE_(%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD)",
-    "https://www.culture.ru/literature/poems/tag-o-zime"
+    "https://encykorea.aks.ac.kr/Article/E0041699",
+    "https://en.wikipedia.org/wiki/%C5%AClchi_Mund%C5%8Fk_hansi"
    ]
   },
   {
    "key": "snake",
    "animal": "뱀",
-   "text": "서러운 서른 살, 나의 이마에 / 불현듯 아버지의 서느런 옷자락을 느끼는 것은,",
-   "writer": "김종길",
-   "work": "성탄제",
-   "year": 1955,
-   "note": "연말엔 나를 위해 눈길을 헤쳐 주던 사람을 떠올려 보세요. 오늘 안부 전화 한 통이면 충분해요.",
+   "text": "그저 바라기는 우리 오래오래 살아 / 천 리 떨어져서도 저 고운 달을 함께 보기를",
+   "orig": "但願人長久 / 千里共嬋娟",
+   "translator": "금로동 옮김",
+   "writer": "소식(소동파)",
+   "work": "수조가두(水調歌頭)",
+   "year": 1076,
+   "note": "멀리 있는 사람에게 오늘 밤 달 사진 한 장 보내 보세요.",
    "sources": [
-    "https://www.imaeil.com/page/view/2004051909215659620",
-    "https://m.seoul.co.kr/news/2017/12/12/20171212030003"
+    "https://sourcebook.stanford.edu/text/su_shi_how_long_full_moon/",
+    "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS3_17.pdf"
    ]
   },
   {
    "key": "horse",
    "animal": "말",
-   "text": "우리는 쉬게 될 거예요! 천사들의 노래를 듣게 될 거예요.",
-   "orig": "Мы отдохнём! Мы услышим ангелов.",
-   "translator": "금로동 옮김",
-   "writer": "안톤 체호프",
-   "work": "바냐 아저씨(4막)",
-   "year": 1897,
-   "note": "한 해를 부지런히 달려온 나에게 '이제 좀 쉬자'고 말해 주세요. 쉬는 것도 한 해의 소중한 일이에요.",
+   "text": "철령 높은 봉에 쉬어 넘는 저 구름아 / 고신 원루를 비 삼아 띄워다가 / 님 계신 구중심처에 뿌려 본들 어떠리",
+   "writer": "이항복",
+   "work": "철령 높은 봉에(시조)",
+   "year": "1618년경",
+   "note": "전하지 못한 마음이 있다면 짧은 글로라도 띄워 보세요.",
    "sources": [
-    "https://znanierussia.ru/articles/%D0%94%D1%8F%D0%B4%D1%8F_%D0%92%D0%B0%D0%BD%D1%8F",
-    "https://www.lieder.net/lieder/get_text.html?TextId=3790"
+    "https://thewiki.kr/w/철령",
+    "https://koreascience.kr/article/JAKO201916936725180.page?lang=ko"
    ]
   },
   {
    "key": "sheep",
    "animal": "양",
-   "text": "눈 맞아 휘어진 대를 뉘라서 굽다턴고 / 굽을 절이면 눈 속에 푸를쏘냐 / 아마도 세한고절은 너뿐인가 하노라",
-   "writer": "원천석",
-   "work": "눈 맞아 휘어진 대를(시조)",
-   "year": 1392,
-   "note": "눈 무게에 잠시 휘었다고 꺾인 건 아니에요. 올 한 해 버텨 낸 자신을 한번 대견하게 바라봐 주세요.",
+   "text": "슬퍼하는 자는 복이 있나니 / 저희가 영원히 슬플 것이오",
+   "writer": "윤동주",
+   "work": "팔복",
+   "year": 1940,
+   "note": "슬픔을 서둘러 치우지 않아도 괜찮아요. 오늘은 마음껏 슬퍼해도 되는 날이에요.",
    "sources": [
-    "https://ko.wikisource.org/wiki/%EB%88%88_%EB%A7%9E%EC%95%84_%ED%9C%98%EC%96%B4%EC%A7%84_%EB%8C%80%EB%A5%BC",
-    "https://www.hankyung.com/article/202601227537Q"
+    "https://thewiki.kr/w/팔복",
+    "https://www.munhwa.com/article/11165036"
    ]
   },
   {
    "key": "monkey",
    "animal": "원숭이",
-   "text": "나는 그믐달을 몹시 사랑한다.",
-   "writer": "나도향",
-   "work": "그믐달",
-   "year": 1925,
-   "note": "저물어 가는 것에도 고운 빛이 있어요. 한 해의 끝자락을 아쉬워하기보다 한번 사랑스럽게 바라봐 보세요.",
+   "text": "여성이 소설을 쓰려면 / 돈과 자기만의 방이 있어야 한다",
+   "orig": "a woman must have money and a room of her own if she is to write fiction",
+   "translator": "금로동 옮김",
+   "writer": "버지니아 울프",
+   "work": "자기만의 방",
+   "year": 1929,
+   "note": "하루 30분이라도 나만의 자리를 마련해 좋아하는 일을 해 보세요.",
    "sources": [
-    "https://thewiki.kr/w/그믐달",
-    "https://www.jjan.kr/articleAmp/20200827715511"
+    "https://en.wikisource.org/wiki/A_Room_of_One%27s_Own_(Hogarth_1929)/Chapter_1",
+    "https://britannica.com/topic/A-Room-of-Ones-Own"
    ]
   },
   {
    "key": "rooster",
    "animal": "닭",
-   "text": "꽃 사이로 발자욱을 찾아 나서면 / 일 년 열두 달 하냥 내 마음에는 눈이 내리리라.",
-   "writer": "윤동주",
-   "work": "눈 오는 지도(地圖)",
-   "year": 1941,
-   "note": "열두 달 동안 마음에 남은 발자국 하나를 떠올려 보세요. 그리운 마음도 한 해의 고운 선물이에요.",
+   "text": "까마귀 눈비 맞아 희는 듯 검노매라 / 야광명월이 밤인들 어두우랴 / 님 향한 일편단심이야 고칠 줄이 있으랴",
+   "writer": "박팽년",
+   "work": "까마귀 눈비 맞아(시조)",
+   "year": "15세기",
+   "note": "남의 말에 흔들리는 날엔 내가 처음 품은 마음을 한 번 더 꺼내 보세요.",
    "sources": [
-    "https://www.korean.go.kr/nkview/nknews/200309/62_8.html",
-    "https://sgsg.hankyung.com/article/2020120430781"
+    "https://ko.wikisource.org/wiki/%EA%B9%8C%EB%A7%88%EA%B7%80_%EB%88%88%EB%B9%84_%EB%A7%9E%EC%95%84"
    ]
   },
   {
    "key": "dog",
    "animal": "개",
-   "text": "선물을 주고받는 모든 이들 가운데 / 이 두 사람이 가장 현명했다.",
-   "orig": "Of all who give gifts these two were the wisest.",
+   "text": "아름다움이 세상을 구할 것이다",
+   "orig": "мир спасёт красота",
    "translator": "금로동 옮김",
-   "writer": "오 헨리",
-   "work": "크리스마스 선물(The Gift of the Magi)",
-   "year": 1905,
-   "note": "값보다 마음이 담긴 선물을 골라 보세요. 상대가 무엇을 아끼는지 떠올리는 시간부터가 선물이에요.",
+   "writer": "표도르 도스토옙스키",
+   "work": "백치",
+   "year": 1869,
+   "note": "오늘 마주친 작은 아름다움 하나를 사진이나 메모로 남겨 두세요.",
    "sources": [
-    "https://interestingliterature.com/2021/12/o-henry-gift-of-the-magi-summary-analysis/",
-    "https://libquotes.com/o-henry/works/the-gift-of-the-magi"
+    "https://wiki.ubc.ca/Beauty_in_Dostoevsky",
+    "https://dostmirkult.ru/en/issues/98-no-2-2022/937-the-motif-of-beauty-in-f-m-dostoevsky-s-novel-the-idiot"
    ]
   },
   {
    "key": "pig",
    "animal": "돼지",
-   "text": "몇 번이고 / 눈이 얼마나 쌓였는지 / 물어보았네",
-   "orig": "いくたびも / 雪の深さを / 尋ねけり",
+   "text": "그대의 다정한 사랑을 떠올리면 이토록 넉넉해져 / 나는 내 처지를 왕들과도 바꾸지 않으리",
+   "orig": "For thy sweet love remember'd such wealth brings / That then I scorn to change my state with kings.",
    "translator": "금로동 옮김",
-   "writer": "마사오카 시키",
-   "work": "하이쿠(いくたびも)",
-   "year": 1896,
-   "note": "창밖이 궁금한 날엔 곁에 있는 이에게 바깥 소식을 물어보세요. 사소한 물음이 다정한 대화가 됩니다.",
+   "writer": "윌리엄 셰익스피어",
+   "work": "소네트 29",
+   "year": 1609,
+   "note": "가진 것을 세기보다 곁에 있는 사람을 한 번 떠올려 보세요.",
    "sources": [
-    "https://www.japanesepod101.com/blog/?p=2754",
-    "https://japanese-poetry.pages.dev/tokyo/shiki-snow-depth-haiku-negishi-tokyo/"
+    "https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/read/29/",
+    "https://poets.org/poem/when-disgrace-fortune-and-mens-eyes-sonnet-29"
    ]
   }
  ],
  "puzzle": {
   "size": [
-   10,
-   7
+   7,
+   9
   ],
   "words": [
    {
     "n": 2,
     "dir": "across",
+    "r": 1,
+    "c": 2,
+    "a": "김진사",
+    "clue": "운영이 사랑한 젊은 선비"
+   },
+   {
+    "n": 3,
+    "dir": "across",
     "r": 2,
-    "c": 3,
-    "a": "제인에어",
-    "clue": "'독자여, 나는 그와 결혼했다'의 주인공"
+    "c": 0,
+    "a": "장발장",
+    "clue": "은촛대를 받은 전과자"
    },
    {
     "n": 4,
     "dir": "across",
-    "r": 4,
-    "c": 4,
-    "a": "초혼",
-    "clue": "죽은 이의 이름을 부르는 김소월의 시"
+    "r": 3,
+    "c": 7,
+    "a": "백조",
+    "clue": "1922년 창간된 낭만주의 동인지"
    },
    {
     "n": 5,
     "dir": "across",
-    "r": 6,
-    "c": 3,
-    "a": "소반",
-    "clue": "작은 밥상"
-   },
-   {
-    "n": 6,
-    "dir": "across",
-    "r": 8,
-    "c": 2,
-    "a": "백기행",
-    "clue": "시인 백석의 본명"
+    "r": 4,
+    "c": 4,
+    "a": "미들마치",
+    "clue": "조지 엘리엇의 장편소설"
    },
    {
     "n": 7,
     "dir": "across",
-    "r": 9,
-    "c": 0,
-    "a": "망부석",
-    "clue": "남편을 기다리다 돌이 되었다는 전설의 돌"
+    "r": 6,
+    "c": 5,
+    "a": "에나쓰",
+    "clue": "박사가 아낀 한신의 투수"
    },
    {
     "n": 1,
     "dir": "down",
     "r": 0,
-    "c": 3,
-    "a": "성탄제",
-    "clue": "김종길의 아버지 사랑 시"
+    "c": 4,
+    "a": "가사도우미",
+    "clue": "박사의 집에 파견된 '나'의 일"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 1,
+    "c": 2,
+    "a": "김장",
+    "clue": "겨울 김치를 한꺼번에 담그는 일"
    },
    {
     "n": 3,
     "dir": "down",
     "r": 2,
-    "c": 5,
-    "a": "에레혼",
-    "clue": "새뮤얼 버틀러의 풍자 소설"
+    "c": 0,
+    "a": "장독",
+    "clue": "김치를 담아 두는 그릇"
    },
    {
     "n": 4,
     "dir": "down",
-    "r": 4,
-    "c": 4,
-    "a": "초조반",
-    "clue": "이른 아침 죽 같은 가벼운 첫 끼"
-   },
-   {
-    "n": 5,
-    "dir": "down",
-    "r": 6,
-    "c": 3,
-    "a": "소나기",
-    "clue": "황순원의 단편, 소년과 소녀의 이야기"
+    "r": 3,
+    "c": 7,
+    "a": "백치",
+    "clue": "'아름다움이 세상을 구할 것이다'가 나오는 소설"
    },
    {
     "n": 6,
     "dir": "down",
-    "r": 8,
-    "c": 2,
-    "a": "백석",
-    "clue": "「남신의주 유동 박시봉방」의 시인"
+    "r": 4,
+    "c": 6,
+    "a": "마돈나",
+    "clue": "「나의 침실로」에서 화자가 거듭 부르는 이"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-12-04-classic.mp3",
-  "day": "audio/2026-12-04-day.mp3",
-  "modern": "audio/2026-12-04-modern.mp3",
-  "novel": "audio/2026-12-04-novel.mp3",
-  "poem": "audio/2026-12-04-poem.mp3",
-  "sentence": "audio/2026-12-04-sentence.mp3",
-  "writer": "audio/2026-12-04-writer.mp3"
  }
 }
