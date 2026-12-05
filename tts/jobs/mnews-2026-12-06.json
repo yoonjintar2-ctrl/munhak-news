@@ -1,0 +1,798 @@
+{
+ "name": "mnews-2026-12-06",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "sentence_00_t0",
+   "text": "오늘의 문장, 황석영의 삼포 가는 길. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_00_t1",
+   "text": "오늘의 문장, 황석영의 삼포 가는 길. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t0",
+   "text": "기차는 눈발이 날리는 어두운 들판을 향해서 달려갔다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t1",
+   "text": "기차는 눈발이 날리는 어두운 들판을 향해서 달려갔다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t0",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t1",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t0",
+   "text": "고향 삼포로 가기만 하면 된다고 믿던 사내가 기차에 오릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t1",
+   "text": "고향 삼포로 가기만 하면 된다고 믿던 사내가 기차에 오릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t0",
+   "text": "그러나 기차가 달려가는 곳은 따뜻한 고향이 아니라 눈발 날리는 어두운 들판이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t1",
+   "text": "그러나 기차가 달려가는 곳은 따뜻한 고향이 아니라 눈발 날리는 어두운 들판이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t0",
+   "text": "돌아갈 곳을 잃은 사람들의 막막한 앞날이 한 줄에 담겼습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t1",
+   "text": "돌아갈 곳을 잃은 사람들의 막막한 앞날이 한 줄에 담겼습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t0",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t1",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t0",
+   "text": "천구백칠십삼 년 발표된 단편의 마지막 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t1",
+   "text": "천구백칠십삼 년 발표된 단편의 마지막 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t0",
+   "text": "떠돌이 노동자 영달과 정씨, 술집에서 도망친 백화가 눈길을 함께 걷다 헤어지고, 정씨는 고향 삼포가 공사판으로 바뀌었다는 말을 들은 뒤에도 기차에 오르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t1",
+   "text": "떠돌이 노동자 영달과 정씨, 술집에서 도망친 백화가 눈길을 함께 걷다 헤어지고, 정씨는 고향 삼포가 공사판으로 바뀌었다는 말을 들은 뒤에도 기차에 오르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t0",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t1",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t0",
+   "text": "작가는 슬프다고 말하지 않고 풍경만 보여 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t1",
+   "text": "작가는 슬프다고 말하지 않고 풍경만 보여 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_11_t0",
+   "text": "고향 가는 기차라는 희망의 그림 위에 눈발과 어두운 들판을 겹쳐, 산업화로 뿌리 뽑힌 사람들의 갈 곳 없음을 열린 결말로 남기지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_11_t1",
+   "text": "고향 가는 기차라는 희망의 그림 위에 눈발과 어두운 들판을 겹쳐, 산업화로 뿌리 뽑힌 사람들의 갈 곳 없음을 열린 결말로 남기지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t0",
+   "text": "오늘의 시, 윤동주의 십자가. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t1",
+   "text": "오늘의 시, 윤동주의 십자가. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t0",
+   "text": "쫓아오던 햇빛인데. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t1",
+   "text": "쫓아오던 햇빛인데. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t0",
+   "text": "지금 교회당 꼭대기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t1",
+   "text": "지금 교회당 꼭대기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t0",
+   "text": "십자가에 걸리었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t1",
+   "text": "십자가에 걸리었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t0",
+   "text": "첨탑(尖塔)이 저렇게도 높은데. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t1",
+   "text": "첨탑(尖塔)이 저렇게도 높은데. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t0",
+   "text": "어떻게 올라갈 수 있을까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t1",
+   "text": "어떻게 올라갈 수 있을까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t0",
+   "text": "종소리도 들려오지 않는데. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t1",
+   "text": "종소리도 들려오지 않는데. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t0",
+   "text": "휘파람이나 불며 서성거리다가,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t1",
+   "text": "휘파람이나 불며 서성거리다가,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t0",
+   "text": "괴로웠던 사나이,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t1",
+   "text": "괴로웠던 사나이,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t0",
+   "text": "행복한 예수 그리스도에게. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t1",
+   "text": "행복한 예수 그리스도에게. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t0",
+   "text": "처럼. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t1",
+   "text": "처럼. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t0",
+   "text": "십자가가 허락된다면. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t1",
+   "text": "십자가가 허락된다면. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t0",
+   "text": "모가지를 드리우고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t1",
+   "text": "모가지를 드리우고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t0",
+   "text": "꽃처럼 피어나는 피를. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t1",
+   "text": "꽃처럼 피어나는 피를. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t0",
+   "text": "어두워 가는 하늘 밑에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t1",
+   "text": "어두워 가는 하늘 밑에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t0",
+   "text": "조용히 흘리겠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t1",
+   "text": "조용히 흘리겠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t0",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t1",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t0",
+   "text": "천구백사십일 년 오 월, 연희전문 졸업반 윤동주가 쓴 시입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t1",
+   "text": "천구백사십일 년 오 월, 연희전문 졸업반 윤동주가 쓴 시입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t0",
+   "text": "쫓아오던 햇빛이 십자가에 걸렸다는 장면에서 시작해, 오를 수 없는 첨탑 앞에서 휘파람이나 불며 서성이던 화자는 마지막 연에서 허락된다면 조용히 피를 흘리겠다고 다짐하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t1",
+   "text": "쫓아오던 햇빛이 십자가에 걸렸다는 장면에서 시작해, 오를 수 없는 첨탑 앞에서 휘파람이나 불며 서성이던 화자는 마지막 연에서 허락된다면 조용히 피를 흘리겠다고 다짐하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t0",
+   "text": "괴로웠던 사나이와 행복한 예수를 나란히 놓은 역설, 홀로 떨어진 한 줄 처럼이 망설임 끝의 결심을 보여 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t1",
+   "text": "괴로웠던 사나이와 행복한 예수를 나란히 놓은 역설, 홀로 떨어진 한 줄 처럼이 망설임 끝의 결심을 보여 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t0",
+   "text": "오늘의 소설 구절, 잭 런던의 불을 지피다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t1",
+   "text": "오늘의 소설 구절, 잭 런던의 불을 지피다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t0",
+   "text": "그는 삶의 일들에는 재빠르고 기민했지만, 오직 일에서만 그랬을 뿐 그 일이 지닌 뜻에는 그렇지 못했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t1",
+   "text": "그는 삶의 일들에는 재빠르고 기민했지만, 오직 일에서만 그랬을 뿐 그 일이 지닌 뜻에는 그렇지 못했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t0",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t1",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t0",
+   "text": "섭씨 영하 사십오도를 훌쩍 넘는 아침, 이름 없는 그 사내는 개 한 마리만 데리고 유콘의 외딴 샛길을 걷습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t1",
+   "text": "섭씨 영하 사십오도를 훌쩍 넘는 아침, 이름 없는 그 사내는 개 한 마리만 데리고 유콘의 외딴 샛길을 걷습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t0",
+   "text": "저녁이면 동료들의 캠프에 닿으리라 여기지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t1",
+   "text": "저녁이면 동료들의 캠프에 닿으리라 여기지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t0",
+   "text": "작가는 이 문장으로, 그가 추위를 숫자로만 알 뿐 그 숫자가 사람 목숨에 무슨 뜻인지는 헤아리지 못한다고 미리 일러 둡니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t1",
+   "text": "작가는 이 문장으로, 그가 추위를 숫자로만 알 뿐 그 숫자가 사람 목숨에 무슨 뜻인지는 헤아리지 못한다고 미리 일러 둡니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t0",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t1",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t0",
+   "text": "사내는 혼자 길을 나서지 말라던 노인의 충고를 흘려들었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t1",
+   "text": "사내는 혼자 길을 나서지 말라던 노인의 충고를 흘려들었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t0",
+   "text": "개는 본능으로 추위를 알지만 사내는 상상력이 없어서 두려움을 모르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t1",
+   "text": "개는 본능으로 추위를 알지만 사내는 상상력이 없어서 두려움을 모르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t0",
+   "text": "젖은 발을 녹이려 피운 불은 나뭇가지의 눈더미에 꺼지고, 언 손으로 다시 성냥을 긋는 장면이 숨 막히게 이어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t1",
+   "text": "젖은 발을 녹이려 피운 불은 나뭇가지의 눈더미에 꺼지고, 언 손으로 다시 성냥을 긋는 장면이 숨 막히게 이어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t0",
+   "text": "런던은 감정을 거의 섞지 않은 담담한 문장으로, 자연 앞에서 사람의 앎이 얼마나 얇은지를 보여 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t1",
+   "text": "런던은 감정을 거의 섞지 않은 담담한 문장으로, 자연 앞에서 사람의 앎이 얼마나 얇은지를 보여 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t0",
+   "text": "오늘의 문인, 윤동주. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t1",
+   "text": "오늘의 문인, 윤동주. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t0",
+   "text": "천구백십칠 년 북간도 명동촌에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t1",
+   "text": "천구백십칠 년 북간도 명동촌에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t0",
+   "text": "연희전문학교를 졸업하며 시집을 내려 했지만 뜻을 이루지 못했고, 천구백사십이 년 일본으로 건너가 공부하다 이듬해 독립운동 혐의로 붙잡혔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t1",
+   "text": "연희전문학교를 졸업하며 시집을 내려 했지만 뜻을 이루지 못했고, 천구백사십이 년 일본으로 건너가 공부하다 이듬해 독립운동 혐의로 붙잡혔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t0",
+   "text": "천구백사십오 년 이 월 후쿠오카 형무소에서 스물일곱 나이로 세상을 떠났고, 천구백사십팔 년 유고시집 하늘과 바람과 별과 시가 나왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t1",
+   "text": "천구백사십오 년 이 월 후쿠오카 형무소에서 스물일곱 나이로 세상을 떠났고, 천구백사십팔 년 유고시집 하늘과 바람과 별과 시가 나왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t0",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t1",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t0",
+   "text": "구십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t1",
+   "text": "구십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t0",
+   "text": "율리시스, 미국 법정에서 음란하지 않다 판결을 받다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t1",
+   "text": "율리시스, 미국 법정에서 음란하지 않다 판결을 받다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t0",
+   "text": "천구백삼십삼 년 오늘, 뉴욕 연방지방법원의 존 울지 판사가 제임스 조이스의 율리시스는 음란물이 아니라고 판결했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t1",
+   "text": "천구백삼십삼 년 오늘, 뉴욕 연방지방법원의 존 울지 판사가 제임스 조이스의 율리시스는 음란물이 아니라고 판결했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t0",
+   "text": "덕분에 십여 년 막혀 있던 이 소설이 이듬해 미국에서 정식으로 출간되었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t1",
+   "text": "덕분에 십여 년 막혀 있던 이 소설이 이듬해 미국에서 정식으로 출간되었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t0",
+   "text": "백사십사 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t1",
+   "text": "백사십사 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t0",
+   "text": "바체스터의 탑의 앤서니 트롤럽, 런던에서 눈을 감다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t1",
+   "text": "바체스터의 탑의 앤서니 트롤럽, 런던에서 눈을 감다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t0",
+   "text": "천팔백팔십이 년 오늘, 영국 소설가 앤서니 트롤럽이 런던에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t1",
+   "text": "천팔백팔십이 년 오늘, 영국 소설가 앤서니 트롤럽이 런던에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t0",
+   "text": "우체국에서 일하며 출근 전 새벽마다 정해 둔 분량을 써서 마흔 편 넘는 장편을 남겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t1",
+   "text": "우체국에서 일하며 출근 전 새벽마다 정해 둔 분량을 써서 마흔 편 넘는 장편을 남겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

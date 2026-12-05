@@ -1,0 +1,896 @@
+{
+ "name": "shorts-2026-12-06",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "open_00_t0",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "open_00_t1",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t0",
+   "text": "천육백이십일 년, 조위한이 쓴 한문 소설. 전쟁에 흩어진 한 가족이 바다 건너 다시 만나기까지, 최척전 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t1",
+   "text": "천육백이십일 년, 조위한이 쓴 한문 소설. 전쟁에 흩어진 한 가족이 바다 건너 다시 만나기까지, 최척전 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t0",
+   "text": "조선 선조 때 전라도 남원에 최척이라는 젊은 선비가 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t1",
+   "text": "조선 선조 때 전라도 남원에 최척이라는 젊은 선비가 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t0",
+   "text": "그 무렵 이웃집에는 난리를 피해 서울에서 내려온 어머니와 딸이 머물렀는데, 그 딸 옥영이 글 읽는 최척을 눈여겨보다 먼저 시 한 수를 건네 마음을 전하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t1",
+   "text": "그 무렵 이웃집에는 난리를 피해 서울에서 내려온 어머니와 딸이 머물렀는데, 그 딸 옥영이 글 읽는 최척을 눈여겨보다 먼저 시 한 수를 건네 마음을 전하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t0",
+   "text": "망설이던 최척도 마음을 열고, 두 사람은 혼인을 약속합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t1",
+   "text": "망설이던 최척도 마음을 열고, 두 사람은 혼인을 약속합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t0",
+   "text": "그러나 혼례 날을 받아 두고 임진왜란이 번지자 최척은 의병으로 싸움터에 나가야 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t1",
+   "text": "그러나 혼례 날을 받아 두고 임진왜란이 번지자 최척은 의병으로 싸움터에 나가야 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t0",
+   "text": "그사이 옥영의 어머니는 딸을 이웃 부잣집 아들에게 보내려 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t1",
+   "text": "그사이 옥영의 어머니는 딸을 이웃 부잣집 아들에게 보내려 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t0",
+   "text": "옥영은 끝까지 버티며 약속을 지켰고, 돌아온 최척과 마침내 혼례를 올립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t1",
+   "text": "옥영은 끝까지 버티며 약속을 지켰고, 돌아온 최척과 마침내 혼례를 올립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t0",
+   "text": "이듬해 맏아들 몽석이 태어나 집안에 웃음이 가득했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t1",
+   "text": "이듬해 맏아들 몽석이 태어나 집안에 웃음이 가득했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t0",
+   "text": "행복은 오래가지 않았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t1",
+   "text": "행복은 오래가지 않았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t0",
+   "text": "천오백구십칠 년 정유재란으로 남원성이 무너지자 피란길에 오른 가족은 뿔뿔이 흩어졌고, 옥영은 왜군에게 붙잡혀 일본으로 끌려갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t1",
+   "text": "천오백구십칠 년 정유재란으로 남원성이 무너지자 피란길에 오른 가족은 뿔뿔이 흩어졌고, 옥영은 왜군에게 붙잡혀 일본으로 끌려갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t0",
+   "text": "옥영은 머리를 묶고 사내 행세를 하며 몸을 지켰고, 바다를 오가는 장사꾼의 배를 타고 여러 해를 떠돌지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t1",
+   "text": "옥영은 머리를 묶고 사내 행세를 하며 몸을 지켰고, 바다를 오가는 장사꾼의 배를 타고 여러 해를 떠돌지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t0",
+   "text": "가족을 모두 잃었다고 여긴 최척은 조선에 와 있던 명나라 장수를 따라 중국으로 건너갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t1",
+   "text": "가족을 모두 잃었다고 여긴 최척은 조선에 와 있던 명나라 장수를 따라 중국으로 건너갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t0",
+   "text": "정처 없이 떠돌던 그는 중국 상인들과 어울려 장삿배를 탔고, 어느 봄 멀리 안남, 지금의 베트남 바닷가에 닿았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t1",
+   "text": "정처 없이 떠돌던 그는 중국 상인들과 어울려 장삿배를 탔고, 어느 봄 멀리 안남, 지금의 베트남 바닷가에 닿았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t0",
+   "text": "낯선 항구에는 여러 나라 배들이 모여 있었고, 그중에는 일본에서 온 장삿배도 한 척 묶여 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t1",
+   "text": "낯선 항구에는 여러 나라 배들이 모여 있었고, 그중에는 일본에서 온 장삿배도 한 척 묶여 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t0",
+   "text": "최척은 고향 남원과 잃어버린 식구들 생각에 잠을 이루지 못했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t1",
+   "text": "최척은 고향 남원과 잃어버린 식구들 생각에 잠을 이루지 못했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t0",
+   "text": "달 밝은 밤, 최척이 시름을 달래려 배 위에서 퉁소를 불자 옆에 묶인 일본 배에서 조선말로 시를 읊는 소리가 들려옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t1",
+   "text": "달 밝은 밤, 최척이 시름을 달래려 배 위에서 퉁소를 불자 옆에 묶인 일본 배에서 조선말로 시를 읊는 소리가 들려옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t0",
+   "text": "옥영과 최척만 아는 시였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t1",
+   "text": "옥영과 최척만 아는 시였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t0",
+   "text": "이튿날 두 사람은 서로를 알아보고 끌어안고 울었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t1",
+   "text": "이튿날 두 사람은 서로를 알아보고 끌어안고 울었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t0",
+   "text": "부부는 중국 항주에 자리를 잡고 둘째 아들 몽선을 낳았고, 몽선은 자라 홍도라는 중국 처녀와 혼인하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t1",
+   "text": "부부는 중국 항주에 자리를 잡고 둘째 아들 몽선을 낳았고, 몽선은 자라 홍도라는 중국 처녀와 혼인하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t0",
+   "text": "홍도의 아버지는 조선에 싸우러 갔다가 돌아오지 못한 사람이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t1",
+   "text": "홍도의 아버지는 조선에 싸우러 갔다가 돌아오지 못한 사람이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t0",
+   "text": "그러나 평온은 다시 깨집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t1",
+   "text": "그러나 평온은 다시 깨집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t0",
+   "text": "천육백십팔 년, 후금을 치러 가는 명나라 군대에 최척이 끌려가며 가족은 또 갈라졌어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t1",
+   "text": "천육백십팔 년, 후금을 치러 가는 명나라 군대에 최척이 끌려가며 가족은 또 갈라졌어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t0",
+   "text": "싸움에 진 최척은 포로가 되어 갇혔는데, 그곳에서 조선군으로 나왔다 붙잡힌 한 젊은이를 만납니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t1",
+   "text": "싸움에 진 최척은 포로가 되어 갇혔는데, 그곳에서 조선군으로 나왔다 붙잡힌 한 젊은이를 만납니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t0",
+   "text": "이야기를 나누다 보니, 그는 난리 통에 잃어버린 맏아들 몽석이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t1",
+   "text": "이야기를 나누다 보니, 그는 난리 통에 잃어버린 맏아들 몽석이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t0",
+   "text": "부자는 몰래 그곳을 빠져나와 고향 남원으로 향하고, 길에서 홍도의 아버지까지 만나 함께 돌아옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t1",
+   "text": "부자는 몰래 그곳을 빠져나와 고향 남원으로 향하고, 길에서 홍도의 아버지까지 만나 함께 돌아옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t0",
+   "text": "한편 옥영은 몽선과 홍도를 데리고 작은 배로 바다를 건너 조선 땅에 닿아, 고생 끝에 남원 옛집을 찾아오지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t1",
+   "text": "한편 옥영은 몽선과 홍도를 데리고 작은 배로 바다를 건너 조선 땅에 닿아, 고생 끝에 남원 옛집을 찾아오지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t0",
+   "text": "스무 해 넘게 흩어졌던 가족은 그렇게 한 지붕 아래 다시 모였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t1",
+   "text": "스무 해 넘게 흩어졌던 가족은 그렇게 한 지붕 아래 다시 모였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t0",
+   "text": "흩어지게 한 것도 전쟁이었지만, 끝내 다시 모이게 한 것은 서로를 놓지 않은 마음이었네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t1",
+   "text": "흩어지게 한 것도 전쟁이었지만, 끝내 다시 모이게 한 것은 서로를 놓지 않은 마음이었네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t0",
+   "text": "오늘 문학늬우스 지면에는 윤동주의 십자가와, 잭 런던의 불을 지피다 한 구절, 남극의 사나이 섀클턴도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t1",
+   "text": "오늘 문학늬우스 지면에는 윤동주의 십자가와, 잭 런던의 불을 지피다 한 구절, 남극의 사나이 섀클턴도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t0",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t1",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t0",
+   "text": "천구백팔십삼 년, 소설가 임철우. 눈 내리는 간이역 대합실, 톱밥 난로를 둘러싼 낯선 사람들의 하룻밤, 사평역이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t1",
+   "text": "천구백팔십삼 년, 소설가 임철우. 눈 내리는 간이역 대합실, 톱밥 난로를 둘러싼 낯선 사람들의 하룻밤, 사평역이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t0",
+   "text": "눈발이 굵어지는 겨울밤, 남도의 작은 간이역 사평역. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t1",
+   "text": "눈발이 굵어지는 겨울밤, 남도의 작은 간이역 사평역. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t0",
+   "text": "밤 기차는 연착이라는 소식뿐이고, 썰렁한 대합실 한가운데에는 톱밥 난로 하나가 빨갛게 타오릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t1",
+   "text": "밤 기차는 연착이라는 소식뿐이고, 썰렁한 대합실 한가운데에는 톱밥 난로 하나가 빨갛게 타오릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t0",
+   "text": "나이 든 역장은 난로 뚜껑을 열고 톱밥을 한 줌씩 던져 넣으며, 오늘따라 기다리는 사람이 꽤 많다고 생각하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t1",
+   "text": "나이 든 역장은 난로 뚜껑을 열고 톱밥을 한 줌씩 던져 넣으며, 오늘따라 기다리는 사람이 꽤 많다고 생각하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t0",
+   "text": "난로 곁에는 병든 아버지를 모시고 도시의 큰 병원으로 가는 농부가 앉아 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t1",
+   "text": "난로 곁에는 병든 아버지를 모시고 도시의 큰 병원으로 가는 농부가 앉아 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t0",
+   "text": "아버지는 쉬지 않고 기침을 하고, 농부는 논 몇 마지기로 병원비를 어떻게 댈지 걱정에 입을 꾹 다물었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t1",
+   "text": "아버지는 쉬지 않고 기침을 하고, 농부는 논 몇 마지기로 병원비를 어떻게 댈지 걱정에 입을 꾹 다물었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t0",
+   "text": "아버지는 자식에게 짐이 될까 봐 터져 나오는 기침마저 손등으로 틀어막습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t1",
+   "text": "아버지는 자식에게 짐이 될까 봐 터져 나오는 기침마저 손등으로 틀어막습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t0",
+   "text": "구석 자리에는 대학에서 쫓겨난 청년이 웅크리고 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t1",
+   "text": "구석 자리에는 대학에서 쫓겨난 청년이 웅크리고 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t0",
+   "text": "학생 운동을 하다 제적된 그는 그 말을 끝내 집에 꺼내지 못한 채 기차를 기다리지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t1",
+   "text": "학생 운동을 하다 제적된 그는 그 말을 끝내 집에 꺼내지 못한 채 기차를 기다리지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t0",
+   "text": "몇 걸음 떨어진 의자에는 오랜 옥살이를 마치고 막 풀려난 중년 사내가 앉아, 낯설어진 바깥세상 대신 창밖의 눈만 하염없이 바라봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t1",
+   "text": "몇 걸음 떨어진 의자에는 오랜 옥살이를 마치고 막 풀려난 중년 사내가 앉아, 낯설어진 바깥세상 대신 창밖의 눈만 하염없이 바라봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t0",
+   "text": "서울의 술집에서 일하다 고향에 다녀가는 젊은 여자도 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t1",
+   "text": "서울의 술집에서 일하다 고향에 다녀가는 젊은 여자도 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t0",
+   "text": "한껏 차려입었지만 마음속에는 두고 온 고향 집과 식구들 얼굴이 자꾸 떠오르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t1",
+   "text": "한껏 차려입었지만 마음속에는 두고 온 고향 집과 식구들 얼굴이 자꾸 떠오르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t0",
+   "text": "그 곁에서는 장삿길에 나선 두 아낙이 커다란 보따리를 끼고 앉아, 서로의 살림살이 이야기로 대합실의 정적을 깨뜨립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t1",
+   "text": "그 곁에서는 장삿길에 나선 두 아낙이 커다란 보따리를 끼고 앉아, 서로의 살림살이 이야기로 대합실의 정적을 깨뜨립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t0",
+   "text": "시장에서 떼어 온 물건이 잘 팔릴지, 집에 둔 아이들은 저녁을 먹었을지 같은 이야기들이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t1",
+   "text": "시장에서 떼어 온 물건이 잘 팔릴지, 집에 둔 아이들은 저녁을 먹었을지 같은 이야기들이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t0",
+   "text": "그리고 아무와도 말을 섞지 않는 한 여자가 긴 의자에 몸을 기댄 채 잠들어 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t1",
+   "text": "그리고 아무와도 말을 섞지 않는 한 여자가 긴 의자에 몸을 기댄 채 잠들어 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t0",
+   "text": "갈 곳 없이 이 마을 저 마을을 떠도는, 정신이 온전치 못한 여자예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t1",
+   "text": "갈 곳 없이 이 마을 저 마을을 떠도는, 정신이 온전치 못한 여자예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t0",
+   "text": "사람들은 그를 흘끔 보았다가 이내 고개를 돌립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t1",
+   "text": "사람들은 그를 흘끔 보았다가 이내 고개를 돌립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t0",
+   "text": "누구 하나 그의 사정을 묻지 않지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t1",
+   "text": "누구 하나 그의 사정을 묻지 않지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t0",
+   "text": "난롯불이 그 여자의 얼굴에도 다른 이들과 똑같이 붉은빛을 비춥니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t1",
+   "text": "난롯불이 그 여자의 얼굴에도 다른 이들과 똑같이 붉은빛을 비춥니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t0",
+   "text": "서로 이름도 모르는 사람들은 난로를 둘러싸고 앉아, 저마다 지나온 날들을 속으로 되짚습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t1",
+   "text": "서로 이름도 모르는 사람들은 난로를 둘러싸고 앉아, 저마다 지나온 날들을 속으로 되짚습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t0",
+   "text": "누군가 톱밥을 던질 때마다 불꽃이 확 일었다 잦아들고, 창밖에선 눈이 소리 없이 쌓여 가지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t1",
+   "text": "누군가 톱밥을 던질 때마다 불꽃이 확 일었다 잦아들고, 창밖에선 눈이 소리 없이 쌓여 가지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t0",
+   "text": "아무도 제 이야기를 입 밖에 내지 않지만, 그 밤 난롯가에 앉은 얼굴들은 어딘가 서로 닮아 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t1",
+   "text": "아무도 제 이야기를 입 밖에 내지 않지만, 그 밤 난롯가에 앉은 얼굴들은 어딘가 서로 닮아 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t0",
+   "text": "이윽고 멀리서 기차가 다가오는 소리가 들려옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t1",
+   "text": "이윽고 멀리서 기차가 다가오는 소리가 들려옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t0",
+   "text": "기차가 들어오자 사람들은 하나둘 보따리를 챙겨 눈 속의 승강장으로 나섭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t1",
+   "text": "기차가 들어오자 사람들은 하나둘 보따리를 챙겨 눈 속의 승강장으로 나섭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t0",
+   "text": "텅 빈 대합실에는 잠든 여자 하나만 남지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t1",
+   "text": "텅 빈 대합실에는 잠든 여자 하나만 남지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t0",
+   "text": "역장은 그를 깨우려다 그만두고, 대신 꺼져 가는 난로에 톱밥을 한 줌 더 넣어 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t1",
+   "text": "역장은 그를 깨우려다 그만두고, 대신 꺼져 가는 난로에 톱밥을 한 줌 더 넣어 줍니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t0",
+   "text": "끝내 서로의 사연을 말하지 않은 사람들을, 그 밤의 난롯불은 잠시나마 함께 덥혀 주었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t1",
+   "text": "끝내 서로의 사연을 말하지 않은 사람들을, 그 밤의 난롯불은 잠시나마 함께 덥혀 주었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t0",
+   "text": "아무도 제 이야기를 하지 않았는데, 난롯불 하나가 모두를 조금씩 덥혀 준 밤이었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t1",
+   "text": "아무도 제 이야기를 하지 않았는데, 난롯불 하나가 모두를 조금씩 덥혀 준 밤이었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t0",
+   "text": "오늘 문학늬우스 지면에는 위대한 유산 속 크리스마스 포크 파이와, 황석영의 삼포 가는 길 마지막 문장도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t1",
+   "text": "오늘 문학늬우스 지면에는 위대한 유산 속 크리스마스 포크 파이와, 황석영의 삼포 가는 길 마지막 문장도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t0",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t1",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

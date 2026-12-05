@@ -1,0 +1,98 @@
+{
+ "name": "food-2026-12-06",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "찰스 디킨스의 위대한 유산, 이 소설은 훔친 돼지고기 파이 하나에서 시작돼요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "찰스 디킨스의 위대한 유산, 이 소설은 훔친 돼지고기 파이 하나에서 시작돼요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "크리스마스이브, 고아 소년 핍은 늪지에서 탈옥수에게 먹을 것을 가져오라는 협박을 받습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "크리스마스이브, 고아 소년 핍은 늪지에서 탈옥수에게 먹을 것을 가져오라는 협박을 받습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "핍은 새벽 찬장에서 빵과 치즈, 그리고 성탄 만찬용 돼지고기 파이를 몰래 들고 나가지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "핍은 새벽 찬장에서 빵과 치즈, 그리고 성탄 만찬용 돼지고기 파이를 몰래 들고 나가지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "포크 파이는 다진 돼지고기를 두툼하고 단단한 껍질에 채워 구운 영국 파이예요. 보통 차갑게 썰어 먹습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "포크 파이는 다진 돼지고기를 두툼하고 단단한 껍질에 채워 구운 영국 파이예요. 보통 차갑게 썰어 먹습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "붙잡힌 죄수는 파이를 자기가 훔쳤다며 핍의 잘못을 대신 짊어지고, 그 빚은 훗날 커다란 유산으로 돌아옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "붙잡힌 죄수는 파이를 자기가 훔쳤다며 핍의 잘못을 대신 짊어지고, 그 빚은 훗날 커다란 유산으로 돌아옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "오늘 문학늬우스에서 핍의 파이 이야기를 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "오늘 문학늬우스에서 핍의 파이 이야기를 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

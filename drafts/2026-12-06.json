@@ -1,0 +1,654 @@
+{
+ "date": "2026-12-06",
+ "no": 24,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 여섯째 날, 일요일 아침입니다. 오늘은 겨울 이야기를 골랐어요. 윤동주는 교회당 십자가에 걸린 햇빛을 올려다보고, 잭 런던의 사내는 얼어붙은 숲에서 성냥을 긋습니다. 1분 문학은 전쟁에 흩어졌다 바다 건너 다시 만나는 가족 「최척전」과, 눈 내리는 간이역 대합실의 하룻밤 「사평역」이에요.",
+ "sentence": {
+  "text": "기차는 눈발이 날리는 어두운 들판을 향해서 달려갔다.",
+  "speaker": "서술자",
+  "work": "삼포 가는 길",
+  "writer": "황석영",
+  "year": 1973,
+  "origin": "국내",
+  "meaning": "고향 삼포로 가기만 하면 된다고 믿던 사내가 기차에 오릅니다. 그러나 기차가 달려가는 곳은 따뜻한 고향이 아니라 눈발 날리는 '어두운 들판'이지요. 돌아갈 곳을 잃은 사람들의 막막한 앞날이 한 줄에 담겼습니다.",
+  "context": "1973년 발표된 단편의 마지막 문장입니다. 떠돌이 노동자 영달과 정씨, 술집에서 도망친 백화가 눈길을 함께 걷다 헤어지고, 정씨는 고향 삼포가 공사판으로 바뀌었다는 말을 들은 뒤에도 기차에 오르지요.",
+  "craft": "작가는 슬프다고 말하지 않고 풍경만 보여 줍니다. '고향 가는 기차'라는 희망의 그림 위에 '눈발'과 '어두운 들판'을 겹쳐, 산업화로 뿌리 뽑힌 사람들의 갈 곳 없음을 열린 결말로 남기지요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0026915",
+   "https://sgsg.hankyung.com/article/2009011901271",
+   "https://dh.aks.ac.kr/~dh_edu/wiki/index.php/%EC%82%BC%ED%8F%AC_%EA%B0%80%EB%8A%94_%EA%B8%B8"
+  ]
+ },
+ "poem": {
+  "title": "십자가",
+  "title_orig": "十字架",
+  "writer": "윤동주",
+  "year": 1941,
+  "origin": "국내",
+  "book": "1941년 5월 31일에 쓴 시로, 시인이 세상을 떠난 뒤 1948년 유고시집 『하늘과 바람과 별과 시』에 실렸습니다",
+  "public_domain": true,
+  "translator": null,
+  "lines": [
+   "쫓아오던 햇빛인데",
+   "지금 교회당 꼭대기",
+   "십자가에 걸리었습니다.",
+   "",
+   "첨탑(尖塔)이 저렇게도 높은데",
+   "어떻게 올라갈 수 있을까요.",
+   "",
+   "종소리도 들려오지 않는데",
+   "휘파람이나 불며 서성거리다가,",
+   "",
+   "괴로웠던 사나이,",
+   "행복한 예수 그리스도에게",
+   "처럼",
+   "십자가가 허락된다면",
+   "",
+   "모가지를 드리우고",
+   "꽃처럼 피어나는 피를",
+   "어두워 가는 하늘 밑에",
+   "조용히 흘리겠습니다."
+  ],
+  "img": "img/2026-12-06-poem.jpg",
+  "video": "img/2026-12-06-poem.mp4",
+  "alt": "해 질 녘, 높은 첨탑 꼭대기 십자가에 햇빛이 걸려 있고, 그 아래 교회당 앞 길에서 학생모를 쓰고 긴 외투를 입은 청년이 서성이다 고개를 들어 올려다본다. 새가 날고 마른 나뭇가지가 흔들린다",
+  "ai": "A young Korean student in a 1940s school cap and long dark coat stands on a quiet path in front of a small brick church with a tall pointed steeple, looking up at the cross on top glowing in the last sunlight. Bare trees, a few birds, evening sky.",
+  "analysis": "1941년 5월, 연희전문 졸업반 윤동주가 쓴 시입니다. 쫓아오던 햇빛이 십자가에 '걸렸다'는 장면에서 시작해, 오를 수 없는 첨탑 앞에서 휘파람이나 불며 서성이던 화자는 마지막 연에서 '허락된다면' 조용히 피를 흘리겠다고 다짐하지요. '괴로웠던 사나이'와 '행복한 예수'를 나란히 놓은 역설, 홀로 떨어진 한 줄 '처럼'이 망설임 끝의 결심을 보여 줍니다.",
+  "oneline": "휘파람이나 불며 서성이던 청년이 끝내 고개를 드는 시. 외따로 놓인 '처럼' 한 줄에서 오래 머물게 돼요.",
+  "sources": [
+   "https://ko.wikisource.org/wiki/%EC%A0%80%EC%9E%90:%EC%9C%A4%EB%8F%99%EC%A3%BC",
+   "https://www.korean.go.kr/nkview/nklife/2004_4/2004_0408.pdf",
+   "https://en.wikipedia.org/wiki/Yun_Dong-ju"
+  ]
+ },
+ "novel": {
+  "title": "불을 지피다",
+  "title_orig": "To Build a Fire",
+  "writer": "잭 런던",
+  "year": 1908,
+  "origin": "국외",
+  "where": "1908년 미국 잡지 『센추리』에 실린 단편. 캐나다 유콘의 얼어붙은 겨울 숲길이 무대",
+  "quote": "그는 삶의 일들에는 재빠르고 기민했지만, 오직 일에서만 그랬을 뿐 그 일이 지닌 뜻에는 그렇지 못했다.",
+  "quote_orig": "He was quick and alert in the things of life, but only in the things, and not in the significances.",
+  "translator": "금로동 옮김",
+  "img": "img/2026-12-06-novel.jpg",
+  "video": "img/2026-12-06-novel.mp4",
+  "alt": "눈 덮인 가문비나무 숲 속 샛길에서 털모자와 두꺼운 외투 차림의 사내가 쪼그려 앉아 작은 모닥불에 두 손을 내밀고, 곁에서 늑대개 한 마리가 지켜본다. 나뭇가지에서 눈이 떨어지고 불꽃이 일렁인다",
+  "ai": "A lone man in a thick fur hat, heavy coat and mittens crouches on a snowy trail in a frozen spruce forest, holding his hands over a small campfire; a grey husky dog sits beside him watching. Snow falls from a branch above. Deep winter, Yukon.",
+  "context": "섭씨 영하 45도를 훌쩍 넘는 아침, 이름 없는 '그 사내'는 개 한 마리만 데리고 유콘의 외딴 샛길을 걷습니다. 저녁이면 동료들의 캠프에 닿으리라 여기지요. 작가는 이 문장으로, 그가 추위를 숫자로만 알 뿐 그 숫자가 사람 목숨에 무슨 뜻인지는 헤아리지 못한다고 미리 일러 둡니다.",
+  "analysis": "사내는 혼자 길을 나서지 말라던 노인의 충고를 흘려들었습니다. 개는 본능으로 추위를 알지만 사내는 '상상력이 없어서' 두려움을 모르지요. 젖은 발을 녹이려 피운 불은 나뭇가지의 눈더미에 꺼지고, 언 손으로 다시 성냥을 긋는 장면이 숨 막히게 이어집니다. 런던은 감정을 거의 섞지 않은 담담한 문장으로, 자연 앞에서 사람의 앎이 얼마나 얇은지를 보여 줍니다.",
+  "sources": [
+   "https://standardebooks.org/ebooks/jack-london/lost-face/text/to-build-a-fire",
+   "https://americanliterature.com/author/jack-london/short-story/to-build-a-fire",
+   "https://www.litcharts.com/lit/to-build-a-fire/quotes"
+  ]
+ },
+ "writer": {
+  "name": "윤동주",
+  "life": "1917–1945",
+  "bio": "1917년 북간도 명동촌에서 태어났습니다. 연희전문학교를 졸업하며 시집을 내려 했지만 뜻을 이루지 못했고, 1942년 일본으로 건너가 공부하다 이듬해 독립운동 혐의로 붙잡혔지요. 1945년 2월 후쿠오카 형무소에서 스물일곱 나이로 세상을 떠났고, 1948년 유고시집 『하늘과 바람과 별과 시』가 나왔습니다.",
+  "works": [
+   "서시",
+   "별 헤는 밤",
+   "쉽게 씌어진 시"
+  ],
+  "link": "오늘의 시 「십자가」를 썼습니다. 졸업을 앞두고 손수 묶은 시집 원고에 들어 있던 시로, 부끄러움과 결심이 함께 흐르는 그의 시 세계를 잘 보여 줘요.",
+  "img": "img/2026-12-06-writer.png",
+  "alt": "얼굴 세부 없이 그린, 학생모를 쓰고 긴 외투를 입은 마른 청년이 별이 뜬 밤하늘 아래 언덕길에 서 있는 실루엣 펜화",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yun_Dong-ju",
+   "https://ko.wikisource.org/wiki/%EC%A0%80%EC%9E%90:%EC%9C%A4%EB%8F%99%EC%A3%BC",
+   "https://artsandculture.google.com/story/life-and-poetry-of-the-eternal-young-poet-yoon-dongju/ZQVxOv5SmmRsAw"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "윤동주의 시집 『하늘과 바람과 별과 시』는 시인이 살아 있을 때 나왔다.",
+   "a": "X",
+   "why": "시인이 1945년 세상을 떠난 뒤인 1948년에 유고시집으로 나왔습니다. 후배 정병욱이 간직해 온 원고가 큰 몫을 했지요."
+  },
+  {
+   "q": "잭 런던은 젊은 시절 클론다이크 골드러시 때 유콘에 직접 다녀왔다.",
+   "a": "O",
+   "why": "1897년 금을 찾아 클론다이크로 떠나 한겨울을 났습니다. 금은 못 캤지만 그 경험이 「불을 지피다」 같은 북쪽 이야기의 밑천이 되었어요."
+  },
+  {
+   "q": "임철우의 소설 「사평역」은 곽재구의 시 「사평역에서」에서 출발했다.",
+   "a": "O",
+   "why": "1981년 신춘문예 당선작인 곽재구의 시 속 톱밥 난로와 대합실 풍경을, 임철우가 소설로 다시 지어 냈습니다."
+  }
+ ],
+ "trivia_sources": [
+  "https://en.wikipedia.org/wiki/Yun_Dong-ju",
+  "https://www.britannica.com/biography/Jack-London",
+  "https://encykorea.aks.ac.kr/Article/E0071334",
+  "https://weekly.khan.co.kr/article/15686"
+ ],
+ "calendar": "1886년 12월 6일 — 시 「나무들」로 사랑받은 미국 시인 조이스 킬머, 뉴저지주 뉴브런즈윅에서 태어나다",
+ "calendar_sources": [
+  "https://poets.org/poet/joyce-kilmer",
+  "https://en.wikipedia.org/wiki/Joyce_Kilmer",
+  "https://www.poetryfoundation.org/poets/joyce-kilmer"
+ ],
+ "onthisday": [
+  {
+   "year": "1933",
+   "title": "『율리시스』, 미국 법정에서 '음란하지 않다' 판결을 받다",
+   "body": "1933년 오늘, 뉴욕 연방지방법원의 존 울지 판사가 제임스 조이스의 『율리시스』는 음란물이 아니라고 판결했습니다. 덕분에 십여 년 막혀 있던 이 소설이 이듬해 미국에서 정식으로 출간되었지요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/United_States_v._One_Book_Called_Ulysses",
+    "https://www.history.com/this-day-in-history/december-6/ulysses-is-ruled-not-obscene",
+    "https://daily.jstor.org/ulysses-obscenity-decision-annotated"
+   ]
+  },
+  {
+   "year": "1882",
+   "title": "『바체스터의 탑』의 앤서니 트롤럽, 런던에서 눈을 감다",
+   "body": "1882년 오늘, 영국 소설가 앤서니 트롤럽이 런던에서 세상을 떠났습니다. 우체국에서 일하며 출근 전 새벽마다 정해 둔 분량을 써서 마흔 편 넘는 장편을 남겼지요.",
+   "sources": [
+    "https://www.britannica.com/summary/Anthony-Trollope",
+    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/anthony-trollope/",
+    "https://en.wikipedia.org/wiki/Anthony_Trollope"
+   ]
+  }
+ ],
+ "classic": {
+  "title": "최척전",
+  "title_orig": "崔陟傳",
+  "writer": "조위한",
+  "year": 1621,
+  "origin": "국내",
+  "where": "1621년 조위한이 한문으로 쓴 소설. 남원 사람 최척의 가족이 전란으로 흩어졌다 다시 모이기까지",
+  "oneline": "전쟁에 흩어진 가족이 일본·중국·안남(베트남)의 바다를 건너 다시 만나기까지의 긴 이야기.",
+  "img": "img/2026-12-06-classic.jpg",
+  "video": "img/2026-12-06-classic.mp4",
+  "alt": "달 밝은 밤바다에 배 두 척이 나란히 떠 있다. 앞 배 위에서 두루마기 차림의 사내가 퉁소를 불고, 건너편 배에서는 머리를 묶은 사내 차림의 젊은 여인이 뱃전을 붙잡고 이쪽을 바라본다. 돛과 물결이 흔들린다",
+  "ai": "Two wooden sailing ships moored side by side on a calm sea under a full moon: on the near ship a Korean man in a white robe plays a long bamboo flute; on the other ship a young woman disguised as a man, hair tied up, grips the rail and looks toward him. Gentle waves.",
+  "story": [
+   "조선 선조 때 전라도 남원에 최척이라는 젊은 선비가 살았습니다. 그 무렵 이웃집에는 난리를 피해 서울에서 내려온 어머니와 딸이 머물렀는데, 그 딸 옥영이 글 읽는 최척을 눈여겨보다 먼저 시 한 수를 건네 마음을 전하지요. 망설이던 최척도 마음을 열고, 두 사람은 혼인을 약속합니다.",
+   "그러나 혼례 날을 받아 두고 임진왜란이 번지자 최척은 의병으로 싸움터에 나가야 했습니다. 그사이 옥영의 어머니는 딸을 이웃 부잣집 아들에게 보내려 하지요. 옥영은 끝까지 버티며 약속을 지켰고, 돌아온 최척과 마침내 혼례를 올립니다. 이듬해 맏아들 몽석이 태어나 집안에 웃음이 가득했어요.",
+   "행복은 오래가지 않았습니다. 1597년 정유재란으로 남원성이 무너지자 피란길에 오른 가족은 뿔뿔이 흩어졌고, 옥영은 왜군에게 붙잡혀 일본으로 끌려갑니다. 옥영은 머리를 묶고 사내 행세를 하며 몸을 지켰고, 바다를 오가는 장사꾼의 배를 타고 여러 해를 떠돌지요.",
+   "가족을 모두 잃었다고 여긴 최척은 조선에 와 있던 명나라 장수를 따라 중국으로 건너갑니다. 정처 없이 떠돌던 그는 중국 상인들과 어울려 장삿배를 탔고, 어느 봄 멀리 안남, 지금의 베트남 바닷가에 닿았지요. 낯선 항구에는 여러 나라 배들이 모여 있었고, 그중에는 일본에서 온 장삿배도 한 척 묶여 있었습니다. 최척은 고향 남원과 잃어버린 식구들 생각에 잠을 이루지 못했지요.",
+   "달 밝은 밤, 최척이 시름을 달래려 배 위에서 퉁소를 불자 옆에 묶인 일본 배에서 조선말로 시를 읊는 소리가 들려옵니다. 옥영과 최척만 아는 시였지요. 이튿날 두 사람은 서로를 알아보고 끌어안고 울었습니다. 부부는 중국 항주에 자리를 잡고 둘째 아들 몽선을 낳았고, 몽선은 자라 홍도라는 중국 처녀와 혼인하지요. 홍도의 아버지는 조선에 싸우러 갔다가 돌아오지 못한 사람이었습니다.",
+   "그러나 평온은 다시 깨집니다. 1618년, 후금을 치러 가는 명나라 군대에 최척이 끌려가며 가족은 또 갈라졌어요. 싸움에 진 최척은 포로가 되어 갇혔는데, 그곳에서 조선군으로 나왔다 붙잡힌 한 젊은이를 만납니다. 이야기를 나누다 보니, 그는 난리 통에 잃어버린 맏아들 몽석이었지요."
+  ],
+  "ending": "부자는 몰래 그곳을 빠져나와 고향 남원으로 향하고, 길에서 홍도의 아버지까지 만나 함께 돌아옵니다. 한편 옥영은 몽선과 홍도를 데리고 작은 배로 바다를 건너 조선 땅에 닿아, 고생 끝에 남원 옛집을 찾아오지요. 스무 해 넘게 흩어졌던 가족은 그렇게 한 지붕 아래 다시 모였습니다.",
+  "why": "정유재란과 명·후금 전쟁이라는 실제 전란을 배경으로, 조선·일본·중국·안남을 잇는 바다를 무대로 삼은 드문 고전소설입니다. 전쟁이 흩어 놓은 사람들의 고통과 끈질긴 재회를 함께 그렸지요.",
+  "scenes": [
+   {
+    "after": 0,
+    "img": "img/2026-12-06-classic-s1.jpg",
+    "video": "img/2026-12-06-classic-s1.mp4",
+    "alt": "봄날 초가 담장 너머로 한복 차림의 처녀가 접은 종이를 내밀고, 마당 툇마루에서 책을 읽던 젊은 선비가 놀라 일어나 받으려 손을 뻗는다. 매화 꽃잎이 날리고 버들가지가 흔들린다",
+    "ai": "Two people at a low stone wall of a Korean thatched house in spring: a young woman in Korean hanbok: short jeogori jacket and long full chima skirt, no sash, holds out a folded poem over the wall; a young scholar in a white robe reaches for it, a book in his other hand. Plum blossoms."
+   },
+   {
+    "after": 2,
+    "img": "img/2026-12-06-classic-s2.jpg",
+    "video": "img/2026-12-06-classic-s2.mp4",
+    "alt": "돛을 단 장삿배 갑판 위에서 머리를 묶고 사내 옷을 입은 젊은 여인이 짐 상자 곁에 서서 먼 바다를 바라본다. 뱃머리 쪽에서 뱃사람이 밧줄을 당기고, 갈매기가 날고 돛이 부푼다",
+    "ai": "On the deck of an old wooden East Asian merchant sailing ship, a young woman disguised as a man in plain male clothes with her hair tied up stands beside cargo boxes gazing at the distant sea; a sailor pulls a rope at the bow. Seagulls, billowing sail."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-06-classic-s3.jpg",
+    "video": "img/2026-12-06-classic-s3.mp4",
+    "alt": "눈 덮인 들판의 나무 울타리 곁에서 수염 난 중년 사내와 군복 차림의 젊은이가 서로 두 손을 맞잡고 마주 본다. 뒤로 천막과 모닥불이 보이고 눈발이 날린다",
+    "ai": "Two men by a wooden fence on a snowy plain: a bearded middle-aged Korean man in a padded robe and a young man in an old Joseon soldier's uniform hold each other's hands, recognizing each other. Tents and a campfire behind, falling snow."
+   }
+  ],
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0057689",
+   "https://en.wikipedia.org/wiki/Choe_Cheok_jeon",
+   "https://www.jjan.kr/articleAmp/20140410506922"
+  ]
+ },
+ "modern": {
+  "title": "사평역",
+  "writer": "임철우",
+  "year": 1983,
+  "origin": "국내",
+  "where": "1983년 발표된 단편. 곽재구의 시 「사평역에서」를 바탕으로, 눈 내리는 시골 간이역 대합실의 하룻밤을 그림",
+  "oneline": "막차는 늦고 눈만 쌓이는 밤, 톱밥 난로 하나를 둘러싼 낯선 사람들의 말하지 못한 사연.",
+  "img": "img/2026-12-06-modern.jpg",
+  "video": "img/2026-12-06-modern.mp4",
+  "alt": "시골 간이역 대합실 한가운데 둥근 톱밥 난로가 타오르고, 털모자를 쓴 늙은 역장이 톱밥을 한 줌 던져 넣는다. 나무 의자에 외투 차림의 사람들이 웅크려 앉아 있고, 창밖으로 함박눈이 내린다",
+  "ai": "Inside a small rural Korean train station waiting room at night in the 1970s: a round cast-iron sawdust stove glows in the middle, an old stationmaster in a cap throws a handful of sawdust into it; several travelers in winter coats sit hunched on wooden benches. Heavy snow outside the window.",
+  "story": [
+   "눈발이 굵어지는 겨울밤, 남도의 작은 간이역 사평역. 밤 기차는 연착이라는 소식뿐이고, 썰렁한 대합실 한가운데에는 톱밥 난로 하나가 빨갛게 타오릅니다. 나이 든 역장은 난로 뚜껑을 열고 톱밥을 한 줌씩 던져 넣으며, 오늘따라 기다리는 사람이 꽤 많다고 생각하지요.",
+   "난로 곁에는 병든 아버지를 모시고 도시의 큰 병원으로 가는 농부가 앉아 있습니다. 아버지는 쉬지 않고 기침을 하고, 농부는 논 몇 마지기로 병원비를 어떻게 댈지 걱정에 입을 꾹 다물었지요. 아버지는 자식에게 짐이 될까 봐 터져 나오는 기침마저 손등으로 틀어막습니다.",
+   "구석 자리에는 대학에서 쫓겨난 청년이 웅크리고 있습니다. 학생 운동을 하다 제적된 그는 그 말을 끝내 집에 꺼내지 못한 채 기차를 기다리지요. 몇 걸음 떨어진 의자에는 오랜 옥살이를 마치고 막 풀려난 중년 사내가 앉아, 낯설어진 바깥세상 대신 창밖의 눈만 하염없이 바라봅니다.",
+   "서울의 술집에서 일하다 고향에 다녀가는 젊은 여자도 있습니다. 한껏 차려입었지만 마음속에는 두고 온 고향 집과 식구들 얼굴이 자꾸 떠오르지요. 그 곁에서는 장삿길에 나선 두 아낙이 커다란 보따리를 끼고 앉아, 서로의 살림살이 이야기로 대합실의 정적을 깨뜨립니다. 시장에서 떼어 온 물건이 잘 팔릴지, 집에 둔 아이들은 저녁을 먹었을지 같은 이야기들이에요.",
+   "그리고 아무와도 말을 섞지 않는 한 여자가 긴 의자에 몸을 기댄 채 잠들어 있습니다. 갈 곳 없이 이 마을 저 마을을 떠도는, 정신이 온전치 못한 여자예요. 사람들은 그를 흘끔 보았다가 이내 고개를 돌립니다. 누구 하나 그의 사정을 묻지 않지요. 난롯불이 그 여자의 얼굴에도 다른 이들과 똑같이 붉은빛을 비춥니다.",
+   "서로 이름도 모르는 사람들은 난로를 둘러싸고 앉아, 저마다 지나온 날들을 속으로 되짚습니다. 누군가 톱밥을 던질 때마다 불꽃이 확 일었다 잦아들고, 창밖에선 눈이 소리 없이 쌓여 가지요. 아무도 제 이야기를 입 밖에 내지 않지만, 그 밤 난롯가에 앉은 얼굴들은 어딘가 서로 닮아 있었습니다. 이윽고 멀리서 기차가 다가오는 소리가 들려옵니다."
+  ],
+  "ending": "기차가 들어오자 사람들은 하나둘 보따리를 챙겨 눈 속의 승강장으로 나섭니다. 텅 빈 대합실에는 잠든 여자 하나만 남지요. 역장은 그를 깨우려다 그만두고, 대신 꺼져 가는 난로에 톱밥을 한 줌 더 넣어 줍니다. 끝내 서로의 사연을 말하지 않은 사람들을, 그 밤의 난롯불은 잠시나마 함께 덥혀 주었습니다.",
+  "why": "1980년대 초의 억눌린 공기 속에서, 저마다 상처를 지닌 보통 사람들을 대합실 하나에 모았습니다. 큰 사건 없이 침묵과 난롯불만으로 서로를 향한 연민을 그려 낸 소설이에요.",
+  "scenes": [
+   {
+    "after": 0,
+    "img": "img/2026-12-06-modern-s1.jpg",
+    "video": "img/2026-12-06-modern-s1.mp4",
+    "alt": "함박눈이 쏟아지는 밤, 작은 시골 역사 앞 승강장에서 털모자에 외투 차림의 늙은 역장이 손전등을 들고 선로 끝을 바라본다. 역사 창에 불빛이 번지고 눈이 흩날린다",
+    "ai": "A tiny rural Korean train station at night in heavy snow: an old stationmaster in a cap and winter coat stands on the platform holding a lantern, looking down the empty tracks. Warm light in the station window, falling snow."
+   },
+   {
+    "after": 2,
+    "img": "img/2026-12-06-modern-s2.jpg",
+    "video": "img/2026-12-06-modern-s2.mp4",
+    "alt": "대합실 창가 나무 의자에 목도리를 두른 앳된 청년이 고개를 숙이고 앉아 있고, 조금 떨어진 자리에서 짧은 머리의 중년 사내가 두 손을 무릎에 얹은 채 창밖의 눈을 바라본다. 난로 연통에서 김이 오른다",
+    "ai": "Two men on wooden benches in a cold station waiting room: a young student with a scarf sits head bowed; a middle-aged man with very short hair sits apart, hands on knees, gazing at snow falling outside the window. A stove pipe, steam."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-06-modern-s3.jpg",
+    "video": "img/2026-12-06-modern-s3.mp4",
+    "alt": "대합실 긴 의자에 머릿수건을 쓴 두 아낙이 큰 보따리를 끼고 앉아 이야기를 나누고, 맞은편 의자에서는 낡은 외투를 덮은 여자가 몸을 기대고 잠들어 있다. 창밖으로 눈이 내리고 난롯불이 일렁인다",
+    "ai": "Inside a rural station waiting room: two middle-aged Korean village women with headscarves sit on a bench clutching big cloth bundles and chatting; across from them a woman covered in a worn coat sleeps leaning on the bench. Snow outside, a glowing stove."
+   }
+  ],
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0071334",
+   "https://weekly.khan.co.kr/article/15686",
+   "https://weekly.khan.co.kr/article/201812171456231"
+  ]
+ },
+ "man": {
+  "kind": "탐험가",
+  "name": "어니스트 섀클턴 (Ernest Shackleton)",
+  "sub": "아일랜드 태생 영국 남극 탐험가 · 1874–1922 · 인듀어런스호 대원 전원 생환",
+  "img": "img/2026-12-06-man.jpg",
+  "video": "img/2026-12-06-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "눈보라 치는 얼음 벌판, 뒤집힌 나무 구명보트와 천막 앞에서 두꺼운 방한복에 털모자를 쓴 사내가 정면을 보고 우뚝 서 있다. 멀리 얼음에 갇힌 돛배가 보인다(실제 인물 아님)",
+  "ai": "A sturdy polar explorer in heavy wool windproof clothing, fur hat and mittens stands firmly facing the viewer on Antarctic pack ice beside an upturned wooden lifeboat and a canvas tent; a three-masted ship trapped in ice in the distance. Blowing snow. Seen from a distance, no facial detail.",
+  "bio": "아일랜드에서 태어나 열여섯 살에 상선 견습 선원이 되었습니다. 1901년 스콧의 남극 탐험에 참여했고, 1909년에는 남극점을 200km도 남기지 않은 곳에서 대원들의 목숨을 위해 발길을 돌렸지요. 탐험은 실패해도 사람은 잃지 않는 대장으로 이름났고, 1922년 다시 남극으로 가던 길에 사우스조지아섬에서 세상을 떠났습니다.",
+  "feats": [
+   {
+    "when": "1915 웨들해",
+    "text": "남극 대륙 횡단에 나선 배 인듀어런스호가 바다 얼음에 갇혀 부서져 가라앉았습니다. 섀클턴은 대원들과 얼음 위에 천막을 치고 몇 달을 버텼지요."
+   },
+   {
+    "when": "1916.4–5 제임스 케어드호",
+    "text": "엘리펀트섬에 대원들을 남겨 두고, 7m가 채 안 되는 구명보트로 다섯 명과 함께 1,300km 남짓한 겨울 바다를 건너 사우스조지아섬에 닿았습니다."
+   },
+   {
+    "when": "1916.5 산맥 횡단",
+    "text": "섬 반대편 포경 기지로 가려고 지도에도 없던 눈 덮인 산맥을 쉬지 않고 36시간 걸어 넘었습니다."
+   },
+   {
+    "when": "1916.8.30 구조",
+    "text": "네 번째 시도 끝에 칠레 배 옐초호로 엘리펀트섬에 돌아가, 남겨 둔 22명을 한 사람도 잃지 않고 데려왔습니다."
+   }
+  ],
+  "sources": [
+   "https://www.rmg.co.uk/stories/maritime-history/sir-ernest-shackleton",
+   "https://en.wikipedia.org/wiki/James_Caird_(boat)",
+   "https://www.history.com/articles/shackleton-endurance-survival",
+   "https://www.biography.com/history-culture/ernest-shackleton"
+  ]
+ },
+ "food": {
+  "name": "포크 파이",
+  "work": "위대한 유산",
+  "writer": "찰스 디킨스",
+  "year": "1861",
+  "where": "19세기 초 영국 켄트의 늪지 마을, 크리스마스",
+  "img": "img/2026-12-06-food.jpg",
+  "video": "img/2026-12-06-food.mp4",
+  "alt": "크리스마스 장식 가지가 놓인 낡은 나무 식탁 위에, 껍질이 두툼하고 둥근 돼지고기 파이 하나와 한 조각 잘라 낸 단면, 머스터드 단지와 맥주잔이 놓였다. 창밖 늪지에는 안개가 끼고 촛불이 흔들린다",
+  "ai": "A rustic wooden kitchen table in 19th-century England at Christmas: one tall round golden pork pie with thick hand-raised pastry crust, a slice cut out showing pink-grey minced pork filling and clear jelly, a small mustard pot, a candle, holly sprig. Misty marshes through the window.",
+  "quote": "아름답게 동그랗고 단단한 돼지고기 파이 (a beautiful round compact pork pie)",
+  "quote_by": "크리스마스 아침, 핍이 찬장에서 파이를 들고 나가는 대목(2장, 금로동 옮김)",
+  "body": [
+   "크리스마스이브, 고아 소년 핍은 늪지 묘지에서 만난 탈옥수에게 먹을 것과 줄칼을 가져오라는 협박을 받습니다. 겁에 질린 핍은 새벽녘 누나네 찬장에서 빵과 치즈, 브랜디를 챙기고, 마지막으로 성탄 만찬에 내려고 아껴 둔 돼지고기 파이까지 들고 나가지요.",
+   "포크 파이는 다진 돼지고기를 두툼한 반죽 껍질에 채워 구운 영국 파이입니다. 뜨거운 물에 돼지기름을 녹여 반죽하는 '핫 워터 크러스트'는 단단해서 손에 들고 다니기 좋았고, 구운 뒤에는 육수 젤리를 부어 고기 사이를 메우지요. 보통 차갑게 썰어 먹습니다.",
+   "레스터셔의 작은 마을 멜턴 모브레이는 포크 파이의 고향으로 꼽힙니다. 여우 사냥꾼들이 말 위에서 먹기 좋아 이름이 났다는 이야기가 전하고, '멜턴 모브레이 포크 파이'라는 이름은 유럽연합의 지리적 표시 보호까지 받았어요. 소금에 절이지 않은 고기를 써서 속이 분홍빛이 아니라 회색빛인 것이 특징이지요.",
+   "그날 저녁 만찬 자리에서 누나가 파이를 내오겠다며 일어서자 핍은 하얗게 질립니다. 마침 문을 두드린 것은 탈옥수를 쫓는 병사들이었지요. 붙잡힌 죄수는 대장간에서 먹을 것과 파이를 훔쳤다며 핍의 잘못을 대신 짊어집니다. 그 파이 한 조각의 빚이 훗날 소설 전체를 뒤흔드는 '유산'으로 돌아오지요."
+  ],
+  "try": "오늘 한술 — 차갑게 식힌 고기 파이 한 조각에 머스터드를 살짝, 영국식 크리스마스 간식을 흉내 내 보세요.",
+  "sources": [
+   "https://www.litcharts.com/lit/great-expectations/book-1-chapter-4",
+   "https://www1.gifu-u.ac.jp/~masaru/a1/dickens-expectations.txt",
+   "https://en.wikipedia.org/wiki/Pork_pie",
+   "https://www.gov.uk/protected-food-drink-names/melton-mowbray-pork-pie",
+   "https://www.countrylife.co.uk/food-drink/curious-questions-why-is-the-pork-pie-associated-with-melton-mowbray-247309"
+  ],
+  "short": {
+   "hook": "찰스 디킨스의 『위대한 유산』, 이 소설은 훔친 돼지고기 파이 하나에서 시작돼요.",
+   "lines": [
+    "크리스마스이브, 고아 소년 핍은 늪지에서 탈옥수에게 먹을 것을 가져오라는 협박을 받습니다.",
+    "핍은 새벽 찬장에서 빵과 치즈, 그리고 성탄 만찬용 돼지고기 파이를 몰래 들고 나가지요.",
+    "포크 파이는 다진 돼지고기를 두툼하고 단단한 껍질에 채워 구운 영국 파이예요. 보통 차갑게 썰어 먹습니다.",
+    "붙잡힌 죄수는 파이를 자기가 훔쳤다며 핍의 잘못을 대신 짊어지고, 그 빚은 훗날 커다란 유산으로 돌아옵니다."
+   ],
+   "outro": "오늘 문학늬우스에서 핍의 파이 이야기를 더 만나 보세요.",
+   "thumb": [
+    "훔친 파이가",
+    "유산이 되다"
+   ],
+   "title": "위대한 유산 포크 파이, 핍이 훔친 크리스마스 파이 이야기 | 문학 한술 #위대한유산 #디킨스 #포크파이 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "잔디, / 잔디, / 금잔디, / 심심산천에 붙는 불은 / 가신 님 무덤가에 금잔디.",
+   "writer": "김소월",
+   "work": "금잔디",
+   "year": 1925,
+   "note": "봄을 기다리는 마음도 겨울을 잘 견디는 힘이에요. 오늘은 그리운 이름 하나 불러 보세요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0007953",
+    "https://m.cafe.daum.net/obh2004/Kjo/24"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "간밤의 눈 갠 후에 경물이 달랐고야 / 이어라 이어라 / 앞에는 만경유리 뒤에는 천첩옥산 / 지국총 지국총 어사와 / 선계인가 불계인가 인간이 아니로다",
+   "writer": "윤선도",
+   "work": "어부사시사(동사 4)",
+   "year": 1651,
+   "note": "눈 그친 아침처럼 익숙한 풍경도 새로 보일 수 있어요. 창밖을 한 번 천천히 내다보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%EC%96%B4%EB%B6%80%EC%82%AC%EC%8B%9C%EC%82%AC",
+    "https://library.ltikorea.or.kr/node/35626"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "범",
+   "text": "녹이상제 살지게 먹여 시냇물에 씻겨 타고 / 용천설악 들게 갈아 둘러메고 / 장부의 위국충절을 세워 볼까 하노라",
+   "writer": "최영(으로 전함)",
+   "work": "녹이상제 살지게 먹여(시조)",
+   "year": "14세기",
+   "note": "큰일 앞에서는 준비가 반이에요. 오늘은 내일 쓸 연장부터 하나 손질해 두세요.",
+   "sources": [
+    "https://thewiki.kr/w/최영",
+    "https://www.imaeil.com/page/view/2010110607171377184"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "내 마음을 아실 이 / 내 혼자 마음 날같이 아실 이 / 그래도 어데나 계실 것이면",
+   "writer": "김영랑",
+   "work": "내 마음을 아실 이",
+   "year": 1935,
+   "note": "내 마음을 알아줄 사람은 어딘가 꼭 있어요. 오늘은 먼저 안부 한 줄 보내 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%EC%98%81%EB%9E%91%EC%8B%9C%EC%A7%91",
+    "https://library.ltikorea.or.kr/node/74"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "꽃 사이 술 한 병 놓고 / 벗 없이 홀로 마시네 / 잔 들어 밝은 달 맞이하니 / 그림자까지 셋이 되었네",
+   "orig": "花間一壺酒 獨酌無相親 / 擧杯邀明月 對影成三人",
+   "translator": "금로동 옮김",
+   "writer": "이백",
+   "work": "월하독작(月下獨酌)",
+   "year": "8세기",
+   "note": "혼자인 시간도 넉넉히 즐길 줄 아는 하루가 좋겠어요. 오늘 밤엔 달을 한번 올려다보세요.",
+   "sources": [
+    "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS4_16b.pdf",
+    "https://en.wikiquote.org/wiki/Li_Bai"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "봄이 오던 아침, 서울 어느 쪼그만 정거장에서 / 희망과 사랑처럼 기차를 기다려,",
+   "writer": "윤동주",
+   "work": "사랑스런 추억",
+   "year": 1942,
+   "note": "기다리는 일에도 설렘이 깃들 수 있어요. 오늘 기다리는 무언가를 다정하게 떠올려 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%EC%82%AC%EB%9E%91%EC%8A%A4%EB%9F%B0_%EC%B6%94%EC%96%B5",
+    "https://www.wikitree.co.kr/articles/253023"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "나와 함께 늙어 가요! / 가장 좋은 날은 아직 오지 않았으니",
+   "orig": "Grow old along with me! / The best is yet to be",
+   "translator": "금로동 옮김",
+   "writer": "로버트 브라우닝",
+   "work": "랍비 벤 에즈라",
+   "year": 1864,
+   "note": "지나간 날보다 올 날이 더 좋을 수 있어요. 곁에 있는 사람과 오늘을 천천히 걸어 보세요.",
+   "sources": [
+    "https://www.poetryfoundation.org/poems/43775/rabbi-ben-ezra",
+    "https://en.wikipedia.org/wiki/Rabbi_ben_Ezra"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "낙엽이 우수수 떨어질 때, / 겨울의 기나긴 밤, / 어머님하고 둘이 앉아 / 옛이야기 들어라.",
+   "writer": "김소월",
+   "work": "부모",
+   "year": 1925,
+   "note": "긴 겨울밤엔 옛이야기가 제격이에요. 오늘은 부모님께 짧은 전화 한 통 걸어 보세요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kim_Sowol",
+    "https://thewiki.kr/w/김소월"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "삶은 아름다움을 팔고 있어요",
+   "orig": "Life has loveliness to sell",
+   "translator": "금로동 옮김",
+   "writer": "세라 티즈데일",
+   "work": "물물교환(Barter)",
+   "year": 1917,
+   "note": "아름다운 것은 생각보다 가까이 있어요. 오늘 눈에 띈 작은 아름다움 하나를 기억해 두세요.",
+   "sources": [
+    "https://poets.org/poem/barter",
+    "https://www.poetryfoundation.org/poems-and-poets/poems/detail/46006"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "모든 산봉우리 위에 / 고요가 있다",
+   "orig": "Über allen Gipfeln / Ist Ruh'",
+   "translator": "금로동 옮김",
+   "writer": "요한 볼프강 폰 괴테",
+   "work": "나그네의 밤 노래 2(Wandrers Nachtlied)",
+   "year": 1780,
+   "note": "바쁜 한 주를 앞둔 일요일이에요. 잠깐 숨을 고르고 조용한 시간을 누려 보세요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wandrers_Nachtlied",
+    "https://oxfordsong.org/song/wandrers-nachtlied-ii"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "이대로 저대로 되어 가는 대로 / 바람 부는 대로 물결 치는 대로",
+   "orig": "此竹彼竹化去竹 / 風打之竹浪打竹",
+   "translator": "금로동 옮김",
+   "writer": "김병연(김삿갓)",
+   "work": "죽(竹)",
+   "year": "19세기",
+   "note": "모든 걸 붙잡으려 애쓰지 않아도 괜찮아요. 오늘은 흐름에 조금 몸을 맡겨 보세요.",
+   "sources": [
+    "https://thewiki.kr/w/김병연",
+    "https://weekly.khan.co.kr/article/201012081801551"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "들이 넓어 하늘은 나무보다 낮고 / 강이 맑아 달은 사람 곁에 다가오네",
+   "orig": "野曠天低樹 / 江淸月近人",
+   "translator": "금로동 옮김",
+   "writer": "맹호연",
+   "work": "숙건덕강(宿建德江)",
+   "year": "8세기",
+   "note": "낯선 곳에서도 마음 기댈 풍경 하나쯤은 있어요. 오늘 나를 다독이는 장면을 찾아보세요.",
+   "sources": [
+    "https://cn-poetry.com/menghaoran-poems/night-mooring.html",
+    "https://en.wikipedia.org/wiki/Meng_Haoran"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   9,
+   11
+  ],
+  "words": [
+   {
+    "n": 2,
+    "dir": "across",
+    "r": 1,
+    "c": 8,
+    "a": "정병욱",
+    "clue": "윤동주의 원고를 간직한 후배"
+   },
+   {
+    "n": 3,
+    "dir": "across",
+    "r": 3,
+    "c": 6,
+    "a": "대장장이",
+    "clue": "핍의 매형 조의 직업"
+   },
+   {
+    "n": 6,
+    "dir": "across",
+    "r": 4,
+    "c": 5,
+    "a": "남원",
+    "clue": "「최척전」 가족의 고향"
+   },
+   {
+    "n": 7,
+    "dir": "across",
+    "r": 4,
+    "c": 9,
+    "a": "백화",
+    "clue": "술집에서 도망쳐 나온 여자"
+   },
+   {
+    "n": 8,
+    "dir": "across",
+    "r": 5,
+    "c": 0,
+    "a": "시대",
+    "clue": "작품이 쓰인 때"
+   },
+   {
+    "n": 10,
+    "dir": "across",
+    "r": 5,
+    "c": 4,
+    "a": "역장",
+    "clue": "마지막에 톱밥을 한 줌 더 넣는 사람"
+   },
+   {
+    "n": 11,
+    "dir": "across",
+    "r": 6,
+    "c": 1,
+    "a": "장편소설",
+    "clue": "긴 소설"
+   },
+   {
+    "n": 13,
+    "dir": "across",
+    "r": 8,
+    "c": 2,
+    "a": "작가",
+    "clue": "글을 지은 사람"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 9,
+    "a": "의병",
+    "clue": "나라를 위해 스스로 일어난 군사"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 1,
+    "c": 8,
+    "a": "정거장",
+    "clue": "윤동주가 '희망과 사랑처럼' 기차를 기다린 곳"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 3,
+    "c": 6,
+    "a": "대원",
+    "clue": "탐험대의 사람들"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 3,
+    "c": 9,
+    "a": "이백",
+    "clue": "「월하독작」의 당나라 시인"
+   },
+   {
+    "n": 5,
+    "dir": "down",
+    "r": 4,
+    "c": 0,
+    "a": "한시",
+    "clue": "한자로 지은 시"
+   },
+   {
+    "n": 6,
+    "dir": "down",
+    "r": 4,
+    "c": 5,
+    "a": "남장",
+    "clue": "옥영이 몸을 지키려 한 차림"
+   },
+   {
+    "n": 9,
+    "dir": "down",
+    "r": 5,
+    "c": 1,
+    "a": "대장간",
+    "clue": "핍의 매형 조가 일하는 곳"
+   },
+   {
+    "n": 10,
+    "dir": "down",
+    "r": 5,
+    "c": 4,
+    "a": "역설",
+    "clue": "모순 같지만 진실을 담은 표현"
+   },
+   {
+    "n": 12,
+    "dir": "down",
+    "r": 6,
+    "c": 3,
+    "a": "소설가",
+    "clue": "소설을 쓰는 사람"
+   }
+  ]
+ }
+}
