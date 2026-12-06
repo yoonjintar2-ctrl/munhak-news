@@ -1,0 +1,112 @@
+{
+ "name": "food-2026-12-07",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "다산 정약용의 시 타맥행, 한 자나 수북한 보리밥 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "다산 정약용의 시 타맥행, 한 자나 수북한 보리밥 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "천팔백일 년 장기로 귀양 간 다산은 보리타작하는 농가 마당을 지켜봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "천팔백일 년 장기로 귀양 간 다산은 보리타작하는 농가 마당을 지켜봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "농부들은 젖처럼 흰 막걸리와 큰 사발 보리밥으로 배를 채우고 도리깨를 들지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "농부들은 젖처럼 흰 막걸리와 큰 사발 보리밥으로 배를 채우고 도리깨를 들지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "보리는 가을에 심어 초여름에 거두는 곡식이라, 쌀이 떨어진 봄철을 보릿고개라 불렀어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "보리는 가을에 심어 초여름에 거두는 곡식이라, 쌀이 떨어진 봄철을 보릿고개라 불렀어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "쌀이 귀하던 천구백육십~칠십 년대에는 학교에서 도시락에 보리가 섞였는지 검사하기도 했답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "쌀이 귀하던 천구백육십~칠십 년대에는 학교에서 도시락에 보리가 섞였는지 검사하기도 했답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "노래하며 일하는 농부들을 보며 다산은 묻습니다. 낙원이 멀지 않은데 왜 벼슬길을 헤맸느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "노래하며 일하는 농부들을 보며 다산은 묻습니다. 낙원이 멀지 않은데 왜 벼슬길을 헤맸느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "오늘 문학늬우스에서 다산의 보리밥 한 사발을 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "오늘 문학늬우스에서 다산의 보리밥 한 사발을 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

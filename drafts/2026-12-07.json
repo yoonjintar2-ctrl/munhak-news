@@ -1,0 +1,649 @@
+{
+ "date": "2026-12-07",
+ "no": 25,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 일곱째 날, 월요일 아침입니다. 한 주를 여는 오늘은 '외로움'과 '흘러감'을 골랐어요. 정호승은 울지 말라고, 아폴리네르는 날들은 가도 나는 남는다고 노래합니다. 1분 문학은 제주 기생에게 골탕 먹는 양반 「배비장전」과, 꿈을 따라 사막을 건너는 양치기 「연금술사」예요.",
+ "sentence": {
+  "text": "울지 마라 / 외로우니까 사람이다",
+  "speaker": "시적 화자",
+  "work": "수선화에게",
+  "writer": "정호승",
+  "year": 1998,
+  "origin": "국내",
+  "meaning": "외로움은 고쳐야 할 병이 아니라 사람이라서 겪는 일이라는 말입니다. 울지 말라는 다그침 같지만, 실은 너만 외로운 게 아니라고 어깨를 토닥이는 위로에 가깝지요.",
+  "context": "1998년 시집 『외로우니까 사람이다』에 실린 「수선화에게」의 첫머리입니다. 시인은 물가에 홀로 핀 수선화에게 말을 걸듯, 외로움에 지친 누군가에게 살아간다는 것은 외로움을 견디는 일이라고 이야기를 이어 가지요.",
+  "craft": "명령형 '울지 마라' 다음에 이유를 짧게 붙여 잠언처럼 박히게 했습니다. 시는 이어 새와 하느님, 산 그림자와 종소리까지 외롭다고 늘어놓아, 외로움을 모든 존재의 몫으로 넓혀 갑니다.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeong_Ho-seung",
+   "https://jaypsong.blog/2011/11/29/to-the-daffodil-by-chung-ho-seung/",
+   "https://store.kyobobook.co.kr/person/detail/1000030601"
+  ]
+ },
+ "poem": {
+  "title": "미라보 다리",
+  "title_orig": "Le Pont Mirabeau",
+  "writer": "기욤 아폴리네르",
+  "year": 1912,
+  "origin": "국외",
+  "book": "1912년 2월 잡지 『레 수아레 드 파리』에 처음 실리고, 이듬해 시집 『알코올』(1913)에 묶였습니다",
+  "public_domain": true,
+  "translator": "금로동 옮김",
+  "orig_lang": "프랑스어",
+  "lines": [
+   "미라보 다리 아래 센강이 흐르고",
+   "우리의 사랑도",
+   "나는 기억해야 하는가",
+   "기쁨은 언제나 괴로움 뒤에 왔음을",
+   "",
+   "밤이여 오라 종이여 울려라",
+   "날들은 가고 나는 남는다",
+   "",
+   "손에 손을 잡고 얼굴을 마주하고 있자",
+   "그사이 우리 팔이 놓은",
+   "다리 아래로",
+   "영원한 눈길에 지친 물결이 지나가는 동안",
+   "",
+   "밤이여 오라 종이여 울려라",
+   "날들은 가고 나는 남는다",
+   "",
+   "사랑은 가 버린다 이 흐르는 물처럼",
+   "사랑은 가 버린다",
+   "삶은 어찌 이리 느리고",
+   "희망은 어찌 이리 격렬한가",
+   "",
+   "밤이여 오라 종이여 울려라",
+   "날들은 가고 나는 남는다",
+   "",
+   "날이 가고 주일이 가고",
+   "지나간 시간도",
+   "사랑도 돌아오지 않는다",
+   "미라보 다리 아래 센강이 흐른다",
+   "",
+   "밤이여 오라 종이여 울려라",
+   "날들은 가고 나는 남는다"
+  ],
+  "lines_orig": [
+   "Sous le pont Mirabeau coule la Seine",
+   "Et nos amours",
+   "Faut-il qu'il m'en souvienne",
+   "La joie venait toujours après la peine",
+   "",
+   "Vienne la nuit sonne l'heure",
+   "Les jours s'en vont je demeure",
+   "",
+   "Les mains dans les mains restons face à face",
+   "Tandis que sous",
+   "Le pont de nos bras passe",
+   "Des éternels regards l'onde si lasse",
+   "",
+   "Vienne la nuit sonne l'heure",
+   "Les jours s'en vont je demeure",
+   "",
+   "L'amour s'en va comme cette eau courante",
+   "L'amour s'en va",
+   "Comme la vie est lente",
+   "Et comme l'Espérance est violente",
+   "",
+   "Vienne la nuit sonne l'heure",
+   "Les jours s'en vont je demeure",
+   "",
+   "Passent les jours et passent les semaines",
+   "Ni temps passé",
+   "Ni les amours reviennent",
+   "Sous le pont Mirabeau coule la Seine",
+   "",
+   "Vienne la nuit sonne l'heure",
+   "Les jours s'en vont je demeure"
+  ],
+  "img": "img/2026-12-07-poem.jpg",
+  "video": "img/2026-12-07-poem.mp4",
+  "alt": "저녁 무렵 파리 센강의 쇠 다리 위에서 외투 차림의 남자와 치마 차림의 여자가 두 손을 맞잡고 마주 서 있다. 다리 아래로 물결이 흐르고, 가로등 불빛이 흔들리며 멀리 종탑이 보인다",
+  "ai": "Two people: a man in a long dark coat and a woman in a pleated skirt and short jacket stand face to face holding both hands on an old iron arch bridge over the Seine in Paris at dusk; river flowing beneath, ornate street lamps, a distant bell tower. 1910s.",
+  "analysis": "아폴리네르가 화가 마리 로랑생과 헤어질 무렵 쓴 시로 알려져 있습니다. 센강의 물처럼 사랑도 시간도 흘러가는데 '나'만 남는다는 것이 줄기지요. 연마다 되돌아오는 두 줄의 후렴이 종소리처럼 울리고, 『알코올』에서 시인은 구두점을 모두 지워 행과 행이 강물처럼 이어지게 했습니다. 이별의 노래이면서 '날들은 가고 나는 남는다'는 담담한 버팀이기도 해요.",
+  "oneline": "강물은 흘러가고 나는 남는다 — 연말에 읽으니 후렴이 더 오래 귀에 남네요.",
+  "sources": [
+   "https://fr.wikisource.org/wiki/Alcools/Le_Pont_Mirabeau",
+   "https://poets.org/poem/mirabeau-bridge",
+   "https://www.theparisreview.org/blog/?p=94777",
+   "https://www.lieder.net/lieder/get_text.html?TextId=1844"
+  ]
+ },
+ "novel": {
+  "title": "술 권하는 사회",
+  "writer": "현진건",
+  "year": 1921,
+  "origin": "국내",
+  "where": "1921년 11월 잡지 『개벽』에 실린 단편. 일제강점기 서울, 도쿄 유학을 다녀온 지식인 남편과 그를 기다리는 아내",
+  "quote": "그 몹쓸 사회가, 왜 술을 권하는고!",
+  "translator": null,
+  "img": "img/2026-12-07-novel.jpg",
+  "video": "img/2026-12-07-novel.mp4",
+  "alt": "깊은 밤 등잔불이 흔들리는 방 안, 저고리와 치마 차림의 젊은 아내가 바느질감을 든 채 고개를 들고, 문간에는 양복 차림의 남편이 비틀거리며 문설주를 붙잡고 서 있다. 창밖으로 달이 걸려 있다",
+  "ai": "Two people in a small Korean room at night in the 1920s, lit by an oil lamp: a young wife in Korean hanbok: short jeogori jacket and long full chima skirt, no sash, sits holding sewing and looks up; at the doorway her husband in a Western suit sways drunkenly, gripping the door frame.",
+  "context": "도쿄 유학을 마치고 돌아온 남편은 날마다 밤늦게 술에 취해 들어옵니다. 새벽 두 시, 바느질하며 기다리던 아내가 누가 이렇게 술을 권하느냐고 묻자 남편은 '사회'가 권한다고 답하지요. 그 말을 알아듣지 못한 아내가, 남편이 다시 나가 버린 뒤 혼자 중얼거리는 소설의 마지막 문장입니다.",
+  "analysis": "아내는 '사회'를 술 권하는 어떤 사람쯤으로 알아듣습니다. 배운 남편은 뜻을 펼 곳 없는 식민지 현실에 절망해 술로 도망치고, 배우지 못한 아내는 그 절망을 끝내 이해하지 못하지요. 현진건은 두 사람의 어긋난 대화를 그대로 보여 주며, 말이 통하지 않는 부부의 쓸쓸함과 시대의 답답함을 한꺼번에 드러냅니다. 마지막 외침의 서툰 말투가 오히려 날카롭게 꽂혀요.",
+  "sources": [
+   "https://ko.wikisource.org/wiki/%EC%88%A0_%EA%B6%8C%ED%95%98%EB%8A%94_%EC%82%AC%ED%9A%8C",
+   "https://encykorea.aks.ac.kr/Article/E0032025",
+   "https://kbmaeil.com/article/201808240230229"
+  ]
+ },
+ "writer": {
+  "name": "정호승",
+  "life": "1950–",
+  "bio": "1950년 경남 하동에서 태어나 대구에서 자랐습니다. 1973년 대한일보 신춘문예에 시 「첨성대」가 당선되며 시인이 되었고, 1979년 첫 시집 『슬픔이 기쁨에게』를 냈지요. 슬픔과 외로움, 사랑을 쉬운 말로 노래해 오래 사랑받았고, 그의 시 여러 편이 노래로도 불렸습니다.",
+  "works": [
+   "슬픔이 기쁨에게",
+   "서울의 예수",
+   "외로우니까 사람이다"
+  ],
+  "link": "오늘의 문장 「수선화에게」를 썼습니다. 시집 제목이 된 한 줄 '외로우니까 사람이다'는 지금도 많은 사람이 손글씨로 옮겨 적는 구절이에요.",
+  "img": "img/2026-12-07-writer.png",
+  "alt": "얼굴 세부 없이 그린, 짧은 머리에 안경을 쓰고 외투를 입은 남자가 물가에 핀 수선화 곁에 서 있는 실루엣 펜화",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jeong_Ho-seung",
+   "https://www.koreatimes.co.kr/lifestyle/people-events/20160615/poet-jeong-writes-about-sorrow-love",
+   "https://store.kyobobook.co.kr/person/detail/1000030601"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "「술 권하는 사회」의 아내는 남편이 말한 '사회'를 처음부터 제대로 알아듣는다.",
+   "a": "X",
+   "why": "아내는 '사회'를 남편에게 술을 권하는 누군가쯤으로 여깁니다. 그 어긋남이 소설의 마지막 외침을 만들지요."
+  },
+  {
+   "q": "아폴리네르의 시집 『알코올』의 시들에는 쉼표·마침표 같은 구두점이 없다.",
+   "a": "O",
+   "why": "시인이 교정 단계에서 구두점을 모두 지웠습니다. 「미라보 다리」도 행과 행이 물처럼 끊김 없이 이어지지요."
+  },
+  {
+   "q": "「배비장전」에서 배비장이 숨은 궤짝은 정말로 바다에 던져진다.",
+   "a": "X",
+   "why": "궤짝이 실려 간 곳은 바다가 아니라 관아 동헌 마당입니다. 배비장만 바다인 줄 알았지요."
+  }
+ ],
+ "trivia_sources": [
+  "https://encykorea.aks.ac.kr/Article/E0032025",
+  "https://fr.wikisource.org/wiki/Alcools/Le_Pont_Mirabeau",
+  "https://www.theparisreview.org/blog/?p=94777",
+  "https://encykorea.aks.ac.kr/Article/E0021874"
+ ],
+ "calendar": "1985년 12월 7일 — 『나는 클라우디우스』와 전쟁 회고록 『그 모든 것에 안녕』의 영국 시인·소설가 로버트 그레이브스, 마요르카섬 데이아에서 눈을 감다",
+ "calendar_sources": [
+  "https://www.britannica.com/print/article/242359",
+  "https://content.time.com/time/magazine/article/0,9171,960405,00.html",
+  "https://poets.org/poetsorg/poet/robert-graves"
+ ],
+ "onthisday": [
+  {
+   "year": "1873",
+   "title": "『나의 안토니아』의 윌라 캐더, 버지니아에서 태어나다",
+   "body": "1873년 오늘, 미국 소설가 윌라 캐더가 버지니아주 백크리크 밸리에서 태어났습니다. 아홉 살에 네브래스카 초원으로 이사한 경험이 『나의 안토니아』 같은 개척민 소설의 밑바탕이 되었지요.",
+   "sources": [
+    "https://cather.unl.edu/life/shortbio",
+    "https://encyclopediavirginia.org/entries/cather-willa-1873-1947/",
+    "https://blogs.loc.gov/bookmarked/2023/12/07/remembering-pulitzer-prize-winning-novelist-willa-cather-on-her-150th-birthday/"
+   ]
+  },
+  {
+   "year": "1975",
+   "title": "『우리 읍내』의 손턴 와일더, 코네티컷에서 눈을 감다",
+   "body": "1975년 오늘, 미국 극작가이자 소설가 손턴 와일더가 코네티컷주 햄든에서 세상을 떠났습니다. 소설 『산 루이스 레이의 다리』와 희곡 『우리 읍내』로 소설과 희곡 두 부문에서 퓰리처상을 받았지요.",
+   "sources": [
+    "https://www.britannica.com/biography/Thornton-Wilder",
+    "https://en.wikipedia.org/wiki/Thornton_Wilder",
+    "https://connecticuthistory.org/?p=14859"
+   ]
+  }
+ ],
+ "classic": {
+  "title": "배비장전",
+  "title_orig": "裴裨將傳",
+  "writer": "작자 미상",
+  "year": "19세기",
+  "origin": "국내",
+  "where": "판소리 「배비장타령」이 소설로 정착한 조선 후기 풍자소설. 제주 목사를 따라 내려간 서울 양반 배비장과 기생 애랑의 이야기",
+  "oneline": "여자에게는 절대 넘어가지 않겠다던 점잖은 양반이, 제주 사람들이 짜 놓은 꾀에 걸려 온 고을의 웃음거리가 되기까지.",
+  "img": "img/2026-12-07-classic.jpg",
+  "video": "img/2026-12-07-classic.mp4",
+  "alt": "달밤 돌담 아래 개구멍 앞에서, 털가죽 두루마기를 입은 선비가 엎드려 기어들 채비를 하고, 초롱을 든 하인이 웃음을 참으며 비춰 준다. 담 너머 초가 창에 불빛이 어리고 초롱이 흔들린다",
+  "ai": "Two men by a low Jeju stone wall at night under a full moon: a Joseon nobleman wearing a shabby fur-skin robe crouches on all fours to crawl through a small hole in the wall; his servant holds a paper lantern and grins. A thatched house window glows beyond the wall.",
+  "story": [
+   "조선 후기, 서울의 배 선달은 새로 제주 목사가 된 김경을 따라 비장, 곧 목사를 돕는 벼슬아치가 되어 바다를 건너게 됩니다. 떠나는 날 어머니와 아내는 제주에는 예쁜 기생이 많으니 부디 조심하라고 신신당부했고, 배비장은 계집이라면 쳐다보지도 않겠다고 큰소리를 쳤지요.",
+   "거친 뱃길 끝에 제주에 닿자마자 배비장은 희한한 광경을 봅니다. 임기를 마치고 서울로 돌아가는 정비장이 정든 기생 애랑과 헤어지며 옷이며 살림이며 달라는 대로 다 내주더니, 마지막에는 정표로 앞니까지 뽑아 주는 것이었어요. 배비장은 사내 체면이 말이 아니라며 껄껄 비웃었습니다.",
+   "이 말을 전해 들은 목사는 빙그레 웃으며 배비장과 내기를 겁니다. 정말로 여색에 넘어가지 않는지 두고 보자는 것이었지요. 목사는 애랑과 꾀 많은 하인 방자를 불러 은밀히 일을 꾸밉니다.",
+   "봄날 관원들이 한라산 아래로 꽃구경을 나간 날, 애랑은 일부러 배비장 눈에 띄는 개울가에서 머리를 감고 목욕을 합니다. 점잔을 빼던 배비장은 그만 넋을 잃고 말지요. 체면 때문에 대놓고 볼 수는 없어 바위 뒤에 숨어 고개만 내밀고 훔쳐보다가, 그만 방자에게 들키고 맙니다. 그날부터 밥맛도 잃은 그는 방자를 졸라 애랑에게 편지를 보냈고, 마침내 밤에 찾아오라는 답장을 받습니다.",
+   "방자는 남의 눈에 띄면 안 된다며 배비장에게 개가죽 두루마기를 입히고, 담 밑 개구멍으로 기어들게 합니다. 개가죽을 뒤집어쓰고 엎드려 기는 모습에, 서울에서 온 점잖은 비장 나리의 위엄은 온데간데없었지요. 체면도 잊은 배비장이 애랑의 방에 들어 마주 앉은 바로 그때, 바깥에서 문을 쾅쾅 두드리며 \"내 계집 방에 웬 놈이냐\" 하는 사내의 호통이 들려오지요. 사실은 방자가 목소리를 바꿔 낸 소리였습니다.",
+   "놀란 애랑은 배비장을 커다란 나무 궤짝 속에 숨기고 뚜껑을 닫습니다. 들이닥친 '남편'은 이 궤짝이 수상하다며 불에 태우겠다느니 바다에 던져 버리겠다느니 으름장을 놓더니, 사람들을 불러 궤짝을 번쩍 메고 어디론가 실어 갑니다. 깜깜한 궤짝 속에서 배비장은 숨도 제대로 쉬지 못한 채 덜덜 떨었지요."
+  ],
+  "ending": "궤짝이 내려진 곳은 바다가 아니라 관아 동헌 마당이었습니다. 사람들이 물을 끼얹으며 파도 소리를 흉내 내자 배비장은 살려 달라 빌지요. 뚜껑이 열리자 그는 눈을 질끈 감고 알몸으로 헤엄치다 동헌 기둥에 머리를 박고, 목사와 관원들은 배를 잡고 웃습니다(이본마다 뒷이야기는 조금씩 다릅니다).",
+  "why": "겉으로 점잔 빼는 양반의 위선을 기생과 하인이 한바탕 웃음으로 벗겨 내는 이야기입니다. 판소리 특유의 익살과 말맛, 제주라는 무대가 어우러진 조선 후기 풍자소설의 대표작이지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-07-classic-s1.jpg",
+    "video": "img/2026-12-07-classic-s1.mp4",
+    "alt": "제주 포구, 돛단배 앞에서 갓을 쓴 정비장이 한 손으로 입가를 감싸고 다른 손을 내밀고, 한복 차림의 기생 애랑이 무언가를 받아 들고 고개를 돌린다. 곁에서 또 다른 선비가 허리를 젖히며 웃는다. 깃발이 펄럭인다",
+    "ai": "Three people at a Jeju harbor beside a sailing boat: a Joseon official in a black gat hat covers his mouth with one hand and holds out the other; a gisaeng in Korean hanbok: short jeogori jacket and long full chima skirt, no sash, receives something and turns her face; another scholar laughs leaning back."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-07-classic-s2.jpg",
+    "video": "img/2026-12-07-classic-s2.mp4",
+    "alt": "봄 계곡 개울가 바위 위에서 한복 차림의 여인이 긴 머리를 풀어 물에 감고, 맞은편 바위 뒤에서 갓 쓴 선비가 고개만 내밀어 넋 놓고 바라본다. 물이 흐르고 꽃잎이 날린다",
+    "ai": "Spring mountain stream with rocks: a young Korean woman in hanbok: short jeogori jacket and long full chima skirt, no sash, kneels on a rock washing her long loose hair in the water; across the stream a scholar in a gat hat peeks out from behind a boulder, entranced. Falling petals."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-07-classic-s3.jpg",
+    "video": "img/2026-12-07-classic-s3.mp4",
+    "alt": "등잔불 켜진 방 안, 한복 차림의 여인이 커다란 나무 궤짝 뚜껑을 서둘러 내리닫고, 방문 밖 그림자 속에서 상투 튼 사내가 몽둥이를 들고 문을 두드린다. 궤짝 틈으로 갓끈이 비죽 나와 있다",
+    "ai": "Inside a Joseon room lit by an oil lamp: a woman in Korean hanbok: short jeogori jacket and long full chima skirt, no sash, hurriedly shuts the lid of a large wooden chest; at the paper door a man with a topknot bangs on it holding a stick. A hat string pokes out of the chest."
+   }
+  ],
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0021874",
+   "https://ko.wikisource.org/wiki/%EB%B0%B0%EB%B9%84%EC%9E%A5%EC%A0%84_(%EC%8B%A0%EA%B5%AC%EC%84%9C%EB%A6%BC)",
+   "https://www.korean.go.kr/nkview/nklife/2018_3/28_0308.pdf"
+  ]
+ },
+ "modern": {
+  "title": "연금술사",
+  "title_orig": "O Alquimista",
+  "writer": "파울로 코엘료",
+  "year": 1988,
+  "origin": "국외",
+  "where": "1988년 브라질에서 나온 장편. 스페인 안달루시아의 양치기 소년이 꿈을 따라 북아프리카 사막을 건너 이집트 피라미드로 향함",
+  "oneline": "같은 꿈을 두 번 꾼 양치기가 보물을 찾아 길을 떠나고, 그 길 위에서 보물보다 큰 것을 배우는 이야기.",
+  "img": "img/2026-12-07-modern.jpg",
+  "video": "img/2026-12-07-modern.mp4",
+  "alt": "별이 뜬 밤, 무너진 옛 성당 안 커다란 무화과나무 아래에서 지팡이를 든 젊은 양치기가 양 떼 곁에 누워 하늘을 올려다본다. 양들이 고개를 흔들고 모닥불이 일렁인다",
+  "ai": "A young Andalusian shepherd in a simple shirt, vest and cloak lies on the ground with his staff beside a small flock of sheep, under a large sycamore tree growing inside a ruined roofless stone church, looking up at the starry night sky. A small campfire.",
+  "story": [
+   "스페인 안달루시아의 양치기 산티아고는 신부가 되기를 바라던 부모 곁을 떠나 양 떼와 함께 세상을 떠돕니다. 어느 밤 지붕이 무너진 낡은 성당, 커다란 무화과나무 아래서 잠든 그는 같은 꿈을 또 꾸지요. 한 아이가 그를 이집트 피라미드로 데려가 거기 보물이 있다고 말해 주는 꿈이었어요.",
+   "꿈 풀이를 해 준 집시 노파는 보물을 찾으면 십분의 일을 달라고 하고, 광장에서 만난 신비로운 노인은 자신을 살렘의 왕이라 소개합니다. 노인은 무언가를 간절히 원하면 온 우주가 그것을 이루도록 돕는다며, 표지를 읽는 법을 일러 주는 돌 두 개를 건네지요. 산티아고는 양을 팔고 바다 건너 아프리카로 갑니다.",
+   "그러나 탕헤르에 닿은 첫날, 믿었던 사내에게 가진 돈을 몽땅 털리고 맙니다. 말도 통하지 않는 낯선 항구 한복판에서 그는 양 떼마저 팔아 버린 자신을 원망하며 울지요. 빈털터리가 된 그는 언덕 위 크리스털 가게에서 일하기 시작하지요. 손님 없던 가게에 진열장을 내놓고 차를 팔자는 꾀를 내 가게를 살려 내고, 한 해 가까이 일해 양을 다시 사고도 남을 돈을 모읍니다.",
+   "고향으로 돌아갈까 망설이던 산티아고는 결국 꿈을 택해 사막을 건너는 대상 행렬에 끼어듭니다. 그 길에서 '연금술사'를 찾아 나선 영국인을 만나고, 전쟁 소식에 오아시스에 머무는 동안 우물가에서 만난 여인 파티마와 사랑에 빠지지요. 파티마는 사막의 여인은 떠난 남자를 기다릴 줄 안다며 그의 길을 막지 않습니다.",
+   "어느 날 산티아고는 매 두 마리가 싸우는 모습에서 오아시스가 습격당할 표지를 읽어 내고, 그 덕에 마을은 화를 면합니다. 그를 지켜보던 진짜 연금술사가 나타나 피라미드까지 함께 가자고 하지요. 연금술사는 마음이 하는 말에 귀를 기울이라고 가르칩니다. 떠나기 싫은 마음과 두려움까지 모두 마음의 목소리이니, 그것을 듣되 끌려다니지는 말라고요.",
+   "둘은 전쟁 중인 부족들에게 붙잡히고, 연금술사는 사흘 안에 이 소년이 바람이 되어 보이겠다고 큰소리를 칩니다. 산티아고는 사막과 바람과 해에게 차례로 말을 걸어 마침내 모래바람을 일으키지요. 홀로 남은 길을 걸어 피라미드 앞에 이른 그는 눈물이 떨어진 자리를 정신없이 파 내려갑니다."
+  ],
+  "ending": "그때 들이닥친 강도들이 그를 때리고 금을 빼앗습니다. 우두머리는 비웃지요. 자기도 스페인의 무너진 성당 무화과나무 아래 보물이 있다는 꿈을 두 번이나 꿨지만, 그런 꿈을 믿는 바보는 아니라고요. 산티아고는 웃음을 터뜨립니다. 고향 성당으로 돌아가 나무 아래를 판 그는 보물 상자를 찾아냅니다.",
+  "why": "보물은 떠나온 자리에 있었지만, 길을 떠나지 않았다면 끝내 알 수 없었다는 역설이 이 소설의 힘입니다. 수십 개 언어로 옮겨져 전 세계에서 읽히는 꿈과 여행의 우화 같은 장편이지요.",
+  "scenes": [
+   {
+    "after": 2,
+    "img": "img/2026-12-07-modern-s1.jpg",
+    "video": "img/2026-12-07-modern-s1.mp4",
+    "alt": "언덕 위 작은 크리스털 가게, 유리그릇이 가득한 진열대 앞에서 젊은이가 쟁반에 찻잔을 받쳐 들고 손님에게 내밀고, 머리에 터번을 두른 늙은 주인이 그 모습을 흐뭇하게 바라본다. 유리잔이 반짝이고 찻김이 오른다",
+    "ai": "Inside a small crystal shop on a hill in 1980s-style old Tangier: a young man in a simple shirt and vest holds a tray with glass tea cups out to a customer; an old shopkeeper in a turban and robe watches, pleased. Shelves full of crystal glassware glitter."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-07-modern-s2.jpg",
+    "video": "img/2026-12-07-modern-s2.mp4",
+    "alt": "야자수가 선 오아시스 우물가, 머리에 천을 두르고 물동이를 든 여인과 망토 차림의 젊은이가 마주 서 있다. 뒤로 천막들과 낙타가 보이고 야자 잎이 바람에 흔들린다",
+    "ai": "Two people at a stone well in a desert oasis with palm trees: a young woman with a headscarf holding a clay water jar and a young traveler in a cloak face each other shyly. Tents and camels behind, palm fronds swaying."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-07-modern-s3.jpg",
+    "video": "img/2026-12-07-modern-s3.mp4",
+    "alt": "모래 언덕 위에서 망토를 두른 젊은이가 두 팔을 벌리고 서 있고, 그 둘레로 모래바람이 휘몰아친다. 아래쪽 천막 앞에서 수염 난 노인과 병사들이 손으로 얼굴을 가리며 올려다본다",
+    "ai": "A young man in a cloak stands on top of a sand dune with arms spread wide as a sandstorm swirls around him; below, beside desert tents, an old bearded alchemist in a robe and several tribal soldiers shield their faces and look up."
+   }
+  ],
+  "sources": [
+   "https://www.britannica.com/topic/The-Alchemist-novel-by-Coelho",
+   "https://en.wikipedia.org/wiki/The_Alchemist_(novel)",
+   "https://www.ebsco.com/research-starters/literature-and-writing/alchemist-paulo-coelho"
+  ]
+ },
+ "man": {
+  "kind": "배우",
+  "name": "스티브 매퀸 (Steve McQueen)",
+  "sub": "미국 영화배우 · 1930–1980 · 해병대 출신, 오토바이·자동차 경주 선수",
+  "img": "img/2026-12-07-man.jpg",
+  "video": "img/2026-12-07-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "사막의 흙길 위, 가죽 재킷을 입은 사내가 낡은 경주용 오토바이 곁에 서서 장갑 낀 손으로 핸들을 잡고 정면을 바라본다. 뒤로 흙먼지가 일고 선인장과 나무 울타리가 보인다(실제 인물 아님)",
+  "ai": "A rugged man in a leather jacket, jeans and boots stands facing the viewer on a dusty desert dirt track beside an old 1960s off-road racing motorcycle, one gloved hand on the handlebar. Dust blowing, cacti and a wooden fence behind. Seen from a distance, no facial detail.",
+  "bio": "1930년 미국 인디애나주에서 태어나 불우한 어린 시절을 보내고 소년원 생활도 했습니다. 해병대를 거쳐 연기를 배웠고, 『황야의 7인』 『대탈주』 『블리트』로 '쿨의 왕'이라 불렸지요. 위험한 장면도 되도록 직접 해냈고, 촬영장 밖에서는 진짜 오토바이·자동차 경주에 나섰습니다. 1980년 쉰 살에 세상을 떠났어요.",
+  "feats": [
+   {
+    "when": "1947–1950 해병대",
+    "text": "열일곱에 해병대에 들어갔습니다. 북극 훈련 중 전차가 얼음을 깨고 빠지자 물에 뛰어들어 동료 다섯 명을 건져 냈다고 전하고, 그 뒤 대통령 요트의 의장대로 뽑혔어요."
+   },
+   {
+    "when": "1964 동독",
+    "text": "국제 6일 트라이얼(ISDT) 오토바이 대회에 미국 대표팀 선수로 출전했습니다. 배우가 국가 대표 라이더로 달린 드문 일이었지요."
+   },
+   {
+    "when": "1970.3 세브링 12시간",
+    "text": "몇 주 전 오토바이 사고로 왼발에 깁스를 한 채 피터 렙슨과 포르셰 908을 몰아 종합 2위로 들어왔습니다."
+   }
+  ],
+  "sources": [
+   "https://news.va.gov/114620/veteranoftheday-marine-corps-steve-mcqueen/",
+   "https://coffeeordie.com/steve-mcqueen-marine/",
+   "https://www.the-race.com/gt/the-hollywood-ready-story-of-the-1970-12-hours-of-sebring/",
+   "https://newsroom.porsche.com/en/2020/history/porsche-steve-mcqueen-christophorus-395-21466.html",
+   "https://web.newworldencyclopedia.org/entry/Steve_McQueen"
+  ]
+ },
+ "food": {
+  "name": "보리밥",
+  "work": "타맥행(打麥行)",
+  "writer": "정약용",
+  "year": "1801",
+  "where": "다산이 경상도 장기(지금의 포항)에 유배되어 있던 해, 보리타작하는 농가 마당",
+  "img": "img/2026-12-07-food.jpg",
+  "video": "img/2026-12-07-food.mp4",
+  "alt": "초여름 농가 마당의 낮은 소반 위에 수북이 담은 보리밥 한 사발과 하얀 막걸리 사발, 풋고추와 된장 종지가 놓였다. 뒤로 보릿단이 쌓여 있고 도리깨가 벽에 기대어 있으며, 밥에서 김이 오르고 보리 이삭이 바람에 흔들린다",
+  "ai": "A low Korean wooden tray table in a farmhouse yard in early summer: a big brass bowl heaped high with cooked barley rice, a white bowl of milky makgeolli, green chili peppers and a small dish of soybean paste. Barley sheaves stacked behind, a wooden flail leaning on the wall. Steam rises.",
+  "quote": "새로 거른 막걸리는 젖처럼 희고, 큰 사발 보리밥은 높이가 한 자 (新芻濁酒如湩白 大碗麥飯高一尺)",
+  "quote_by": "「타맥행」 첫머리, 타작에 앞서 농부들이 배를 채우는 대목(금로동 옮김)",
+  "body": [
+   "1801년, 다산 정약용은 경상도 바닷가 장기로 귀양을 갑니다. 그해 초여름 어느 농가 마당, 농부들은 새로 거른 막걸리와 한 자나 수북한 보리밥 한 사발로 배를 채운 뒤 도리깨를 들고 일어서지요. 소리를 맞춰 도리깨를 내리치면 순식간에 보리 이삭이 마당 가득 흩어집니다.",
+   "보리는 가을에 씨를 뿌려 겨울을 나고 초여름에 거두는 곡식입니다. 지난해 거둔 쌀은 떨어지고 보리는 아직 여물지 않은 봄철을 '보릿고개'라 불렀을 만큼, 보리는 오랫동안 서민의 배를 채운 밥이었지요. 꽁보리밥에 된장과 풋고추면 한 끼가 되었습니다.",
+   "쌀이 귀하던 1960~70년대에는 정부가 쌀에 보리 같은 잡곡을 섞어 먹자는 혼식 운동을 벌여, 학교에서 도시락에 보리가 섞였는지 검사하기도 했습니다. 그 시절을 지나 보리밥은 이제 일부러 찾아 먹는 건강한 별미가 되었어요.",
+   "다산은 땀 흘리며 노래하는 농부들의 낯빛에서 기쁨을 보고, 마음이 몸의 부림을 받지 않는 삶이란 저런 것이라고 적습니다. 그리고 낙원은 멀리 있지 않은데 무엇하러 벼슬길을 헤매었느냐고 자신에게 묻지요. 수북한 보리밥 한 사발이 귀양 온 선비에게 던진 질문이었습니다."
+  ],
+  "try": "오늘 한술 — 쌀에 보리를 한 줌 섞어 밥을 짓고, 된장 한 숟갈과 풋고추를 곁들여 보세요.",
+  "sources": [
+   "https://kbmaeil.com/article/202002250272182",
+   "https://www.seoul.co.kr/news/editOpinion/2004/03/27/20040327012006",
+   "https://theme.archives.go.kr/next/koreaOfRecord/EncourageSoul.do",
+   "https://weekly.khan.co.kr/article/201908161523441"
+  ],
+  "short": {
+   "hook": "다산 정약용의 시 「타맥행」, 한 자나 수북한 보리밥 이야기예요.",
+   "lines": [
+    "1801년 장기로 귀양 간 다산은 보리타작하는 농가 마당을 지켜봅니다.",
+    "농부들은 젖처럼 흰 막걸리와 큰 사발 보리밥으로 배를 채우고 도리깨를 들지요.",
+    "보리는 가을에 심어 초여름에 거두는 곡식이라, 쌀이 떨어진 봄철을 보릿고개라 불렀어요.",
+    "쌀이 귀하던 1960~70년대에는 학교에서 도시락에 보리가 섞였는지 검사하기도 했답니다.",
+    "노래하며 일하는 농부들을 보며 다산은 묻습니다. 낙원이 멀지 않은데 왜 벼슬길을 헤맸느냐고요."
+   ],
+   "outro": "오늘 문학늬우스에서 다산의 보리밥 한 사발을 더 만나 보세요.",
+   "thumb": [
+    "한 자나 쌓은",
+    "다산의 보리밥"
+   ],
+   "title": "정약용 타맥행 보리밥, 귀양 간 다산이 본 보리타작 마당 | 문학 한술 #정약용 #다산 #보리밥 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "접동 / 접동 / 아우래비 접동",
+   "writer": "김소월",
+   "work": "접동새",
+   "year": 1925,
+   "note": "그리운 사람의 이름을 불러 보는 것만으로도 마음이 조금 풀려요. 오늘은 가족에게 안부를 전해 보세요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0054622",
+    "https://www.korean.go.kr/nkview/nklife/1998_4/8-11.html"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "삼동에 베옷 입고 암혈에 눈비 맞아 / 구름 낀 볕뉘도 쬔 적이 없건마는 / 서산에 해 지다 하니 눈물겨워 하노라",
+   "writer": "조식",
+   "work": "삼동에 베옷 입고(시조)",
+   "year": "16세기",
+   "note": "볕 한 줄기 받은 적 없어도 마음은 곧을 수 있지요. 오늘은 내 자리를 묵묵히 지켜 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%ED%8A%B9%EC%88%98:%EA%B0%80%EB%A6%AC%ED%82%A4%EB%8A%94%EB%AC%B8%EC%84%9C/%EC%82%BC%EB%8F%99%EC%97%90_%EB%B2%A0%EC%98%B7_%EC%9E%85%EA%B3%A0",
+    "https://koreascience.kr/article/JAKO200617033425487.page"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "범",
+   "text": "청초 우거진 골에 자난다 누웠난다 / 홍안을 어디 두고 백골만 묻혔나니 / 잔 잡아 권할 이 없으니 그를 슬허하노라",
+   "writer": "임제",
+   "work": "청초 우거진 골에(시조)",
+   "year": "16세기",
+   "note": "잔을 나눌 사람이 곁에 있다는 건 큰 복이에요. 오늘은 오랜 벗에게 밥 한번 먹자고 해 보세요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Im_Che",
+    "https://thewiki.kr/w/임제"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "옛 벗을 잊어야 하는가 / 다시는 떠올리지 말아야 하는가",
+   "orig": "Should auld acquaintance be forgot, / And never brought to mind?",
+   "translator": "금로동 옮김",
+   "writer": "로버트 번스",
+   "work": "올드 랭 사인(Auld Lang Syne)",
+   "year": 1788,
+   "note": "한 해의 끝이 다가오면 옛 얼굴들이 떠오르지요. 오늘은 오래 소식 없던 벗을 떠올려 보세요.",
+   "sources": [
+    "https://www.wikipedia.org/wiki/Auld_Lang_Syne",
+    "https://www.britannica.com/print/article/43173"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "흔들리지 않고 피는 꽃이 어디 있으랴",
+   "writer": "도종환",
+   "work": "흔들리며 피는 꽃",
+   "year": 1994,
+   "note": "흔들리는 날이 있어야 꽃도 피어요. 오늘 조금 흔들려도 자신을 너무 나무라지 마세요.",
+   "sources": [
+    "https://m.cafe.daum.net/obh2004/Kjo/74",
+    "https://www.aladin.co.kr/shop/wbrowse.aspx?CID=230812"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "날이 추워진 뒤에야 / 소나무와 잣나무가 늦게 시듦을 안다",
+   "orig": "歲寒然後知松柏之後彫也",
+   "translator": "금로동 옮김",
+   "writer": "공자",
+   "work": "논어 자한편",
+   "year": "기원전 5세기",
+   "note": "추울 때 곁에 남는 사람이 진짜 벗이지요. 오늘은 힘든 이에게 먼저 손을 내밀어 보세요.",
+   "sources": [
+    "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/chinese-culture/Proverb-C3-02_Sec.pdf",
+    "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/chinese-culture/Proverb-C3-02_pri.pdf"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "기다리지 않아도 오고 / 기다림마저 잃었을 때에도 너는 온다",
+   "writer": "이성부",
+   "work": "봄",
+   "year": 1974,
+   "note": "아직 한겨울이어도 봄은 오고 있어요. 오늘은 서두르지 말고 한 걸음씩 걸어 보세요.",
+   "sources": [
+    "https://m.cafe.daum.net/www.koreapoem.club/J5op/225",
+    "https://www.khan.co.kr/article/202403032003005"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "가난하다고 해서 외로움을 모르겠는가",
+   "writer": "신경림",
+   "work": "가난한 사랑 노래",
+   "year": 1988,
+   "note": "가진 것이 적어도 마음은 넉넉할 수 있어요. 오늘은 곁에 있는 사람의 마음을 먼저 헤아려 보세요.",
+   "sources": [
+    "https://weekly.khan.co.kr/article/201802271601111",
+    "https://m.cafe.daum.net/dulsai/k7tQ/25"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "눈물 젖은 빵을 먹어 보지 않은 자, / 근심 어린 밤들을 / 침대에 앉아 울며 지새워 보지 않은 자는 / 너희를 알지 못하리라, 하늘의 힘들이여",
+   "orig": "Wer nie sein Brot mit Tränen aß, / Wer nie die kummervollen Nächte / Auf seinem Bette weinend saß, / Der kennt euch nicht, ihr himmlischen Mächte.",
+   "translator": "금로동 옮김",
+   "writer": "요한 볼프강 폰 괴테",
+   "work": "하프 타는 노인의 노래(『빌헬름 마이스터의 수업 시대』)",
+   "year": 1795,
+   "note": "힘든 밤을 지나 본 사람은 남의 아픔도 알아봐요. 오늘은 지친 누군가에게 따뜻한 말을 건네 보세요.",
+   "sources": [
+    "https://de.wikisource.org/wiki/Wer_nie_sein_Brot_mit_Tr%C3%A4nen_a%C3%9F",
+    "https://www.lieder.net/lieder/get_text.html?TextId=6322"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "여행길에 병들어 / 꿈은 마른 들판을 / 헤매어 돈다",
+   "orig": "旅に病んで / 夢は枯野を / かけ廻る",
+   "translator": "금로동 옮김",
+   "writer": "마쓰오 바쇼",
+   "work": "여행길에 병들어(하이쿠)",
+   "year": 1694,
+   "note": "몸이 쉬어도 꿈은 길 위를 달리지요. 오늘은 미뤄 둔 꿈 하나를 수첩에 적어 보세요.",
+   "sources": [
+    "https://www.nippon.com/en/articles/-/12902",
+    "https://en.wikiquote.org/wiki/Matsuo_Basho"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "담 모퉁이 매화 몇 가지 / 추위를 무릅쓰고 홀로 피었네 / 멀리서도 눈이 아닌 줄 아는 건 / 은은한 향기가 풍겨 오기 때문",
+   "orig": "牆角數枝梅 / 凌寒獨自開 / 遙知不是雪 / 爲有暗香來",
+   "translator": "금로동 옮김",
+   "writer": "왕안석",
+   "work": "매화(梅花)",
+   "year": "11세기",
+   "note": "조용히 핀 꽃도 향기로 알려지지요. 오늘은 드러내지 않고 맡은 일을 꼼꼼히 해 보세요.",
+   "sources": [
+    "https://www.ourchinastory.com/zh/14194",
+    "https://vocus.cc/article/63e79b7dfd8978000142caaf"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "환희여, 아름다운 신들의 불꽃이여, / 낙원에서 온 딸이여",
+   "orig": "Freude, schöner Götterfunken, / Tochter aus Elysium",
+   "translator": "금로동 옮김",
+   "writer": "프리드리히 실러",
+   "work": "환희의 송가(An die Freude)",
+   "year": 1785,
+   "note": "연말에는 기쁨을 나눌수록 커져요. 오늘은 작은 좋은 일 하나를 누군가와 나눠 보세요.",
+   "sources": [
+    "https://www.wikipedia.com/wiki/D._189",
+    "https://www.classicfm.com/composers/beethoven/ode-to-joy-lyrics-german-english/"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   9,
+   9
+  ],
+  "words": [
+   {
+    "n": 2,
+    "dir": "across",
+    "r": 1,
+    "c": 5,
+    "a": "산그림자",
+    "clue": "외로워서 하루 한 번 마을로 내려오는 것"
+   },
+   {
+    "n": 3,
+    "dir": "across",
+    "r": 4,
+    "c": 3,
+    "a": "보릿고개",
+    "clue": "보리가 여물기 전 배고픈 봄철"
+   },
+   {
+    "n": 5,
+    "dir": "across",
+    "r": 5,
+    "c": 2,
+    "a": "파리",
+    "clue": "미라보 다리가 있는 도시"
+   },
+   {
+    "n": 7,
+    "dir": "across",
+    "r": 7,
+    "c": 0,
+    "a": "두루마기",
+    "clue": "배비장이 입은 개가죽 겉옷"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 8,
+    "a": "화자",
+    "clue": "시 속에서 말하는 이"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 1,
+    "c": 5,
+    "a": "산티아고",
+    "clue": "꿈을 따라 떠난 양치기"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 4,
+    "c": 3,
+    "a": "보리",
+    "clue": "가을에 심어 초여름에 거두는 곡식"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 4,
+    "c": 6,
+    "a": "개벽",
+    "clue": "「술 권하는 사회」가 실린 잡지"
+   },
+   {
+    "n": 5,
+    "dir": "down",
+    "r": 5,
+    "c": 2,
+    "a": "파티마",
+    "clue": "오아시스에서 만난 여인"
+   },
+   {
+    "n": 6,
+    "dir": "down",
+    "r": 6,
+    "c": 0,
+    "a": "구두점",
+    "clue": "『알코올』에서 시인이 모두 지운 부호"
+   },
+   {
+    "n": 8,
+    "dir": "down",
+    "r": 7,
+    "c": 3,
+    "a": "기생",
+    "clue": "노래와 춤으로 손님을 맞던 여인"
+   }
+  ]
+ }
+}
