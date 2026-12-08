@@ -650,14 +650,5 @@
     "clue": "소설을 쓰는 사람"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-12-06-classic.mp3",
-  "day": "audio/2026-12-06-day.mp3",
-  "modern": "audio/2026-12-06-modern.mp3",
-  "novel": "audio/2026-12-06-novel.mp3",
-  "poem": "audio/2026-12-06-poem.mp3",
-  "sentence": "audio/2026-12-06-sentence.mp3",
-  "writer": "audio/2026-12-06-writer.mp3"
  }
 }
