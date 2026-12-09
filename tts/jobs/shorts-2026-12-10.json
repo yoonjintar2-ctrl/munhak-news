@@ -1,0 +1,1148 @@
+{
+ "name": "shorts-2026-12-10",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "open_00_t0",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "open_00_t1",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t0",
+   "text": "십팔세기 중엽, 연암 박지원의 한문 단편. 빚에 몰린 가난한 양반과 그 이름을 사려던 부자가 벌이는, 양반전 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t1",
+   "text": "십팔세기 중엽, 연암 박지원의 한문 단편. 빚에 몰린 가난한 양반과 그 이름을 사려던 부자가 벌이는, 양반전 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t0",
+   "text": "강원도 정선 고을에 양반 한 사람이 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t1",
+   "text": "강원도 정선 고을에 양반 한 사람이 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t0",
+   "text": "어질고 글 읽기를 좋아해서, 새 군수가 올 때마다 몸소 그 집을 찾아가 인사를 할 만큼 이름이 높았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t1",
+   "text": "어질고 글 읽기를 좋아해서, 새 군수가 올 때마다 몸소 그 집을 찾아가 인사를 할 만큼 이름이 높았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t0",
+   "text": "그러나 집안 살림은 찢어지게 가난해, 해마다 관아에서 나라 곡식인 환곡을 꾸어 먹고 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t1",
+   "text": "그러나 집안 살림은 찢어지게 가난해, 해마다 관아에서 나라 곡식인 환곡을 꾸어 먹고 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t0",
+   "text": "그렇게 쌓인 빚이 어느새 천 석에 이르렀어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t1",
+   "text": "그렇게 쌓인 빚이 어느새 천 석에 이르렀어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t0",
+   "text": "어느 날 고을을 돌아보던 관찰사가 환곡 장부를 살피다가 크게 노했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t1",
+   "text": "어느 날 고을을 돌아보던 관찰사가 환곡 장부를 살피다가 크게 노했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t0",
+   "text": "어떤 양반이 나라 곡식을 이렇게 축냈느냐며 당장 잡아 가두라 한 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t1",
+   "text": "어떤 양반이 나라 곡식을 이렇게 축냈느냐며 당장 잡아 가두라 한 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t0",
+   "text": "군수는 그 양반을 딱하게 여겼지만 갚을 길이 없으니 어쩔 수 없었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t1",
+   "text": "군수는 그 양반을 딱하게 여겼지만 갚을 길이 없으니 어쩔 수 없었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t0",
+   "text": "양반은 밤낮 울기만 했고, 아내는 평생 글만 읽더니 환곡 갚는 데는 아무 쓸모가 없다며, 양반이란 것이 한 푼어치도 못 된다고 쏘아붙였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t1",
+   "text": "양반은 밤낮 울기만 했고, 아내는 평생 글만 읽더니 환곡 갚는 데는 아무 쓸모가 없다며, 양반이란 것이 한 푼어치도 못 된다고 쏘아붙였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t0",
+   "text": "그 마을에 사는 부자가 이 소식을 듣고 식구들과 머리를 맞댔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t1",
+   "text": "그 마을에 사는 부자가 이 소식을 듣고 식구들과 머리를 맞댔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t0",
+   "text": "양반은 아무리 가난해도 늘 높임을 받는데, 우리는 아무리 넉넉해도 늘 낮은 사람 취급이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t1",
+   "text": "양반은 아무리 가난해도 늘 높임을 받는데, 우리는 아무리 넉넉해도 늘 낮은 사람 취급이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t0",
+   "text": "말도 마음대로 못 타고, 양반만 보면 굽실거리며 엎드려야 한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t1",
+   "text": "말도 마음대로 못 타고, 양반만 보면 굽실거리며 엎드려야 한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t0",
+   "text": "이참에 그 양반 자리를 사 버리자. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t1",
+   "text": "이참에 그 양반 자리를 사 버리자. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t0",
+   "text": "부자는 양반을 찾아가 빚을 대신 갚아 주겠다고 했고, 양반은 뛸 듯이 기뻐하며 그러자고 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t1",
+   "text": "부자는 양반을 찾아가 빚을 대신 갚아 주겠다고 했고, 양반은 뛸 듯이 기뻐하며 그러자고 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t0",
+   "text": "부자는 곧 곡식을 관아로 실어 날라 천 석 빚을 모두 갚았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t1",
+   "text": "부자는 곧 곡식을 관아로 실어 날라 천 석 빚을 모두 갚았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t0",
+   "text": "깜짝 놀란 군수가 무슨 일인가 하고 양반을 위로하러 찾아갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t1",
+   "text": "깜짝 놀란 군수가 무슨 일인가 하고 양반을 위로하러 찾아갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t0",
+   "text": "그런데 양반은 벙거지를 쓰고 짧은 잠방이 차림으로 길바닥에 엎드려 스스로를 소인이라 부르며 군수를 감히 쳐다보지도 못했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t1",
+   "text": "그런데 양반은 벙거지를 쓰고 짧은 잠방이 차림으로 길바닥에 엎드려 스스로를 소인이라 부르며 군수를 감히 쳐다보지도 못했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t0",
+   "text": "사정을 들은 군수는 부자가 군자답다고 칭찬하면서도, 나중에 다툼이 없도록 증서를 만들어 두자고 했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t1",
+   "text": "사정을 들은 군수는 부자가 군자답다고 칭찬하면서도, 나중에 다툼이 없도록 증서를 만들어 두자고 했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t0",
+   "text": "군수는 고을의 아전과 백성들을 동헌 뜰에 모두 불러 모았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t1",
+   "text": "군수는 고을의 아전과 백성들을 동헌 뜰에 모두 불러 모았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t0",
+   "text": "부자와 양반을 나란히 세운 뒤, 아전이 증서를 읽어 내려갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t1",
+   "text": "부자와 양반을 나란히 세운 뒤, 아전이 증서를 읽어 내려갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t0",
+   "text": "양반이란 꼭두새벽 오경에 일어나 등잔을 켜고, 눈은 코끝을 보며 무릎 꿇고 앉아 책을 얼음 위에 박 밀듯 줄줄 외워야 한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t1",
+   "text": "양반이란 꼭두새벽 오경에 일어나 등잔을 켜고, 눈은 코끝을 보며 무릎 꿇고 앉아 책을 얼음 위에 박 밀듯 줄줄 외워야 한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t0",
+   "text": "배가 고파도 참고 추워도 화로에 손을 쬐지 않는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t1",
+   "text": "배가 고파도 참고 추워도 화로에 손을 쬐지 않는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t0",
+   "text": "증서는 계속 이어졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t1",
+   "text": "증서는 계속 이어졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t0",
+   "text": "세수할 때 주먹으로 비비지 말고, 밥상에서 국부터 훌쩍 마시지 말며, 손으로 돈을 만지지 않고 쌀값을 묻지도 않는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t1",
+   "text": "세수할 때 주먹으로 비비지 말고, 밥상에서 국부터 훌쩍 마시지 말며, 손으로 돈을 만지지 않고 쌀값을 묻지도 않는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t0",
+   "text": "아무리 더워도 버선을 벗지 않는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t1",
+   "text": "아무리 더워도 버선을 벗지 않는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t0",
+   "text": "다 듣고 난 부자는 한참을 멍하니 있다가 말했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t1",
+   "text": "다 듣고 난 부자는 한참을 멍하니 있다가 말했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t0",
+   "text": "양반은 신선 같다던데 겨우 이것뿐입니까? 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t1",
+   "text": "양반은 신선 같다던데 겨우 이것뿐입니까? 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t0",
+   "text": "저한테 좀 이롭게 고쳐 주십시오. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t1",
+   "text": "저한테 좀 이롭게 고쳐 주십시오. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t0",
+   "text": "군수는 증서를 다시 썼습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t1",
+   "text": "군수는 증서를 다시 썼습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t0",
+   "text": "하늘이 백성을 낳을 때 넷으로 나누었으니, 그 가운데 가장 귀한 것이 선비요 곧 양반이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t1",
+   "text": "하늘이 백성을 낳을 때 넷으로 나누었으니, 그 가운데 가장 귀한 것이 선비요 곧 양반이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t0",
+   "text": "양반은 농사도 장사도 하지 않고, 글공부를 조금만 하면 과거에 붙어 벼슬길에 오른다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t1",
+   "text": "양반은 농사도 장사도 하지 않고, 글공부를 조금만 하면 과거에 붙어 벼슬길에 오른다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_31_t0",
+   "text": "이웃집 소로 내 밭을 먼저 갈고, 마을 일꾼을 데려다 내 밭을 매게 한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_31_t1",
+   "text": "이웃집 소로 내 밭을 먼저 갈고, 마을 일꾼을 데려다 내 밭을 매게 한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_32_t0",
+   "text": "감히 누가 나를 업신여기랴. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_32_t1",
+   "text": "감히 누가 나를 업신여기랴. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_33_t0",
+   "text": "증서는 더 나아갔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_33_t1",
+   "text": "증서는 더 나아갔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_34_t0",
+   "text": "말을 안 듣는 백성은 코에 잿물을 붓고 상투를 잡아 흔들며 수염을 뽑아도 원망하지 못한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_34_t1",
+   "text": "말을 안 듣는 백성은 코에 잿물을 붓고 상투를 잡아 흔들며 수염을 뽑아도 원망하지 못한다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_35_t0",
+   "text": "듣고 있던 부자가 혀를 내두르며 소리쳤습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_35_t1",
+   "text": "듣고 있던 부자가 혀를 내두르며 소리쳤습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_36_t0",
+   "text": "그만두시오, 그만두시오! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_36_t1",
+   "text": "그만두시오, 그만두시오! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_37_t0",
+   "text": "참 맹랑하구려. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_37_t1",
+   "text": "참 맹랑하구려. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_38_t0",
+   "text": "나더러 도둑놈이 되란 말이오? 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_38_t1",
+   "text": "나더러 도둑놈이 되란 말이오? 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_39_t0",
+   "text": "그러고는 머리를 흔들며 가 버렸고, 죽을 때까지 다시는 양반이라는 말을 입에 올리지 않았답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_39_t1",
+   "text": "그러고는 머리를 흔들며 가 버렸고, 죽을 때까지 다시는 양반이라는 말을 입에 올리지 않았답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_40_t0",
+   "text": "양반이라는 이름이 얼마나 허울뿐이고 또 얼마나 무서운지, 부자의 한마디에 다 담겼네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_40_t1",
+   "text": "양반이라는 이름이 얼마나 허울뿐이고 또 얼마나 무서운지, 부자의 한마디에 다 담겼네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_41_t0",
+   "text": "오늘 문학늬우스 지면에는 이육사의 절정 전문과 백석이 친구라 부른 가자미 이야기, 첫 여자 국수가 나온 바둑 한 판도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_41_t1",
+   "text": "오늘 문학늬우스 지면에는 이육사의 절정 전문과 백석이 친구라 부른 가자미 이야기, 첫 여자 국수가 나온 바둑 한 판도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_42_t0",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_42_t1",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t0",
+   "text": "천구백팔십칠 년, 파트리크 쥐스킨트의 짧은 소설. 삼십 년을 한결같이 살아온 사내가 문 앞의 비둘기 한 마리에 무너지는, 비둘기 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t1",
+   "text": "천구백팔십칠 년, 파트리크 쥐스킨트의 짧은 소설. 삼십 년을 한결같이 살아온 사내가 문 앞의 비둘기 한 마리에 무너지는, 비둘기 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t0",
+   "text": "조나탕 노엘은 쉰이 넘은 은행 경비원입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t1",
+   "text": "조나탕 노엘은 쉰이 넘은 은행 경비원입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t0",
+   "text": "그는 무슨 일이든 일어나지 않는 것을 가장 좋아했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t1",
+   "text": "그는 무슨 일이든 일어나지 않는 것을 가장 좋아했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t0",
+   "text": "어린 시절 전쟁통에 어머니가 어느 날 사라지고 아버지도 돌아오지 않았고, 시골 친척 집에 맡겨져 자랐습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t1",
+   "text": "어린 시절 전쟁통에 어머니가 어느 날 사라지고 아버지도 돌아오지 않았고, 시골 친척 집에 맡겨져 자랐습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t0",
+   "text": "친척이 짝지어 준 아내는 넉 달 만에 튀니지 출신 과일 장수와 떠나 버렸지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t1",
+   "text": "친척이 짝지어 준 아내는 넉 달 만에 튀니지 출신 과일 장수와 떠나 버렸지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t0",
+   "text": "그 뒤로 그는 사람을 믿지 않기로 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t1",
+   "text": "그 뒤로 그는 사람을 믿지 않기로 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t0",
+   "text": "그래서 조나탕은 파리로 와서 어느 낡은 건물 꼭대기 층, 침대 하나 겨우 들어가는 작은 방을 얻었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t1",
+   "text": "그래서 조나탕은 파리로 와서 어느 낡은 건물 꼭대기 층, 침대 하나 겨우 들어가는 작은 방을 얻었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t0",
+   "text": "그리고 삼십 년 가까이 그 방에서 똑같은 하루를 살았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t1",
+   "text": "그리고 삼십 년 가까이 그 방에서 똑같은 하루를 살았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t0",
+   "text": "아침에 일어나 복도 끝 공동 화장실에 다녀오고, 은행 문 앞 계단에 서서 하루를 보내고, 저녁이면 방으로 돌아와 문을 잠그는 삶. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t1",
+   "text": "아침에 일어나 복도 끝 공동 화장실에 다녀오고, 은행 문 앞 계단에 서서 하루를 보내고, 저녁이면 방으로 돌아와 문을 잠그는 삶. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t0",
+   "text": "그 작은 방은 그에게 세상에서 유일하게 안전한 곳이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t1",
+   "text": "그 작은 방은 그에게 세상에서 유일하게 안전한 곳이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t0",
+   "text": "그런데 어느 여름 금요일 아침, 화장실에 가려고 문을 연 그는 그대로 얼어붙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t1",
+   "text": "그런데 어느 여름 금요일 아침, 화장실에 가려고 문을 연 그는 그대로 얼어붙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t0",
+   "text": "방문 바로 앞 복도에 비둘기 한 마리가 앉아 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t1",
+   "text": "방문 바로 앞 복도에 비둘기 한 마리가 앉아 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t0",
+   "text": "붉은 발, 매끈한 깃털, 눈꺼풀 없이 그를 빤히 보는 동그란 눈. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t1",
+   "text": "붉은 발, 매끈한 깃털, 눈꺼풀 없이 그를 빤히 보는 동그란 눈. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t0",
+   "text": "바닥에는 녹색 똥까지 묻어 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t1",
+   "text": "바닥에는 녹색 똥까지 묻어 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t0",
+   "text": "조나탕은 문을 쾅 닫고 침대에 주저앉아 덜덜 떨었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t1",
+   "text": "조나탕은 문을 쾅 닫고 침대에 주저앉아 덜덜 떨었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t0",
+   "text": "그는 이 방에서 더는 살 수 없다고 생각했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t1",
+   "text": "그는 이 방에서 더는 살 수 없다고 생각했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t0",
+   "text": "옷가지를 가방에 쑤셔 넣고, 외투로 몸을 가린 채 비둘기 곁을 지나 도망치듯 계단을 내려갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t1",
+   "text": "옷가지를 가방에 쑤셔 넣고, 외투로 몸을 가린 채 비둘기 곁을 지나 도망치듯 계단을 내려갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t0",
+   "text": "근처 싸구려 호텔에 방을 하나 잡아 놓고는 아무 일 없다는 듯 출근했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t1",
+   "text": "근처 싸구려 호텔에 방을 하나 잡아 놓고는 아무 일 없다는 듯 출근했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t0",
+   "text": "그러나 그날따라 모든 것이 삐걱거렸어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t1",
+   "text": "그러나 그날따라 모든 것이 삐걱거렸어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t0",
+   "text": "은행 앞 계단에서 그는 처음으로 자기가 하는 일이 우습게 느껴졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t1",
+   "text": "은행 앞 계단에서 그는 처음으로 자기가 하는 일이 우습게 느껴졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t0",
+   "text": "점심 무렵에는 바지가 어딘가에 걸려 크게 찢어지고 맙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t1",
+   "text": "점심 무렵에는 바지가 어딘가에 걸려 크게 찢어지고 맙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t0",
+   "text": "공원 벤치에 앉아 찢어진 곳을 손으로 가린 채 멍하니 있는데, 그 하찮은 일들이 하나하나 그의 삶 전체를 무너뜨리는 것만 같았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t1",
+   "text": "공원 벤치에 앉아 찢어진 곳을 손으로 가린 채 멍하니 있는데, 그 하찮은 일들이 하나하나 그의 삶 전체를 무너뜨리는 것만 같았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t0",
+   "text": "오후에는 은행장의 차가 오는 것도 놓쳐 문을 늦게 열고 맙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t1",
+   "text": "오후에는 은행장의 차가 오는 것도 놓쳐 문을 늦게 열고 맙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t0",
+   "text": "삼십 년 만에 처음 있는 일이었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t1",
+   "text": "삼십 년 만에 처음 있는 일이었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t0",
+   "text": "저녁, 그는 호텔의 좁은 방으로 돌아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t1",
+   "text": "저녁, 그는 호텔의 좁은 방으로 돌아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t0",
+   "text": "관 같은 방에 누워 그는 내일이면 모든 걸 끝내 버리겠다고까지 생각합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t1",
+   "text": "관 같은 방에 누워 그는 내일이면 모든 걸 끝내 버리겠다고까지 생각합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t0",
+   "text": "그렇게 지쳐 잠이 든 한밤중, 요란한 천둥소리에 그는 번쩍 눈을 떴습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t1",
+   "text": "그렇게 지쳐 잠이 든 한밤중, 요란한 천둥소리에 그는 번쩍 눈을 떴습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t0",
+   "text": "창밖에서는 여름 소나기가 세차게 쏟아지고 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t1",
+   "text": "창밖에서는 여름 소나기가 세차게 쏟아지고 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t0",
+   "text": "빗소리를 들으며 조나탕은 문득 어린아이가 된 것 같은 기분을 느꼈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t1",
+   "text": "빗소리를 들으며 조나탕은 문득 어린아이가 된 것 같은 기분을 느꼈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t0",
+   "text": "동이 트자 그는 비에 씻긴 거리로 나섰고, 물웅덩이를 일부러 첨벙첨벙 밟으며 집으로 걸었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t1",
+   "text": "동이 트자 그는 비에 씻긴 거리로 나섰고, 물웅덩이를 일부러 첨벙첨벙 밟으며 집으로 걸었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_30_t0",
+   "text": "두려움을 안고 꼭대기 층에 올라가 보니, 복도에는 비둘기도 똥 자국도 없었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_30_t1",
+   "text": "두려움을 안고 꼭대기 층에 올라가 보니, 복도에는 비둘기도 똥 자국도 없었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_31_t0",
+   "text": "누군가 바닥을 깨끗이 닦아 놓았을 뿐, 모든 것이 예전 그대로였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_31_t1",
+   "text": "누군가 바닥을 깨끗이 닦아 놓았을 뿐, 모든 것이 예전 그대로였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_32_t0",
+   "text": "아무 일도 아닌 일이 한 사람에게는 세상 전부일 수 있다는 것, 그리고 비 그친 아침이 다시 온다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_32_t1",
+   "text": "아무 일도 아닌 일이 한 사람에게는 세상 전부일 수 있다는 것, 그리고 비 그친 아침이 다시 온다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_33_t0",
+   "text": "오늘 문학늬우스 지면에는 헤밍웨이 킬리만자로의 눈의 얼어붙은 표범과 정현종의 방문객, 신오쿠보역의 의인 이수현 이야기도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_33_t1",
+   "text": "오늘 문학늬우스 지면에는 헤밍웨이 킬리만자로의 눈의 얼어붙은 표범과 정현종의 방문객, 신오쿠보역의 의인 이수현 이야기도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_34_t0",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_34_t1",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

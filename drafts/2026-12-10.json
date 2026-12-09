@@ -1,0 +1,650 @@
+{
+ "date": "2026-12-10",
+ "no": 28,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 열째 날, 목요일 아침입니다. 오늘은 '찾아옴'과 '버팀'을 골랐어요. 정현종은 한 사람이 오는 일이 얼마나 큰지 말하고, 이육사는 칼날 같은 서릿발 위에서 겨울을 무지개라 부릅니다. 1분 문학은 양반 자리를 사려다 줄행랑친 부자의 「양반전」과, 문 앞 비둘기 한 마리에 하루가 무너진 사내의 「비둘기」예요.",
+ "sentence": {
+  "text": "사람이 온다는 건 / 실은 어마어마한 일이다.",
+  "speaker": "시적 화자",
+  "work": "방문객",
+  "writer": "정현종",
+  "year": 2008,
+  "origin": "국내",
+  "meaning": "누군가 나를 찾아오는 일은 흔한 일상 같지만, 실은 한 사람의 지난날과 오늘과 앞날이 통째로 함께 오는 일이라는 말입니다. 그러니 그 사람을 맞는 내 마음도 그만큼 커야 한다는 뜻이지요.",
+  "context": "2008년 시집 『광휘의 속삭임』에 실린 짧은 시의 첫머리입니다. 2017년 드라마 「이번 생은 처음이라」에 나오면서 더 널리 알려졌고, 결혼식과 입학식 축사에도 자주 불려 나오지요.",
+  "craft": "'온다'는 평범한 동사 뒤에 '어마어마한'이라는 큰 말을 붙여 놀라움을 만듭니다. '실은'이라는 두 글자가 우리가 무심코 지나친 것을 다시 보게 하는 문을 열어 주지요.",
+  "sources": [
+   "https://shiningkorean.com/2017/12/06/that-poem-in-because-this-is-my-first-life/",
+   "https://kyeonggi.com/article/201801090963638",
+   "https://brunch.co.kr/@krbella/128"
+  ]
+ },
+ "poem": {
+  "title": "절정(絶頂)",
+  "writer": "이육사",
+  "year": 1940,
+  "origin": "국내",
+  "book": "1940년 1월 잡지 『문장』에 실렸고, 작가가 떠난 뒤인 1946년 『육사시집』에 묶였습니다",
+  "public_domain": true,
+  "translator": null,
+  "lines": [
+   "매운 계절의 채찍에 갈겨",
+   "마침내 북방으로 휩쓸려 오다.",
+   "",
+   "하늘도 그만 지쳐 끝난 고원",
+   "서릿발 칼날진 그 위에 서다.",
+   "",
+   "어데다 무릎을 꿇어야 하나?",
+   "한 발 재겨 디딜 곳조차 없다.",
+   "",
+   "이러매 눈 감아 생각해 볼밖에",
+   "겨울은 강철로 된 무지갠가 보다."
+  ],
+  "img": "img/2026-12-10-poem.jpg",
+  "video": "img/2026-12-10-poem.mp4",
+  "alt": "눈발 날리는 북쪽 고원의 바위 끝, 두루마기를 입은 사내가 눈을 감고 꼿꼿이 서 있다. 바람에 옷자락이 펄럭이고 먼 하늘에 희미한 무지개가 걸렸다",
+  "ai": "A lone Korean man in a long traditional durumagi coat stands upright with eyes closed on the edge of a frost-covered rocky plateau in the far north, wind blowing his coat. Snow flurries, jagged ice on the rocks, a pale faint rainbow arc across the cold sky in the distance.",
+  "analysis": "채찍에 쫓겨 북방 끝, 하늘마저 지친 고원의 서릿발 위에 선 사람이 있습니다. 무릎 꿇을 곳도, 한 발 디딜 곳도 없는 극한에서 시인은 도망치지 않고 눈을 감지요. 그리고 마지막 줄에서 겨울을 '강철로 된 무지개'라 부릅니다. 차갑고 단단한 고난 속에서도 끝내 빛을 보려는 마음, 독립운동으로 열일곱 번이나 옥고를 치렀다는 시인의 삶이 그 한 줄에 겹쳐요.",
+  "oneline": "꺾이지 않으려는 마음이 겨울을 무지개로 바꿔 놓습니다.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0049814",
+   "https://dh.aks.ac.kr/~dh_edu/wiki/index.php/%EC%A0%88%EC%A0%95",
+   "https://Www.wikipedia.org/wiki/Yi_Yuksa",
+   "https://www.imaeil.com/page/view/2022121613160835206"
+  ]
+ },
+ "novel": {
+  "title": "킬리만자로의 눈",
+  "title_orig": "The Snows of Kilimanjaro",
+  "writer": "어니스트 헤밍웨이",
+  "year": 1936,
+  "origin": "국외",
+  "where": "1936년 8월 잡지 『에스콰이어』에 실린 단편. 아프리카 킬리만자로 산 아래 사냥 캠프",
+  "quote": "서쪽 봉우리 가까이에 말라 얼어붙은 표범 한 마리의 주검이 있다. 그 높은 곳에서 표범이 무엇을 찾고 있었는지 아무도 설명하지 못했다.",
+  "orig": "Close to the western summit there is the dried and frozen carcass of a leopard. No one has explained what the leopard was seeking at that altitude.",
+  "translator": "금로동 옮김",
+  "img": "img/2026-12-10-novel.jpg",
+  "video": "img/2026-12-10-novel.mp4",
+  "alt": "아프리카 초원의 사냥 캠프, 천막 앞 간이침대에 누운 사내가 먼 곳의 눈 덮인 산봉우리를 바라본다. 곁의 여인이 의자에 앉아 책을 펼쳐 들고, 하늘에 큰 새가 맴돈다",
+  "ai": "An African safari camp on the plain: a man lies on a canvas cot in front of a tent, looking toward a distant snow-capped mountain; a woman in a 1930s blouse sits beside him on a folding chair holding an open book. Large birds circle in the sky, acacia trees.",
+  "context": "소설 맨 앞에 걸린 짧은 머리글입니다. 이어서 작가 해리가 다리에 난 작은 상처가 썩어 들어가 사냥 캠프에서 오지 않는 구조 비행기를 기다리지요. 그는 써야 했으나 끝내 쓰지 않은 이야기들을 하나씩 떠올립니다.",
+  "analysis": "헤밍웨이는 왜 표범이 그 높은 곳에 올랐는지 답하지 않습니다. 편안함에 기대 재능을 허비한 해리와 달리, 표범은 까닭 모를 높이를 향해 끝까지 올라간 존재로 남지요. 머리글 하나가 소설 전체에 물음을 던지고, 해리의 후회와 눈부신 흰 봉우리가 맞서며 '무엇을 위해 살았는가'를 묻게 합니다.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Snows_of_Kilimanjaro_(short_story)",
+   "https://www.britannica.com/topic/The-Snows-of-Kilimanjaro",
+   "https://encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/snows-kilimanjaro-ernest-hemingway-1936",
+   "https://www.americanheritage.com/slopes-kilimanjaro"
+  ]
+ },
+ "writer": {
+  "name": "정현종",
+  "life": "1939–",
+  "bio": "1939년 서울에서 태어나 연세대 철학과를 나왔습니다. 1965년 『현대문학』 추천으로 시인이 되었고, 첫 시집 『사물의 꿈』 이후 사물과 사람 사이의 떨림을 가볍고 맑은 말로 붙잡아 왔지요. 오랫동안 연세대에서 시를 가르쳤고, 네루다의 시를 우리말로 옮기기도 했습니다.",
+  "works": [
+   "사물의 꿈",
+   "나는 별아저씨",
+   "광휘의 속삭임"
+  ],
+  "link": "오늘의 문장 「방문객」을 썼습니다. 두 줄짜리 시 「섬」으로도 널리 사랑받았지요.",
+  "img": "img/2026-12-10-writer.png",
+  "alt": "얼굴 세부 없이 그린, 짧은 머리에 외투를 입은 남자가 활짝 열린 문을 한 손으로 잡고 서서 찾아올 사람을 맞는 실루엣 펜화",
+  "sources": [
+   "https://wikipedia.com/wiki/Chong_Hyon-jong",
+   "https://library.ltikorea.or.kr/node/358",
+   "https://m.seoul.co.kr/news/1992/12/08/19921208017001",
+   "https://www.segye.com/newsView/20250828514678"
+  ]
+ },
+ "classic": {
+  "title": "양반전",
+  "title_orig": "兩班傳",
+  "writer": "박지원",
+  "year": "18세기 중엽",
+  "origin": "국내",
+  "where": "연암 박지원이 젊은 날 쓴 한문 단편, 『연암집』 「방경각외전」에 실림. 강원도 정선 고을",
+  "oneline": "빚에 몰린 가난한 양반과, 그 '양반'이라는 이름을 사려던 부자의 거래 한 판.",
+  "img": "img/2026-12-10-classic.jpg",
+  "video": "img/2026-12-10-classic.mp4",
+  "alt": "초가 방 안 등잔불 아래, 갓을 쓰고 두루마기를 입은 마른 선비가 책을 펴 놓고 읽는다. 곁에 빈 쌀독이 놓였고, 문간에서 앞치마 두른 아내가 팔짱을 끼고 그를 내려다본다. 등잔불이 흔들린다",
+  "ai": "Inside a poor thatched Joseon cottage at night, a thin scholar wearing a black gat hat and a white durumagi coat sits on the floor reading an open book by an oil lamp; an empty clay rice jar beside him. In the doorway his wife in Korean hanbok: short jeogori jacket and long full chima skirt, no sash, stands with arms crossed looking down at him.",
+  "story": [
+   "강원도 정선 고을에 양반 한 사람이 살았습니다. 어질고 글 읽기를 좋아해서, 새 군수가 올 때마다 몸소 그 집을 찾아가 인사를 할 만큼 이름이 높았지요. 그러나 집안 살림은 찢어지게 가난해, 해마다 관아에서 나라 곡식인 환곡을 꾸어 먹고 살았습니다. 그렇게 쌓인 빚이 어느새 천 석에 이르렀어요.",
+   "어느 날 고을을 돌아보던 관찰사가 환곡 장부를 살피다가 크게 노했습니다. 어떤 양반이 나라 곡식을 이렇게 축냈느냐며 당장 잡아 가두라 한 것이지요. 군수는 그 양반을 딱하게 여겼지만 갚을 길이 없으니 어쩔 수 없었습니다. 양반은 밤낮 울기만 했고, 아내는 평생 글만 읽더니 환곡 갚는 데는 아무 쓸모가 없다며, 양반이란 것이 한 푼어치도 못 된다고 쏘아붙였어요.",
+   "그 마을에 사는 부자가 이 소식을 듣고 식구들과 머리를 맞댔습니다. 양반은 아무리 가난해도 늘 높임을 받는데, 우리는 아무리 넉넉해도 늘 낮은 사람 취급이다. 말도 마음대로 못 타고, 양반만 보면 굽실거리며 엎드려야 한다. 이참에 그 양반 자리를 사 버리자. 부자는 양반을 찾아가 빚을 대신 갚아 주겠다고 했고, 양반은 뛸 듯이 기뻐하며 그러자고 했습니다.",
+   "부자는 곧 곡식을 관아로 실어 날라 천 석 빚을 모두 갚았습니다. 깜짝 놀란 군수가 무슨 일인가 하고 양반을 위로하러 찾아갔지요. 그런데 양반은 벙거지를 쓰고 짧은 잠방이 차림으로 길바닥에 엎드려 스스로를 '소인'이라 부르며 군수를 감히 쳐다보지도 못했습니다. 사정을 들은 군수는 부자가 군자답다고 칭찬하면서도, 나중에 다툼이 없도록 증서를 만들어 두자고 했어요.",
+   "군수는 고을의 아전과 백성들을 동헌 뜰에 모두 불러 모았습니다. 부자와 양반을 나란히 세운 뒤, 아전이 증서를 읽어 내려갔지요. 양반이란 꼭두새벽 오경에 일어나 등잔을 켜고, 눈은 코끝을 보며 무릎 꿇고 앉아 책을 얼음 위에 박 밀듯 줄줄 외워야 한다. 배가 고파도 참고 추워도 화로에 손을 쬐지 않는다.",
+   "증서는 계속 이어졌습니다. 세수할 때 주먹으로 비비지 말고, 밥상에서 국부터 훌쩍 마시지 말며, 손으로 돈을 만지지 않고 쌀값을 묻지도 않는다. 아무리 더워도 버선을 벗지 않는다. 다 듣고 난 부자는 한참을 멍하니 있다가 말했습니다. 양반은 신선 같다던데 겨우 이것뿐입니까? 저한테 좀 이롭게 고쳐 주십시오.",
+   "군수는 증서를 다시 썼습니다. 하늘이 백성을 낳을 때 넷으로 나누었으니, 그 가운데 가장 귀한 것이 선비요 곧 양반이다. 양반은 농사도 장사도 하지 않고, 글공부를 조금만 하면 과거에 붙어 벼슬길에 오른다. 이웃집 소로 내 밭을 먼저 갈고, 마을 일꾼을 데려다 내 밭을 매게 한다. 감히 누가 나를 업신여기랴."
+  ],
+  "ending": "증서는 더 나아갔습니다. 말을 안 듣는 백성은 코에 잿물을 붓고 상투를 잡아 흔들며 수염을 뽑아도 원망하지 못한다. 듣고 있던 부자가 혀를 내두르며 소리쳤습니다. 그만두시오, 그만두시오! 참 맹랑하구려. 나더러 도둑놈이 되란 말이오? 그러고는 머리를 흔들며 가 버렸고, 죽을 때까지 다시는 양반이라는 말을 입에 올리지 않았답니다.",
+  "why": "신분을 사고판다는 기막힌 설정으로 양반이 지켜야 할 허례와 휘두르는 횡포를 한꺼번에 비튼 풍자 소설입니다. 웃음 끝에 남는 질문이 지금도 날카롭지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-10-classic-s1.jpg",
+    "video": "img/2026-12-10-classic-s1.mp4",
+    "alt": "초가 마당, 갓 쓴 선비가 소매로 눈물을 훔치며 툇마루에 앉아 있고, 머릿수건을 쓴 아내가 빈 쌀자루를 들어 흔들며 그를 나무란다. 장독대 위로 마른 감나무 가지가 흔들린다",
+    "ai": "In the yard of a poor thatched Joseon house: a thin scholar in a black gat hat sits on the wooden porch wiping tears with his sleeve; his wife in Korean hanbok: short jeogori jacket and long full chima skirt, no sash, with a head kerchief, shakes an empty rice sack at him scolding. Clay jars, bare persimmon tree."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-10-classic-s2.jpg",
+    "video": "img/2026-12-10-classic-s2.mp4",
+    "alt": "시골 흙길, 벙거지를 쓰고 짧은 잠방이를 입은 선비가 땅에 엎드려 있고, 관복 차림의 군수가 그 앞에 멈춰 서서 놀라 두 손을 든다. 뒤에서 아전 한 사람이 고개를 갸웃하고, 길가 볏섬 더미 위로 참새가 날아든다",
+    "ai": "On a dirt road in a Joseon village: a man in a felt peasant hat and short trousers kneels bowing to the ground; a county magistrate in official robes and black winged hat stands before him, raising both hands in surprise; a clerk behind tilts his head. Stacked straw rice bales by the road, sparrows."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-10-classic-s3.jpg",
+    "video": "img/2026-12-10-classic-s3.mp4",
+    "alt": "관아 동헌 마루, 관복 차림의 군수가 앉아 있고 아전이 긴 두루마리 증서를 펼쳐 읽는다. 뜰 위에 선 비단옷의 부자가 눈을 크게 뜨고 턱을 만지며, 마당에 모인 백성들이 웅성거린다. 처마 끝 깃발이 흔들린다",
+    "ai": "A Joseon government hall with a wooden veranda: a magistrate in official robes sits behind a low desk while a clerk unrolls and reads a long paper scroll; a plump rich commoner in a fine silk coat stands on the stone step stroking his chin with wide eyes; villagers gather in the yard murmuring. A banner flutters."
+   }
+  ],
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0035522",
+   "https://ko.wikisource.org/wiki/%EC%97%B0%EC%95%94%EC%A7%91/%EC%A0%9C8%EA%B6%8C_%EB%B3%84%EC%A7%91",
+   "https://ko.wikisource.org/wiki/%ED%95%B4%EC%84%9D:%EC%97%B0%EC%95%94%EC%A7%91/%EC%A0%9C8%EA%B6%8C_%EB%B3%84%EC%A7%91",
+   "https://itwiki.kr/w/%EC%96%91%EB%B0%98%EC%A0%84"
+  ]
+ },
+ "modern": {
+  "title": "비둘기",
+  "title_orig": "Die Taube",
+  "writer": "파트리크 쥐스킨트",
+  "year": 1987,
+  "origin": "국외",
+  "where": "1987년 나온 짧은 장편(중편). 1980년대 여름, 프랑스 파리의 한 낡은 건물 꼭대기 층",
+  "oneline": "삼십 년을 한결같이 살아온 은행 경비원이, 문 앞의 비둘기 한 마리 때문에 단 하루 만에 무너진다.",
+  "img": "img/2026-12-10-modern.jpg",
+  "video": "img/2026-12-10-modern.mp4",
+  "alt": "파리 낡은 건물 꼭대기 층의 좁은 복도, 조끼를 입은 중년 사내가 방문을 반쯤 연 채 얼어붙어 있고, 복도 바닥에 비둘기 한 마리가 앉아 고개를 까딱인다. 천장 창으로 아침 햇빛이 든다",
+  "ai": "A narrow attic corridor at the top of an old Paris apartment building in the morning: a middle-aged man in a shirt and vest stands frozen in his half-open doorway staring down at a grey pigeon sitting on the red tiled floor in front of him. Light from a skylight, a shared toilet door down the hall.",
+  "story": [
+   "조나탕 노엘은 쉰이 넘은 은행 경비원입니다. 그는 무슨 일이든 일어나지 않는 것을 가장 좋아했어요. 어린 시절 전쟁통에 어머니가 어느 날 사라지고 아버지도 돌아오지 않았고, 시골 친척 집에 맡겨져 자랐습니다. 친척이 짝지어 준 아내는 넉 달 만에 튀니지 출신 과일 장수와 떠나 버렸지요. 그 뒤로 그는 사람을 믿지 않기로 했습니다.",
+   "그래서 조나탕은 파리로 와서 어느 낡은 건물 꼭대기 층, 침대 하나 겨우 들어가는 작은 방을 얻었습니다. 그리고 삼십 년 가까이 그 방에서 똑같은 하루를 살았어요. 아침에 일어나 복도 끝 공동 화장실에 다녀오고, 은행 문 앞 계단에 서서 하루를 보내고, 저녁이면 방으로 돌아와 문을 잠그는 삶. 그 작은 방은 그에게 세상에서 유일하게 안전한 곳이었습니다.",
+   "그런데 어느 여름 금요일 아침, 화장실에 가려고 문을 연 그는 그대로 얼어붙습니다. 방문 바로 앞 복도에 비둘기 한 마리가 앉아 있었던 거예요. 붉은 발, 매끈한 깃털, 눈꺼풀 없이 그를 빤히 보는 동그란 눈. 바닥에는 녹색 똥까지 묻어 있었습니다. 조나탕은 문을 쾅 닫고 침대에 주저앉아 덜덜 떨었어요.",
+   "그는 이 방에서 더는 살 수 없다고 생각했습니다. 옷가지를 가방에 쑤셔 넣고, 외투로 몸을 가린 채 비둘기 곁을 지나 도망치듯 계단을 내려갔지요. 근처 싸구려 호텔에 방을 하나 잡아 놓고는 아무 일 없다는 듯 출근했습니다. 그러나 그날따라 모든 것이 삐걱거렸어요.",
+   "은행 앞 계단에서 그는 처음으로 자기가 하는 일이 우습게 느껴졌습니다. 점심 무렵에는 바지가 어딘가에 걸려 크게 찢어지고 맙니다. 공원 벤치에 앉아 찢어진 곳을 손으로 가린 채 멍하니 있는데, 그 하찮은 일들이 하나하나 그의 삶 전체를 무너뜨리는 것만 같았지요. 오후에는 은행장의 차가 오는 것도 놓쳐 문을 늦게 열고 맙니다. 삼십 년 만에 처음 있는 일이었어요.",
+   "저녁, 그는 호텔의 좁은 방으로 돌아왔습니다. 관 같은 방에 누워 그는 내일이면 모든 걸 끝내 버리겠다고까지 생각합니다. 그렇게 지쳐 잠이 든 한밤중, 요란한 천둥소리에 그는 번쩍 눈을 떴습니다. 창밖에서는 여름 소나기가 세차게 쏟아지고 있었어요."
+  ],
+  "ending": "빗소리를 들으며 조나탕은 문득 어린아이가 된 것 같은 기분을 느꼈습니다. 동이 트자 그는 비에 씻긴 거리로 나섰고, 물웅덩이를 일부러 첨벙첨벙 밟으며 집으로 걸었지요. 두려움을 안고 꼭대기 층에 올라가 보니, 복도에는 비둘기도 똥 자국도 없었습니다. 누군가 바닥을 깨끗이 닦아 놓았을 뿐, 모든 것이 예전 그대로였어요.",
+  "why": "『향수』의 작가가 아주 작은 사건 하나로 한 사람의 내면이 어떻게 무너지고 다시 일어서는지 현미경처럼 들여다본 작품입니다. 불안을 다루는 짧은 소설의 본보기로 꼽히지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-10-modern-s1.jpg",
+    "video": "img/2026-12-10-modern-s1.mp4",
+    "alt": "침대 하나와 작은 탁자가 전부인 다락방, 조끼 차림의 사내가 침대 끝에 앉아 구두끈을 맨다. 기울어진 천장 아래 작은 창으로 파리 지붕들이 보이고, 벽 선반의 자명종 시계가 흔들린다",
+    "ai": "A tiny attic room in Paris with a sloping ceiling: just a narrow bed, a small table, a shelf with an alarm clock and a hot plate. A middle-aged man in a shirt and vest sits on the edge of the bed tying his shoes. A small window shows grey Paris rooftops and chimneys."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-10-modern-s2.jpg",
+    "video": "img/2026-12-10-modern-s2.mp4",
+    "alt": "파리 공원 벤치, 경비원 제복을 입은 중년 사내가 무릎께가 찢어진 바지를 한 손으로 가린 채 굳은 얼굴로 앉아 있다. 뒤로 가로수와 가로등이 서 있고, 비둘기 몇 마리가 발치를 쪼아 댄다",
+    "ai": "A middle-aged security guard in a dark uniform and cap sits stiffly on a green park bench in a Paris square, covering a torn hole in his trouser leg with one hand, his face tense. Plane trees, an old street lamp, a few pigeons pecking near his feet."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-10-modern-s3.jpg",
+    "video": "img/2026-12-10-modern-s3.mp4",
+    "alt": "좁은 호텔 방, 철제 침대에 누워 있던 사내가 몸을 반쯤 일으켜 창을 바라본다. 창밖에 번개가 번쩍이고 빗줄기가 유리창을 때리며, 커튼이 바람에 펄럭인다",
+    "ai": "A small cheap hotel room at night: a middle-aged man in an undershirt half sits up in a narrow iron bed, staring at the window; outside lightning flashes and heavy summer rain streaks the glass, a thin curtain flaps in the wind. A small sink and a chair with folded clothes."
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Pigeon_(novella)",
+   "https://www.kirkusreviews.com/book-reviews/a/patrick-suskind-2/the-pigeon-2/",
+   "https://www.themodernnovel.org/europe/w-europe/germany/suskind/taube/",
+   "https://brunch.co.kr/@snowsorrow/785"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "「양반전」에서 부자는 증서를 끝까지 듣고 기뻐하며 양반 신분을 샀다.",
+   "a": "X",
+   "why": "두 번째 증서를 듣던 부자는 '나더러 도둑놈이 되란 말이오?' 하며 달아났고, 평생 양반 소리를 입에 올리지 않았지요."
+  },
+  {
+   "q": "헤밍웨이 「킬리만자로의 눈」 머리글에는 산꼭대기 가까이 얼어붙은 표범 이야기가 나온다.",
+   "a": "O",
+   "why": "서쪽 봉우리 가까이 말라 얼어붙은 표범의 주검이 있고, 그 높이에서 무엇을 찾았는지 아무도 모른다는 머리글이에요."
+  },
+  {
+   "q": "이육사의 「절정」은 겨울을 '강철로 된 무지개'에 빗대며 끝난다.",
+   "a": "O",
+   "why": "마지막 줄 '겨울은 강철로 된 무지갠가 보다'로, 차갑고 단단한 고난 속에서 빛을 보려는 마음을 남깁니다."
+  }
+ ],
+ "trivia_sources": [
+  "https://encykorea.aks.ac.kr/Article/E0035522",
+  "https://en.wikipedia.org/wiki/The_Snows_of_Kilimanjaro_(short_story)",
+  "https://encykorea.aks.ac.kr/Article/E0049814"
+ ],
+ "calendar": "1901년 12월 10일 — 노벨 사망 5주기에 첫 노벨상 시상식, 첫 문학상은 프랑스 시인 쉴리 프뤼돔에게",
+ "calendar_sources": [
+  "https://www.nobelprize.org/ceremony/from-the-first-nobel-prize-award-ceremony-1901/",
+  "https://en.wikipedia.org/wiki/1901_Nobel_Prize_in_Literature",
+  "https://www.smithsonianmag.com/legacy_blog/on-this-day-in-1901-the-first-nobel-prizes-were-awarded/"
+ ],
+ "onthisday": [
+  {
+   "year": "1950",
+   "title": "포크너, '인간은 견딜 뿐 아니라 이겨 낼 것'",
+   "body": "1950년 오늘, 1949년도 노벨문학상을 받은 윌리엄 포크너가 스톡홀름 만찬에서 짧은 수상 연설을 했습니다. 인간은 그저 견디는 데 그치지 않고 끝내 이겨 낼 것이라는 그 말은 20세기의 이름난 연설로 남았지요.",
+   "sources": [
+    "https://nobelprize.org/prizes/literature/1949/faulkner/speech",
+    "https://www.americanrhetoric.com/speeches/williamfaulknernobelprizeaddress.htm",
+    "https://www.themarginalian.org/2014/01/10/william-faulkner-nobel-prize-acceptance-speech/"
+   ]
+  },
+  {
+   "year": "2024",
+   "title": "한강, 스톡홀름에서 노벨문학상 메달을 받다",
+   "body": "2024년 오늘, 소설가 한강이 스톡홀름 콘서트홀에서 스웨덴 국왕에게 노벨문학상 메달과 증서를 받았습니다. 한국 작가로는 처음이었고, 아시아 여성 작가로도 처음이었지요.",
+   "sources": [
+    "https://www.newsis.com/view/NISX20241209_0002988899",
+    "https://www.khan.co.kr/article/202412111034001",
+    "https://www.etoday.co.kr/news/view/2428040"
+   ]
+  },
+  {
+   "year": "1891",
+   "title": "「오, 굴뚝들이여」의 넬리 작스 태어나다",
+   "body": "1891년 오늘, 독일 시인 넬리 작스가 베를린에서 태어났습니다. 나치를 피해 1940년 스웨덴으로 건너가 유대인의 고통을 시로 썼고, 1966년 노벨문학상을 받았지요.",
+   "sources": [
+    "https://www.nobelprize.org/prizes/literature/1966/sachs/biographical/",
+    "https://www.britannica.com/biography/Nelly-Sachs",
+    "https://en.wikipedia.org/wiki/Nelly_Sachs"
+   ]
+  }
+ ],
+ "man": {
+  "kind": "의인",
+  "name": "이수현",
+  "sub": "한국 · 1974–2001 · 고려대 무역학과에서 공부하다 도쿄로 유학 간 스물여섯 살 청년",
+  "img": "img/2026-12-10-man.jpg",
+  "video": "img/2026-12-10-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "해 질 녘 도시 기차역 승강장, 배낭을 메고 점퍼를 입은 청년이 정면을 보고 서 있다. 뒤로 퇴근길 사람들과 기둥, 역 시계, 승강장 끝의 신호등이 보이고 천장 등이 깜박인다(실제 인물 아님)",
+  "ai": "A young man in a casual winter jacket with a backpack stands facing the viewer on a busy city train platform at dusk, commuters in coats behind him, platform pillars, a station clock and signal lights. Seen from a moderate distance, no facial detail.",
+  "bio": "1974년 부산에서 태어나 고려대 무역학과에 다니다, 한국과 일본을 잇는 일을 하고 싶어 2000년 도쿄로 유학을 떠났습니다. 산악자전거와 음악을 좋아한 평범한 청년이었지요. 2001년 1월 26일 저녁, 신오쿠보역에서 선로에 떨어진 사람을 구하려 망설임 없이 뛰어내렸다가 끝내 돌아오지 못했습니다.",
+  "feats": [
+   {
+    "when": "2001.1.26 신오쿠보역",
+    "text": "선로로 떨어진 취객을 보고 일본인 사진가 한 사람과 함께 뛰어내렸습니다. 들어오던 열차를 피하지 못해 세 사람 모두 목숨을 잃었어요."
+   },
+   {
+    "when": "2001.1 도쿄",
+    "text": "일본 총리를 비롯해 수많은 시민이 조문했고, 국경을 넘어 남을 구하려 한 그의 용기가 일본 언론에 크게 실렸습니다."
+   },
+   {
+    "when": "장학회",
+    "text": "부모는 위로금을 바탕으로 일본에서 공부하는 아시아 유학생을 돕는 장학회를 꾸려, 아들의 뜻을 이어 갔습니다."
+   },
+   {
+    "when": "해마다 1월",
+    "text": "신오쿠보역에는 그를 기리는 동판이 걸려 있고, 기일마다 추모 발걸음이 이어집니다. 2008년에는 그의 이야기를 담은 영화도 나왔지요."
+   }
+  ],
+  "sources": [
+   "https://www.khan.co.kr/article/200101282255421",
+   "https://m.seoul.co.kr/news/2001/01/29/20010129023003",
+   "https://sports.khan.co.kr/article/201802071539003",
+   "https://dhnews.co.kr/news/view/1065578400984253",
+   "https://www.journalist.or.kr/m/m_article.html?no=2249"
+  ]
+ },
+ "go": {
+  "title": "「첫 여자 국수」 흑199",
+  "game": "제43기 국수전 결승 3번기 최종국 (루이나이웨이-조훈현)",
+  "date": "2000-02-21",
+  "black": "루이나이웨이 9단",
+  "white": "조훈현 9단",
+  "result": "흑 199수 불계승",
+  "moves": "pd dp qp oq dd ql po qi fq lq cn fp gp fo dq eq er ep gr cq dr go hp dk ci ho ip nc qf fc df cc dc db dm ej fm hm fk eh cg gi hk jn fj fi ij eb cd bc ge hf lp mp kp mo kn km ln qr gg hh kk co bo bp do cp bn en em cr hg ig fn lm mm jl ih ii jh ji ki kh jg kj li jj jk lj il im mk gl ek hj ik mj io lk ll gk gj hl hi ml hj kl mn qc pc pb ob qb oc qd qe nb oa oe pe rd nd lc le of kc me md ld kd ke lf lb mf jd og ng re sb nf pg oh ph pf oi jc ic id je ib hc jb if hb fl el gh kf fg gf ef dj dg dh de eg on op nq pm dg cf pn qn qm no rn qo om nn ee bd hd he fd jf jr ir ad ei af be ae ag bg bh ah bf",
+  "from": 190,
+  "to": 199,
+  "key": 199,
+  "key_label": "B14",
+  "lead": "한국에서 가장 오래된 기전의 타이틀이, 처음으로 여자 기사에게 돌아간 판입니다.",
+  "body": [
+   "국수전은 1956년에 시작된 한국에서 가장 오래된 바둑 기전입니다. 2000년 초 열린 제43기 결승 3번기에서, 중국 출신으로 한국기원 객원기사로 활동하던 루이나이웨이 9단이 당대 최강 조훈현 9단과 맞섰지요.",
+   "첫 판을 내준 루이나이웨이는 둘째 판을 이겨 균형을 맞췄고, 마지막 판에서 흑을 쥐었습니다. 판 위 번호는 끝판 190수부터 199수까지예요. 왼쪽 변 1선(바둑판 맨 가장자리 줄)에서 주고받던 끝에 흑199가 놓이자, 조훈현 9단은 더 두지 않고 돌을 거두었습니다. 이렇게 돌을 던져 지는 것을 '불계패'라 하지요.",
+   "남녀가 함께 겨루는 큰 기전에서 여자 기사가 우승한 첫 사례로 꼽히는 판입니다. 루이나이웨이는 그 뒤로도 오래 한국 바둑판에서 활약했어요."
+  ],
+  "lit": "오늘 「양반전」의 부자가 증서 한 장에 자리를 내던졌다면, 이 판의 승부는 돌 하나에 갈렸네요.",
+  "sources": [
+   "https://www.munhwa.com/article/11452034",
+   "https://en.wikipedia.org/wiki/Rui_Naiwei",
+   "https://www.asiae.co.kr/en/article/2022091313514083222",
+   "https://www.go4go.net/go/tournaments/news/8/43",
+   "https://github.com/yenw/computer-go-dataset (기보: Professional/pro2000+.zip → pro2000+.txt, GN[2000-02-21a] PB[Rui Naiwei] PW[Cho Hun-hyeon] RE[B+R], 199수)"
+  ]
+ },
+ "food": {
+  "name": "가자미",
+  "hanja": "鰈",
+  "work": "선우사(膳友辭)",
+  "writer": "백석",
+  "year": "1937",
+  "where": "1930년대 후반 함경도 함흥 일대, 객지의 저녁 밥상",
+  "img": "img/2026-12-10-food.jpg",
+  "video": "img/2026-12-10-food.mp4",
+  "alt": "낡은 소반 위에 흰 쌀밥 한 그릇과 노릇하게 구운 가자미 한 마리가 놓였고, 곁에 김치 종지와 숟가락이 있다. 뒤로 창호지 문 너머 저녁 눈이 내리고, 밥에서 김이 오른다",
+  "ai": "A small worn wooden Korean dining tray with a bowl of steaming white rice and one whole grilled flatfish (flounder, both eyes on one side, flat oval body, golden brown) on a plate, a small dish of kimchi and a brass spoon. Behind, a paper-screen door; evening snow falls outside.",
+  "quote": "흰밥도 가재미도 나도 나와 앉어서",
+  "quote_by": "「선우사」 첫머리, 쓸쓸한 저녁 밥상 앞의 화자",
+  "body": [
+   "1937년 발표된 연작 「함주시초」의 한 편 「선우사」는 제목부터 '반찬 친구에게 바치는 노래'입니다. 낡은 소반에 흰밥과 가자미와 내가 함께 나와 앉아 쓸쓸한 저녁을 맞지요. 시인은 이 셋이 모두 욕심 없고 착하고 정갈해서, 세상 사람들이 몰라주어도 서로가 있어 외롭지 않다고 말합니다.",
+   "백석은 1936년부터 함흥 영생고보에서 영어를 가르쳤습니다. 동해에 맞닿은 함경도는 가자미가 흔한 고장이었고, 가자미에 좁쌀밥과 고춧가루·엿기름을 버무려 삭힌 가자미식해는 지금도 이 지방의 대표 향토 음식으로 꼽히지요. 흰 쌀밥에 구운 가자미 한 마리면 객지의 저녁상으로 넉넉했을 겁니다.",
+   "가자미는 두 눈이 몸 한쪽으로 몰려 있는 납작한 물고기입니다. 옛사람들은 눈이 한쪽에만 있어 두 마리가 나란히 붙어야 헤엄친다고 여겨 '비목어(比目魚)'라 부르기도 했고, 그래서 떨어지지 않는 짝의 상징으로 삼았다는 이야기가 전합니다.",
+   "그러니 백석이 가자미를 '친구'라 부른 것도 그럴듯하지요. 혼자 먹는 저녁, 맞은편에 앉아 주는 것이 밥 한 그릇과 생선 한 마리뿐이어도 시인은 그 소박한 상에서 위로를 찾았습니다. 오늘 저녁 밥상에도 말없는 친구 하나쯤 앉혀 보면 어떨까요."
+  ],
+  "try": "오늘 한술 — 가자미 한 마리를 소금만 살짝 뿌려 노릇하게 굽고, 흰밥 한 공기와 마주 앉아 보세요.",
+  "sources": [
+   "https://www.korean.go.kr/nkview/onletter/20070401/08.html",
+   "https://dh.aks.ac.kr/~dh_edu/wiki/index.php/%E3%80%8C%ED%95%A8%EC%A3%BC%EC%8B%9C%EC%B4%88%E3%80%8D",
+   "https://encykorea.aks.ac.kr/Article/E0000318",
+   "https://thewiki.kr/w/가자미",
+   "https://brunch.co.kr/@yk1377/116"
+  ],
+  "short": {
+   "hook": "백석의 시 「선우사」, 흰밥과 가자미와 내가 친구가 되는 저녁 이야기예요.",
+   "lines": [
+    "함흥에서 영어를 가르치던 젊은 시인 백석이, 홀로 저녁 밥상 앞에 앉습니다.",
+    "낡은 소반 위엔 흰밥 한 그릇과 가자미 한 마리, 그리고 나.",
+    "시인은 이 셋이 모두 욕심 없고 착해서, 서로가 있어 외롭지 않다고 노래하지요.",
+    "동해에 맞닿은 함경도는 가자미가 흔한 고장이라, 가자미식해가 지금도 이 지방 향토 음식으로 꼽힙니다.",
+    "옛사람들은 눈이 한쪽에 몰린 가자미를 '비목어'라 부르며, 떨어지지 않는 짝의 상징으로 삼았다고 해요."
+   ],
+   "outro": "오늘 문학늬우스에서 백석의 쓸쓸하고 따뜻한 밥상을 더 만나 보세요.",
+   "thumb": [
+    "흰밥과 가자미",
+    "그리고 나"
+   ],
+   "title": "백석 선우사, 흰밥과 가자미가 친구가 되는 저녁 | 문학 한술 #백석 #선우사 #가자미 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "해야 솟아라. 해야 솟아라. 말갛게 씻은 얼굴 고운 해야 솟아라.",
+   "writer": "박두진",
+   "work": "해",
+   "year": 1946,
+   "note": "새 아침의 해를 부르듯, 오늘은 일어나자마자 창을 열고 맑은 공기를 한 번 들이켜 보세요.",
+   "sources": [
+    "https://weekly.khan.co.kr/article/11240",
+    "https://encykorea.aks.ac.kr/Article/E0062418"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "첫 겨울비 / 원숭이도 작은 도롱이를 / 갖고 싶은 듯",
+   "orig": "初しぐれ猿も小蓑をほしげ也",
+   "translator": "금로동 옮김",
+   "writer": "마쓰오 바쇼",
+   "work": "하이쿠(『원숭이 도롱이』 첫 구)",
+   "year": 1691,
+   "note": "찬비 오는 날엔 작은 것 하나라도 챙겨 주는 마음이 귀해요. 우산 하나 더 들고 나서 보세요.",
+   "sources": [
+    "https://www.asahi-net.or.jp/~sg2h-ymst/yamatouta/sennin/basyou.html"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "범",
+   "text": "구름 흘러가는 / 물길은 칠백 리",
+   "writer": "조지훈",
+   "work": "완화삼(玩花衫)",
+   "year": 1946,
+   "note": "먼 길도 한 굽이씩이에요. 오늘 할 일 가운데 한 가지만 끝까지 해 보세요.",
+   "sources": [
+    "https://sgsg.hankyung.com/article/2024030864911",
+    "https://www.korean.go.kr/nkview/nknews/200504/81_8.html"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "그대 고향에서 왔으니 / 고향 일을 알겠구려 / 오던 날 비단 창 앞에 / 겨울 매화 꽃 피었던가",
+   "orig": "君自故鄉來，應知故鄉事。來日綺窗前，寒梅著花未？",
+   "translator": "금로동 옮김",
+   "writer": "왕유",
+   "work": "잡시(雜詩)",
+   "year": "8세기",
+   "note": "오랜만에 고향 소식을 물어보세요. 짧은 안부 한 줄이 서로의 겨울을 데워 줍니다.",
+   "sources": [
+    "https://eastasiastudent.net/china/classical/wang-wei-unclassified-poem/",
+    "https://chinesepoemsinenglish.blogspot.com/2010/01/wang-wei-poem-in-miscellany.html"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "울려 보내라, 낡은 것을. 울려 맞아라, 새것을.",
+   "orig": "Ring out the old, ring in the new",
+   "translator": "금로동 옮김",
+   "writer": "앨프리드 테니슨",
+   "work": "인 메모리엄 A.H.H.(106)",
+   "year": 1850,
+   "note": "한 해 끝자락이에요. 오늘은 미뤄 둔 묵은 일 하나를 정리하고 새 달력을 걸어 보세요.",
+   "sources": [
+    "https://en.wikisource.org/wiki/Ring_Out,_Wild_Bells",
+    "https://openpress.usask.ca/victorianproseandpoetry/chapter/in-memoriam-a-h-h/"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "청산은 내 뜻이오 녹수는 님의 정이 / 녹수 흘러간들 청산이야 변할손가 / 녹수도 청산을 못 잊어 울어 예어 가는고",
+   "writer": "황진이",
+   "work": "청산은 내 뜻이오(시조)",
+   "year": "16세기",
+   "note": "흘러가는 것을 붙잡기보다 내 자리를 지키는 하루가 좋겠어요. 마음이 흔들리면 잠시 쉬어 가세요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0065346",
+    "https://www.koreanvalley.com/koreanculture/sijo"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "머언 산 청운사 / 낡은 기와집",
+   "writer": "박목월",
+   "work": "청노루",
+   "year": 1946,
+   "note": "먼 풍경을 한 번 바라보는 여유를 가져 보세요. 눈이 쉬면 마음도 함께 쉽니다.",
+   "sources": [
+    "https://www.kbmaeil.com/article/200801111229913",
+    "https://wikipedia.com/wiki/Park_Mok-wol"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "내 마음에 / 기분을 바꿔 주었네",
+   "orig": "Has given my heart / A change of mood",
+   "translator": "금로동 옮김",
+   "writer": "로버트 프로스트",
+   "work": "눈가루(Dust of Snow)",
+   "year": 1923,
+   "note": "작은 일 하나가 하루의 기분을 바꾸기도 해요. 오늘은 사소한 기쁨 하나를 눈여겨보세요.",
+   "sources": [
+    "https://www.poetryfoundation.org/poem/173526",
+    "https://poets.org/poem/dust-snow"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "그대는 내게서 한 해의 그 철을 보리라",
+   "orig": "That time of year thou mayst in me behold",
+   "translator": "금로동 옮김",
+   "writer": "윌리엄 셰익스피어",
+   "work": "소네트 73",
+   "year": 1609,
+   "note": "저무는 것을 아쉬워하는 마음은 사랑하는 마음이기도 해요. 곁의 사람에게 고맙다는 말 한마디를 건네 보세요.",
+   "sources": [
+    "https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/read/73",
+    "https://rpo.library.utoronto.ca/poems/shakespeares-sonnets-time-year-thou-mayst-me-behold"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "가난하고 외롭고 높고 쓸쓸하니",
+   "writer": "백석",
+   "work": "흰 바람벽이 있어",
+   "year": 1941,
+   "note": "쓸쓸함이 꼭 나쁜 건 아니에요. 오늘은 혼자만의 조용한 시간을 조금 누려 보세요.",
+   "sources": [
+    "https://dh.aks.ac.kr/Edu/wiki/index.php/%ED%9D%B0_%EB%B0%94%EB%9E%8C%EB%B2%BD%EC%9D%B4_%EC%9E%88%EC%96%B4",
+    "https://www.korean.go.kr/nkview/onletter/20071101/08.html"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "눈이 오는가 북쪽엔 / 함박눈 쏟아져 내리는가",
+   "writer": "이용악",
+   "work": "그리움",
+   "year": 1947,
+   "note": "보고 싶은 사람이 떠오르면 미루지 말고 연락해 보세요. 그리움은 전할 때 따뜻해져요.",
+   "sources": [
+    "https://www.jjan.kr/articleAmp/20180301633793",
+    "https://www.korean.go.kr/nkview/nknews/200309/62_8.html"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "빛나는 별이여, 나도 너처럼 변함없었으면",
+   "orig": "Bright star, would I were stedfast as thou art",
+   "translator": "금로동 옮김",
+   "writer": "존 키츠",
+   "work": "빛나는 별이여(Bright Star)",
+   "year": 1819,
+   "note": "오늘은 작은 약속 하나를 끝까지 지켜 보세요. 한결같음이 곧 빛이 됩니다.",
+   "sources": [
+    "https://www.poetryfoundation.org/poems/44468/bright-star-would-i-were-stedfast-as-thou-art",
+    "https://johnkeats.uvic.ca/poem_bright_star_would_i_were_stedfast.html"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   11,
+   8
+  ],
+  "words": [
+   {
+    "n": 3,
+    "dir": "across",
+    "r": 1,
+    "c": 3,
+    "a": "킬리만자로",
+    "clue": "아프리카에서 가장 높은 산"
+   },
+   {
+    "n": 4,
+    "dir": "across",
+    "r": 3,
+    "c": 5,
+    "a": "소네트",
+    "clue": "열네 줄의 서양 시 형식"
+   },
+   {
+    "n": 6,
+    "dir": "across",
+    "r": 5,
+    "c": 3,
+    "a": "비둘기",
+    "clue": "조나탕의 문 앞에 앉아 있던 새"
+   },
+   {
+    "n": 7,
+    "dir": "across",
+    "r": 6,
+    "c": 1,
+    "a": "박지원",
+    "clue": "「양반전」「허생전」을 쓴 연암"
+   },
+   {
+    "n": 8,
+    "dir": "across",
+    "r": 8,
+    "c": 0,
+    "a": "황진이",
+    "clue": "「청산은 내 뜻이오」의 기생 시인"
+   },
+   {
+    "n": 10,
+    "dir": "across",
+    "r": 10,
+    "c": 2,
+    "a": "사냥",
+    "clue": "총이나 활로 짐승을 잡는 일"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 4,
+    "a": "파리",
+    "clue": "조나탕이 사는 프랑스의 수도"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 0,
+    "c": 7,
+    "a": "프로스트",
+    "clue": "「눈가루」「가지 않은 길」의 시인"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 3,
+    "c": 5,
+    "a": "소나기",
+    "clue": "한밤중 호텔 창을 때린 여름 비"
+   },
+   {
+    "n": 5,
+    "dir": "down",
+    "r": 4,
+    "c": 3,
+    "a": "경비원",
+    "clue": "은행 앞을 지키던 조나탕의 일"
+   },
+   {
+    "n": 7,
+    "dir": "down",
+    "r": 6,
+    "c": 1,
+    "a": "박두진",
+    "clue": "「해」의 시인"
+   },
+   {
+    "n": 9,
+    "dir": "down",
+    "r": 8,
+    "c": 2,
+    "a": "이육사",
+    "clue": "「절정」「광야」의 시인"
+   }
+  ]
+ }
+}

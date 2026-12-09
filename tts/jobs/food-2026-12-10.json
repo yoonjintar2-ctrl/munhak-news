@@ -1,0 +1,112 @@
+{
+ "name": "food-2026-12-10",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "백석의 시 선우사, 흰밥과 가자미와 내가 친구가 되는 저녁 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "백석의 시 선우사, 흰밥과 가자미와 내가 친구가 되는 저녁 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "함흥에서 영어를 가르치던 젊은 시인 백석이, 홀로 저녁 밥상 앞에 앉습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "함흥에서 영어를 가르치던 젊은 시인 백석이, 홀로 저녁 밥상 앞에 앉습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "낡은 소반 위엔 흰밥 한 그릇과 가자미 한 마리, 그리고 나. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "낡은 소반 위엔 흰밥 한 그릇과 가자미 한 마리, 그리고 나. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "시인은 이 셋이 모두 욕심 없고 착해서, 서로가 있어 외롭지 않다고 노래하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "시인은 이 셋이 모두 욕심 없고 착해서, 서로가 있어 외롭지 않다고 노래하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "동해에 맞닿은 함경도는 가자미가 흔한 고장이라, 가자미식해가 지금도 이 지방 향토 음식으로 꼽힙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "동해에 맞닿은 함경도는 가자미가 흔한 고장이라, 가자미식해가 지금도 이 지방 향토 음식으로 꼽힙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "옛사람들은 눈이 한쪽에 몰린 가자미를 비목어라 부르며, 떨어지지 않는 짝의 상징으로 삼았다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "옛사람들은 눈이 한쪽에 몰린 가자미를 비목어라 부르며, 떨어지지 않는 짝의 상징으로 삼았다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "오늘 문학늬우스에서 백석의 쓸쓸하고 따뜻한 밥상을 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "오늘 문학늬우스에서 백석의 쓸쓸하고 따뜻한 밥상을 더 만나 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

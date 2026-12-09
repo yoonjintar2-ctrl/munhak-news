@@ -1,0 +1,756 @@
+{
+ "name": "mnews-2026-12-10",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "sentence_00_t0",
+   "text": "오늘의 문장, 정현종의 방문객. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_00_t1",
+   "text": "오늘의 문장, 정현종의 방문객. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t0",
+   "text": "사람이 온다는 건 / 실은 어마어마한 일이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t1",
+   "text": "사람이 온다는 건 / 실은 어마어마한 일이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t0",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t1",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t0",
+   "text": "누군가 나를 찾아오는 일은 흔한 일상 같지만, 실은 한 사람의 지난날과 오늘과 앞날이 통째로 함께 오는 일이라는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t1",
+   "text": "누군가 나를 찾아오는 일은 흔한 일상 같지만, 실은 한 사람의 지난날과 오늘과 앞날이 통째로 함께 오는 일이라는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t0",
+   "text": "그러니 그 사람을 맞는 내 마음도 그만큼 커야 한다는 뜻이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t1",
+   "text": "그러니 그 사람을 맞는 내 마음도 그만큼 커야 한다는 뜻이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t0",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t1",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t0",
+   "text": "이천팔 년 시집 광휘의 속삭임에 실린 짧은 시의 첫머리입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t1",
+   "text": "이천팔 년 시집 광휘의 속삭임에 실린 짧은 시의 첫머리입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t0",
+   "text": "이천십칠 년 드라마 이번 생은 처음이라에 나오면서 더 널리 알려졌고, 결혼식과 입학식 축사에도 자주 불려 나오지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t1",
+   "text": "이천십칠 년 드라마 이번 생은 처음이라에 나오면서 더 널리 알려졌고, 결혼식과 입학식 축사에도 자주 불려 나오지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t0",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t1",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t0",
+   "text": "온다는 평범한 동사 뒤에 어마어마한이라는 큰 말을 붙여 놀라움을 만듭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t1",
+   "text": "온다는 평범한 동사 뒤에 어마어마한이라는 큰 말을 붙여 놀라움을 만듭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t0",
+   "text": "실은이라는 두 글자가 우리가 무심코 지나친 것을 다시 보게 하는 문을 열어 주지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t1",
+   "text": "실은이라는 두 글자가 우리가 무심코 지나친 것을 다시 보게 하는 문을 열어 주지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t0",
+   "text": "오늘의 시, 이육사의 절정(絶頂). 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t1",
+   "text": "오늘의 시, 이육사의 절정(絶頂). 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t0",
+   "text": "매운 계절의 채찍에 갈겨. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t1",
+   "text": "매운 계절의 채찍에 갈겨. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t0",
+   "text": "마침내 북방으로 휩쓸려 오다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t1",
+   "text": "마침내 북방으로 휩쓸려 오다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t0",
+   "text": "하늘도 그만 지쳐 끝난 고원. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t1",
+   "text": "하늘도 그만 지쳐 끝난 고원. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t0",
+   "text": "서릿발 칼날진 그 위에 서다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t1",
+   "text": "서릿발 칼날진 그 위에 서다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t0",
+   "text": "어데다 무릎을 꿇어야 하나? 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t1",
+   "text": "어데다 무릎을 꿇어야 하나? 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t0",
+   "text": "한 발 재겨 디딜 곳조차 없다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t1",
+   "text": "한 발 재겨 디딜 곳조차 없다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t0",
+   "text": "이러매 눈 감아 생각해 볼밖에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t1",
+   "text": "이러매 눈 감아 생각해 볼밖에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t0",
+   "text": "겨울은 강철로 된 무지갠가 보다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t1",
+   "text": "겨울은 강철로 된 무지갠가 보다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t0",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t1",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t0",
+   "text": "채찍에 쫓겨 북방 끝, 하늘마저 지친 고원의 서릿발 위에 선 사람이 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t1",
+   "text": "채찍에 쫓겨 북방 끝, 하늘마저 지친 고원의 서릿발 위에 선 사람이 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t0",
+   "text": "무릎 꿇을 곳도, 한 발 디딜 곳도 없는 극한에서 시인은 도망치지 않고 눈을 감지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t1",
+   "text": "무릎 꿇을 곳도, 한 발 디딜 곳도 없는 극한에서 시인은 도망치지 않고 눈을 감지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t0",
+   "text": "그리고 마지막 줄에서 겨울을 강철로 된 무지개라 부릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t1",
+   "text": "그리고 마지막 줄에서 겨울을 강철로 된 무지개라 부릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t0",
+   "text": "차갑고 단단한 고난 속에서도 끝내 빛을 보려는 마음, 독립운동으로 열일곱 번이나 옥고를 치렀다는 시인의 삶이 그 한 줄에 겹쳐요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t1",
+   "text": "차갑고 단단한 고난 속에서도 끝내 빛을 보려는 마음, 독립운동으로 열일곱 번이나 옥고를 치렀다는 시인의 삶이 그 한 줄에 겹쳐요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t0",
+   "text": "오늘의 소설 구절, 어니스트 헤밍웨이의 킬리만자로의 눈. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t1",
+   "text": "오늘의 소설 구절, 어니스트 헤밍웨이의 킬리만자로의 눈. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t0",
+   "text": "서쪽 봉우리 가까이에 말라 얼어붙은 표범 한 마리의 주검이 있다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t1",
+   "text": "서쪽 봉우리 가까이에 말라 얼어붙은 표범 한 마리의 주검이 있다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t0",
+   "text": "그 높은 곳에서 표범이 무엇을 찾고 있었는지 아무도 설명하지 못했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t1",
+   "text": "그 높은 곳에서 표범이 무엇을 찾고 있었는지 아무도 설명하지 못했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t0",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t1",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t0",
+   "text": "소설 맨 앞에 걸린 짧은 머리글입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t1",
+   "text": "소설 맨 앞에 걸린 짧은 머리글입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t0",
+   "text": "이어서 작가 해리가 다리에 난 작은 상처가 썩어 들어가 사냥 캠프에서 오지 않는 구조 비행기를 기다리지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t1",
+   "text": "이어서 작가 해리가 다리에 난 작은 상처가 썩어 들어가 사냥 캠프에서 오지 않는 구조 비행기를 기다리지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t0",
+   "text": "그는 써야 했으나 끝내 쓰지 않은 이야기들을 하나씩 떠올립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t1",
+   "text": "그는 써야 했으나 끝내 쓰지 않은 이야기들을 하나씩 떠올립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t0",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t1",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t0",
+   "text": "헤밍웨이는 왜 표범이 그 높은 곳에 올랐는지 답하지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t1",
+   "text": "헤밍웨이는 왜 표범이 그 높은 곳에 올랐는지 답하지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t0",
+   "text": "편안함에 기대 재능을 허비한 해리와 달리, 표범은 까닭 모를 높이를 향해 끝까지 올라간 존재로 남지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t1",
+   "text": "편안함에 기대 재능을 허비한 해리와 달리, 표범은 까닭 모를 높이를 향해 끝까지 올라간 존재로 남지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t0",
+   "text": "머리글 하나가 소설 전체에 물음을 던지고, 해리의 후회와 눈부신 흰 봉우리가 맞서며 무엇을 위해 살았는가를 묻게 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t1",
+   "text": "머리글 하나가 소설 전체에 물음을 던지고, 해리의 후회와 눈부신 흰 봉우리가 맞서며 무엇을 위해 살았는가를 묻게 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t0",
+   "text": "오늘의 문인, 정현종. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t1",
+   "text": "오늘의 문인, 정현종. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t0",
+   "text": "천구백삼십구 년 서울에서 태어나 연세대 철학과를 나왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t1",
+   "text": "천구백삼십구 년 서울에서 태어나 연세대 철학과를 나왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t0",
+   "text": "천구백육십오 년 현대문학 추천으로 시인이 되었고, 첫 시집 사물의 꿈 이후 사물과 사람 사이의 떨림을 가볍고 맑은 말로 붙잡아 왔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t1",
+   "text": "천구백육십오 년 현대문학 추천으로 시인이 되었고, 첫 시집 사물의 꿈 이후 사물과 사람 사이의 떨림을 가볍고 맑은 말로 붙잡아 왔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t0",
+   "text": "오랫동안 연세대에서 시를 가르쳤고, 네루다의 시를 우리말로 옮기기도 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t1",
+   "text": "오랫동안 연세대에서 시를 가르쳤고, 네루다의 시를 우리말로 옮기기도 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t0",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t1",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t0",
+   "text": "칠십육 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t1",
+   "text": "칠십육 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t0",
+   "text": "포크너, 인간은 견딜 뿐 아니라 이겨 낼 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t1",
+   "text": "포크너, 인간은 견딜 뿐 아니라 이겨 낼 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t0",
+   "text": "천구백오십 년 오늘, 천구백사십구 년도 노벨문학상을 받은 윌리엄 포크너가 스톡홀름 만찬에서 짧은 수상 연설을 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t1",
+   "text": "천구백오십 년 오늘, 천구백사십구 년도 노벨문학상을 받은 윌리엄 포크너가 스톡홀름 만찬에서 짧은 수상 연설을 했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t0",
+   "text": "인간은 그저 견디는 데 그치지 않고 끝내 이겨 낼 것이라는 그 말은 이십세기의 이름난 연설로 남았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t1",
+   "text": "인간은 그저 견디는 데 그치지 않고 끝내 이겨 낼 것이라는 그 말은 이십세기의 이름난 연설로 남았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t0",
+   "text": "이 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t1",
+   "text": "이 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t0",
+   "text": "한강, 스톡홀름에서 노벨문학상 메달을 받다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t1",
+   "text": "한강, 스톡홀름에서 노벨문학상 메달을 받다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t0",
+   "text": "이천이십사 년 오늘, 소설가 한강이 스톡홀름 콘서트홀에서 스웨덴 국왕에게 노벨문학상 메달과 증서를 받았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t1",
+   "text": "이천이십사 년 오늘, 소설가 한강이 스톡홀름 콘서트홀에서 스웨덴 국왕에게 노벨문학상 메달과 증서를 받았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t0",
+   "text": "한국 작가로는 처음이었고, 아시아 여성 작가로도 처음이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t1",
+   "text": "한국 작가로는 처음이었고, 아시아 여성 작가로도 처음이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_09_t0",
+   "text": "백삼십오 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_09_t1",
+   "text": "백삼십오 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_10_t0",
+   "text": "오, 굴뚝들이여의 넬리 작스 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_10_t1",
+   "text": "오, 굴뚝들이여의 넬리 작스 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_11_t0",
+   "text": "천팔백구십일 년 오늘, 독일 시인 넬리 작스가 베를린에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_11_t1",
+   "text": "천팔백구십일 년 오늘, 독일 시인 넬리 작스가 베를린에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_12_t0",
+   "text": "나치를 피해 천구백사십 년 스웨덴으로 건너가 유대인의 고통을 시로 썼고, 천구백육십육 년 노벨문학상을 받았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_12_t1",
+   "text": "나치를 피해 천구백사십 년 스웨덴으로 건너가 유대인의 고통을 시로 썼고, 천구백육십육 년 노벨문학상을 받았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
