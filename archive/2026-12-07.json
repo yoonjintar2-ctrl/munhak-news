@@ -645,14 +645,5 @@
     "clue": "노래와 춤으로 손님을 맞던 여인"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-12-07-classic.mp3",
-  "day": "audio/2026-12-07-day.mp3",
-  "modern": "audio/2026-12-07-modern.mp3",
-  "novel": "audio/2026-12-07-novel.mp3",
-  "poem": "audio/2026-12-07-poem.mp3",
-  "sentence": "audio/2026-12-07-sentence.mp3",
-  "writer": "audio/2026-12-07-writer.mp3"
  }
 }
