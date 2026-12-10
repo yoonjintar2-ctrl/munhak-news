@@ -1,0 +1,644 @@
+{
+ "name": "mnews-2026-12-11",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "sentence_00_t0",
+   "text": "오늘의 문장, 신경림의 갈대. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_00_t1",
+   "text": "오늘의 문장, 신경림의 갈대. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t0",
+   "text": "그는 몰랐다 / 산다는 것은 속으로 이렇게 / 조용히 울고 있는 것이란 것을. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t1",
+   "text": "그는 몰랐다 / 산다는 것은 속으로 이렇게 / 조용히 울고 있는 것이란 것을. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t0",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t1",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t0",
+   "text": "겉으로는 바람에 흔들릴 뿐인 갈대가 사실은 제 안의 울음 때문에 떨고 있었다는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t1",
+   "text": "겉으로는 바람에 흔들릴 뿐인 갈대가 사실은 제 안의 울음 때문에 떨고 있었다는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t0",
+   "text": "산다는 일 자체가 남모르는 슬픔을 안고 견디는 일이라는 깨달음이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t1",
+   "text": "산다는 일 자체가 남모르는 슬픔을 안고 견디는 일이라는 깨달음이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t0",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t1",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t0",
+   "text": "천구백오십육 년 신경림이 문단에 나올 때 발표한 시 갈대의 마지막 연입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t1",
+   "text": "천구백오십육 년 신경림이 문단에 나올 때 발표한 시 갈대의 마지막 연입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t0",
+   "text": "달빛 아래 흔들리는 갈대를 그리다가, 그 흔들림이 바람이나 달빛 때문이 아니라 제 울음 때문이었다고 밝히며 끝나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t1",
+   "text": "달빛 아래 흔들리는 갈대를 그리다가, 그 흔들림이 바람이나 달빛 때문이 아니라 제 울음 때문이었다고 밝히며 끝나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t0",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t1",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t0",
+   "text": "갈대를 그라고 사람처럼 불러, 갈대의 모습이 곧 우리 모습으로 읽히게 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t1",
+   "text": "갈대를 그라고 사람처럼 불러, 갈대의 모습이 곧 우리 모습으로 읽히게 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t0",
+   "text": "몰랐다로 시작해 뒤늦은 깨달음을 남기고, 조용히라는 말이 울음을 더 깊게 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t1",
+   "text": "몰랐다로 시작해 뒤늦은 깨달음을 남기고, 조용히라는 말이 울음을 더 깊게 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t0",
+   "text": "오늘의 시, 작자 미상(백수광부의 아내)의 공무도하가(公無渡河歌). 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t1",
+   "text": "오늘의 시, 작자 미상(백수광부의 아내)의 공무도하가(公無渡河歌). 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t0",
+   "text": "임이여, 그 물을 건너지 마오. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t1",
+   "text": "임이여, 그 물을 건너지 마오. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t0",
+   "text": "임은 끝내 물을 건너시네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t1",
+   "text": "임은 끝내 물을 건너시네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t0",
+   "text": "물에 빠져 돌아가시니. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t1",
+   "text": "물에 빠져 돌아가시니. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t0",
+   "text": "임이여, 이 일을 어찌할꼬. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t1",
+   "text": "임이여, 이 일을 어찌할꼬. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t0",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t1",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t0",
+   "text": "고조선의 뱃사공 곽리자고가 새벽에 본 일을 아내 여옥에게 전했고, 여옥이 공후를 타며 이 노래를 지어 불렀다고 전합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t1",
+   "text": "고조선의 뱃사공 곽리자고가 새벽에 본 일을 아내 여옥에게 전했고, 여옥이 공후를 타며 이 노래를 지어 불렀다고 전합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t0",
+   "text": "흰머리를 풀어 헤친 사내가 강을 건너다 빠지자, 뒤쫓던 아내가 부른 노래지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t1",
+   "text": "흰머리를 풀어 헤친 사내가 강을 건너다 빠지자, 뒤쫓던 아내가 부른 노래지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t0",
+   "text": "넉 줄 안에서 물은 건너지 말아야 할 경계에서 이별로, 다시 죽음으로 뜻이 바뀝니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t1",
+   "text": "넉 줄 안에서 물은 건너지 말아야 할 경계에서 이별로, 다시 죽음으로 뜻이 바뀝니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t0",
+   "text": "마지막 줄 어찌할꼬에 손쓸 수 없는 슬픔이 모여, 우리 문학에서 가장 오래된 서정시 가운데 하나로 꼽힙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t1",
+   "text": "마지막 줄 어찌할꼬에 손쓸 수 없는 슬픔이 모여, 우리 문학에서 가장 오래된 서정시 가운데 하나로 꼽힙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t0",
+   "text": "오늘의 소설 구절, 버지니아 울프의 댈러웨이 부인. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t1",
+   "text": "오늘의 소설 구절, 버지니아 울프의 댈러웨이 부인. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t0",
+   "text": "댈러웨이 부인은 꽃은 자기가 직접 사 오겠다고 말했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t1",
+   "text": "댈러웨이 부인은 꽃은 자기가 직접 사 오겠다고 말했다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t0",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t1",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t0",
+   "text": "소설의 첫 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t1",
+   "text": "소설의 첫 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t0",
+   "text": "국회의원의 아내 클러리사 댈러웨이는 그날 밤 열 파티를 준비하며, 하녀가 바쁘니 꽃은 자기가 사 오겠다며 상쾌한 육 월 아침 거리로 나서지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t1",
+   "text": "국회의원의 아내 클러리사 댈러웨이는 그날 밤 열 파티를 준비하며, 하녀가 바쁘니 꽃은 자기가 사 오겠다며 상쾌한 육 월 아침 거리로 나서지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t0",
+   "text": "소설은 이 하루 동안 클러리사와, 전쟁의 상처를 안고 사는 젊은 퇴역 군인 셉티머스의 마음속을 번갈아 따라갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t1",
+   "text": "소설은 이 하루 동안 클러리사와, 전쟁의 상처를 안고 사는 젊은 퇴역 군인 셉티머스의 마음속을 번갈아 따라갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t0",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t1",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t0",
+   "text": "줄거리는 파티 하나를 여는 하루가 전부입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t1",
+   "text": "줄거리는 파티 하나를 여는 하루가 전부입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t0",
+   "text": "대신 울프는 인물의 머릿속에 흐르는 생각과 기억을 그대로 따라가는 의식의 흐름 기법으로, 아침 거리의 소리와 수십 년 전 여름날을 한 문장 안에 겹쳐 놓지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t1",
+   "text": "대신 울프는 인물의 머릿속에 흐르는 생각과 기억을 그대로 따라가는 의식의 흐름 기법으로, 아침 거리의 소리와 수십 년 전 여름날을 한 문장 안에 겹쳐 놓지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t0",
+   "text": "빅벤이 시각을 알릴 때마다 장면이 바뀌고, 서로 모르는 사람들의 하루가 한 도시 안에서 이어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t1",
+   "text": "빅벤이 시각을 알릴 때마다 장면이 바뀌고, 서로 모르는 사람들의 하루가 한 도시 안에서 이어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t0",
+   "text": "꽃을 사러 가는 평범한 첫 문장이 그 긴 흐름의 문을 엽니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t1",
+   "text": "꽃을 사러 가는 평범한 첫 문장이 그 긴 흐름의 문을 엽니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t0",
+   "text": "오늘의 문인, 버지니아 울프. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t1",
+   "text": "오늘의 문인, 버지니아 울프. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t0",
+   "text": "천팔백팔십이 년 런던에서 문필가 레슬리 스티븐의 딸로 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t1",
+   "text": "천팔백팔십이 년 런던에서 문필가 레슬리 스티븐의 딸로 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t0",
+   "text": "학교 대신 아버지의 서재에서 책을 읽으며 자랐고, 작가와 화가들이 모인 블룸즈버리 그룹의 중심이 되었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t1",
+   "text": "학교 대신 아버지의 서재에서 책을 읽으며 자랐고, 작가와 화가들이 모인 블룸즈버리 그룹의 중심이 되었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t0",
+   "text": "천구백십칠 년 남편 레너드와 호가스 출판사를 세웠고, 인물의 속마음을 따라가는 새 소설로 이십세기 문학을 바꾸었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t1",
+   "text": "천구백십칠 년 남편 레너드와 호가스 출판사를 세웠고, 인물의 속마음을 따라가는 새 소설로 이십세기 문학을 바꾸었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t0",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t1",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t0",
+   "text": "백팔 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t1",
+   "text": "백팔 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t0",
+   "text": "이반 데니소비치의 하루의 솔제니친, 키슬로보츠크에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t1",
+   "text": "이반 데니소비치의 하루의 솔제니친, 키슬로보츠크에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t0",
+   "text": "천구백십팔 년 오늘, 러시아 작가 알렉산드르 솔제니친이 캅카스의 온천 도시 키슬로보츠크에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t1",
+   "text": "천구백십팔 년 오늘, 러시아 작가 알렉산드르 솔제니친이 캅카스의 온천 도시 키슬로보츠크에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t0",
+   "text": "수용소에서 보낸 여덟 해를 바탕으로 쓴 이반 데니소비치의 하루로 이름을 알렸고, 천구백칠십 년 노벨문학상을 받았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t1",
+   "text": "수용소에서 보낸 여덟 해를 바탕으로 쓴 이반 데니소비치의 하루로 이름을 알렸고, 천구백칠십 년 노벨문학상을 받았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t0",
+   "text": "이백십육 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t1",
+   "text": "이백십육 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t0",
+   "text": "세기아의 고백의 시인 알프레드 드 뮈세, 파리에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t1",
+   "text": "세기아의 고백의 시인 알프레드 드 뮈세, 파리에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t0",
+   "text": "천팔백십 년 오늘, 프랑스 낭만주의 시인이자 극작가 알프레드 드 뮈세가 파리에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t1",
+   "text": "천팔백십 년 오늘, 프랑스 낭만주의 시인이자 극작가 알프레드 드 뮈세가 파리에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t0",
+   "text": "연작시 밤과 희곡 로렌자초, 소설 세기아의 고백을 남겼고, 조르주 상드와의 사랑으로도 유명하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t1",
+   "text": "연작시 밤과 희곡 로렌자초, 소설 세기아의 고백을 남겼고, 조르주 상드와의 사랑으로도 유명하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
