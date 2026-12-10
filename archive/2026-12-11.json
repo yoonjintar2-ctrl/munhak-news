@@ -1,0 +1,639 @@
+{
+ "date": "2026-12-11",
+ "no": 29,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 열하루째 날, 금요일 아침입니다. 오늘은 '보내고도 남는 마음'을 골랐어요. 신경림은 갈대가 속으로 조용히 울고 있다 하고, 고조선의 한 여인은 강을 건너지 말라고 외칩니다. 1분 문학은 두 여인 사이에서 흔들리다 전쟁에 휩쓸린 선비의 「주생전」과, 남의 집 부엌에서 다시 살아난 아가씨의 「키친」이에요.",
+ "sentence": {
+  "text": "그는 몰랐다 / 산다는 것은 속으로 이렇게 / 조용히 울고 있는 것이란 것을",
+  "speaker": "시적 화자",
+  "work": "갈대",
+  "writer": "신경림",
+  "year": 1956,
+  "origin": "국내",
+  "meaning": "겉으로는 바람에 흔들릴 뿐인 갈대가 사실은 제 안의 울음 때문에 떨고 있었다는 말입니다. 산다는 일 자체가 남모르는 슬픔을 안고 견디는 일이라는 깨달음이지요.",
+  "context": "1956년 신경림이 문단에 나올 때 발표한 시 「갈대」의 마지막 연입니다. 달빛 아래 흔들리는 갈대를 그리다가, 그 흔들림이 바람이나 달빛 때문이 아니라 제 울음 때문이었다고 밝히며 끝나지요.",
+  "craft": "갈대를 '그'라고 사람처럼 불러, 갈대의 모습이 곧 우리 모습으로 읽히게 합니다. '몰랐다'로 시작해 뒤늦은 깨달음을 남기고, '조용히'라는 말이 울음을 더 깊게 하지요.",
+  "sources": [
+   "https://weekly.khan.co.kr/article/201506151725051",
+   "https://www.segye.com/newsView/20240607510685",
+   "https://library.ltikorea.or.kr/writer/200060"
+  ]
+ },
+ "poem": {
+  "title": "공무도하가(公無渡河歌)",
+  "writer": "작자 미상(백수광부의 아내)",
+  "year": "고조선(전함)",
+  "origin": "국내",
+  "book": "중국 진나라 최표의 『고금주』에 「공후인(箜篌引)」이라는 이름으로 실려 전하는 고대 가요",
+  "public_domain": true,
+  "translator": "금로동 옮김",
+  "orig_lang": "한문",
+  "lines": [
+   "임이여, 그 물을 건너지 마오",
+   "임은 끝내 물을 건너시네",
+   "",
+   "물에 빠져 돌아가시니",
+   "임이여, 이 일을 어찌할꼬"
+  ],
+  "lines_orig": [
+   "公無渡河",
+   "公竟渡河",
+   "",
+   "墮河而死",
+   "當奈公何"
+  ],
+  "img": "img/2026-12-11-poem.jpg",
+  "video": "img/2026-12-11-poem.mp4",
+  "alt": "새벽안개 낀 강가, 흰 옷의 여인이 물가에 서서 한 손을 강 쪽으로 뻗는다. 강 한가운데로 머리를 풀어 헤친 사내가 등을 보이며 걸어 들어가고, 나루에 매인 배 곁에서 사공이 놀라 손가락으로 가리킨다. 물결 고리와 갈대가 흔들린다",
+  "ai": "A misty river at dawn in ancient Korea: a woman in a long white robe stands at the water's edge reaching out one hand toward the river; far out in the shallow water an old man with long loose white hair walks away holding a gourd bottle; a ferryman beside a moored wooden boat watches in shock. Reeds.",
+  "analysis": "고조선의 뱃사공 곽리자고가 새벽에 본 일을 아내 여옥에게 전했고, 여옥이 공후를 타며 이 노래를 지어 불렀다고 전합니다. 흰머리를 풀어 헤친 사내가 강을 건너다 빠지자, 뒤쫓던 아내가 부른 노래지요. 넉 줄 안에서 '물'은 건너지 말아야 할 경계에서 이별로, 다시 죽음으로 뜻이 바뀝니다. 마지막 줄 '어찌할꼬'에 손쓸 수 없는 슬픔이 모여, 우리 문학에서 가장 오래된 서정시 가운데 하나로 꼽힙니다.",
+  "oneline": "말리는 마음과 떠나는 발걸음 사이, 그 강은 지금도 흐르고 있네요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0004279",
+   "https://ko.wikisource.org/wiki/%EA%B3%B5%EB%AC%B4%EB%8F%84%ED%95%98%EA%B0%80",
+   "https://ko.wikisource.org/wiki/%EA%B3%B5%ED%9B%84%EC%9D%B8"
+  ]
+ },
+ "novel": {
+  "title": "댈러웨이 부인",
+  "title_orig": "Mrs Dalloway",
+  "writer": "버지니아 울프",
+  "year": 1925,
+  "origin": "국외",
+  "where": "1925년 나온 장편. 1923년 6월 어느 하루, 영국 런던",
+  "quote": "댈러웨이 부인은 꽃은 자기가 직접 사 오겠다고 말했다.",
+  "orig": "Mrs. Dalloway said she would buy the flowers herself.",
+  "translator": "금로동 옮김",
+  "img": "img/2026-12-11-novel.jpg",
+  "video": "img/2026-12-11-novel.mp4",
+  "alt": "런던 꽃가게 앞, 베레모를 쓰고 긴 외투를 입은 여인이 작은 꽃다발을 받아 들고 미소 짓는다. 앞치마 두른 꽃집 주인이 웃으며 건네고, 가게 앞 양동이의 꽃들이 바람에 흔들린다. 뒤로 낮은 집들과 먼 시계탑이 보인다",
+  "ai": "A slim middle-aged English lady in a 1920s cloche hat and long light coat stands outside a London flower shop, smiling as she takes a bouquet of sweet peas and roses from a florist in an apron. Buckets of flowers on the pavement, a distant clock tower, a red double-decker bus.",
+  "context": "소설의 첫 문장입니다. 국회의원의 아내 클러리사 댈러웨이는 그날 밤 열 파티를 준비하며, 하녀가 바쁘니 꽃은 자기가 사 오겠다며 상쾌한 6월 아침 거리로 나서지요. 소설은 이 하루 동안 클러리사와, 전쟁의 상처를 안고 사는 젊은 퇴역 군인 셉티머스의 마음속을 번갈아 따라갑니다.",
+  "analysis": "줄거리는 파티 하나를 여는 하루가 전부입니다. 대신 울프는 인물의 머릿속에 흐르는 생각과 기억을 그대로 따라가는 '의식의 흐름' 기법으로, 아침 거리의 소리와 수십 년 전 여름날을 한 문장 안에 겹쳐 놓지요. 빅벤이 시각을 알릴 때마다 장면이 바뀌고, 서로 모르는 사람들의 하루가 한 도시 안에서 이어집니다. 꽃을 사러 가는 평범한 첫 문장이 그 긴 흐름의 문을 엽니다.",
+  "sources": [
+   "https://www.columbia.edu/~em36/VirginiaWoolf/MrsDalloway-FirstEdition.pdf",
+   "https://gutenberg.org/cache/epub/71865/pg71865-images.html",
+   "https://bookriot.com/analysis-of-the-first-line-of-mrs-dalloway/"
+  ]
+ },
+ "writer": {
+  "name": "버지니아 울프",
+  "life": "1882–1941",
+  "bio": "1882년 런던에서 문필가 레슬리 스티븐의 딸로 태어났습니다. 학교 대신 아버지의 서재에서 책을 읽으며 자랐고, 작가와 화가들이 모인 '블룸즈버리 그룹'의 중심이 되었지요. 1917년 남편 레너드와 호가스 출판사를 세웠고, 인물의 속마음을 따라가는 새 소설로 20세기 문학을 바꾸었습니다.",
+  "works": [
+   "댈러웨이 부인",
+   "등대로",
+   "자기만의 방"
+  ],
+  "link": "오늘의 소설 구절 『댈러웨이 부인』을 썼습니다. 파티를 여는 단 하루에 한 사람의 평생을 담아낸 작품이지요.",
+  "img": "img/2026-12-11-writer.png",
+  "alt": "얼굴 세부 없이 그린, 머리를 낮게 틀어 올린 여인이 꽃병 놓인 창가 책상 앞에 앉아 펜을 든 옆모습 실루엣 펜화",
+  "sources": [
+   "https://www.britannica.com/summary/Virginia-Woolf",
+   "https://en.wikipedia.com/wiki/Virginia_Woolf",
+   "https://www.biography.com/authors/virginia-woolf"
+  ]
+ },
+ "classic": {
+  "title": "주생전",
+  "title_orig": "周生傳",
+  "writer": "권필",
+  "year": 1593,
+  "origin": "국내",
+  "where": "석주 권필이 임진왜란 중인 1593년 지은 한문 소설. 명나라 전당(지금의 항저우)과 조선 송도",
+  "oneline": "기생 배도와 승상 댁 딸 선화, 두 여인 사이에서 흔들린 명나라 선비의 사랑과 전쟁.",
+  "img": "img/2026-12-11-classic.jpg",
+  "video": "img/2026-12-11-classic.mp4",
+  "alt": "버드나무 늘어진 강, 작은 배 위에서 상투를 튼 선비와 머리를 곱게 올린 여인이 마주 앉아 종이에 쓴 시를 주고받는다. 배가 물결에 흔들리고 버들가지가 나부끼며, 건너편 둑에 정자가 보인다",
+  "ai": "Two people on a small wooden boat on a willow-lined river in Ming dynasty China: a young scholar in a long blue Ming robe and a black scholar's cap holds a writing brush and paper, facing a young woman in a long Ming dynasty hanfu dress with her hair in an elegant bun who holds a small lute. Willow branches, gentle ripples.",
+  "story": [
+   "명나라 촉주 땅에 주생이라는 젊은이가 살았습니다. 글재주가 뛰어나 열여덟 살에 태학에 들어갔지만, 과거에는 번번이 떨어졌지요. 사람의 한평생이 풀잎에 맺힌 이슬 같은데 벼슬에 얽매일 까닭이 무어냐며, 그는 책을 덮고 배 한 척에 짐을 실어 강과 호수를 떠도는 장사꾼이 되었습니다.",
+   "어느 날 술에 취해 배에서 잠든 사이, 배가 물결을 따라 어린 시절 살던 전당에 닿았습니다. 그곳에서 주생은 소꿉동무 배도를 다시 만났어요. 집안이 기울어 기생이 된 배도는 시를 잘 짓고 노래를 잘했지요. 두 사람은 곧 사랑에 빠졌고, 평생을 함께하자고 굳게 약속했습니다.",
+   "얼마 뒤 배도가 이름난 승상 댁 잔치에 불려 가 밤늦도록 돌아오지 않았습니다. 궁금해 그 집을 찾아간 주생은 그곳에서 승상 댁 딸 선화를 보고 그만 넋을 잃고 맙니다. 이름처럼 선녀 세계의 꽃 같은 아가씨였어요. 그날부터 주생의 마음은 배도와 선화 사이에서 흔들리기 시작했습니다.",
+   "주생은 꾀를 냈습니다. 배도에게 부탁해, 선화의 어린 남동생 국영의 글 선생으로 그 집에 들어간 것이지요. 그는 밤마다 몰래 선화를 만났고, 둘은 시를 주고받으며 깊은 사이가 되었습니다. 그러나 비밀은 오래가지 않았어요. 배도가 주생의 짐에서 선화의 시를 찾아내 모든 것을 알게 된 것입니다.",
+   "배도는 주생을 몹시 꾸짖었고, 마침 국영이 병으로 세상을 떠나자 주생은 승상 댁을 나와 배도 곁으로 돌아갔습니다. 그러나 마음고생이 깊었던 배도는 곧 병들어 자리에 누웠지요. 숨을 거두기 전, 배도는 주생에게 부디 선화와 좋은 인연을 맺으라는 말을 남겼습니다. 주생은 배도를 고이 묻어 주고 오래 울었습니다.",
+   "슬픔을 견디지 못한 주생은 전당을 떠나 호주에 사는 친척 장 노인의 집에 몸을 맡겼습니다. 사정을 들은 장 노인이 승상 댁에 혼담을 넣어 주었고, 마침내 주생과 선화는 혼례를 올리기로 약속을 받았지요. 주생은 그날만을 손꼽아 기다렸습니다.",
+   "그런데 바로 그때, 바다 건너 조선에서 큰 전쟁이 일어났습니다. 왜군이 쳐들어오자 조선은 명나라에 도움을 청했고, 명나라는 군대를 보냈지요. 글 잘하는 주생은 군대의 서기로 뽑혀, 혼례도 올리지 못한 채 먼 조선 땅으로 떠나야 했습니다."
+  ],
+  "ending": "조선 땅에 들어온 주생은 마음의 병을 얻어 송도, 지금의 개성에 머물러 앓아누웠습니다. 1593년 계사년 봄, 그곳에서 한 조선 선비가 그를 만나 이 이야기를 듣고 글로 남겼지요. 주생은 선화가 보낸 편지를 꺼내 보이며 눈물을 흘렸다고 합니다. 두 사람이 다시 만났는지는, 아무도 알지 못합니다.",
+  "why": "임진왜란 한복판에서 쓰인, 우리 고전 소설로는 드물게 삼각관계와 전쟁을 함께 그린 애정 소설입니다. 행복한 결말 대신 기다림을 남겨 더 오래 마음에 남지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-11-classic-s1.jpg",
+    "video": "img/2026-12-11-classic-s1.mp4",
+    "alt": "강가 나루, 배에서 막 내린 선비가 놀라 손을 내밀고, 머리를 곱게 올린 여인이 그를 알아보고 두 손을 모은다. 나루터 말뚝 곁에 배가 매였고 버들가지와 갈대가 흔들린다",
+    "ai": "Two people at a riverside ferry landing in Ming dynasty China: a young scholar in a long Ming robe stepping off a small boat reaches out his hand in surprise toward a young woman in a long Ming hanfu dress with an elegant hair bun who recognizes him. Mooring post, reeds, willow trees."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-11-classic-s2.jpg",
+    "video": "img/2026-12-11-classic-s2.mp4",
+    "alt": "승상 댁 별채의 밤, 둥근 달창 아래에서 비단옷의 아가씨가 시를 적은 종이를 선비에게 건넨다. 촛불과 천장에 매단 등롱이 흔들린다",
+    "ai": "Night in a wealthy Ming dynasty mansion pavilion: a young scholar in a long Ming robe and a noble young lady in an embroidered silk hanfu sit facing each other at a lacquered table, she hands him a sheet of paper with a poem under a hanging paper lantern. Round moon window."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-11-classic-s3.jpg",
+    "video": "img/2026-12-11-classic-s3.mp4",
+    "alt": "휘장 드리운 침상에 이불을 덮고 기대앉은 여인이 눈을 감고, 곁에 무릎 꿇은 선비가 그녀에게 손을 뻗는다. 촛불이 흔들리고 창밖 버들가지가 늘어졌다",
+    "ai": "A dim Ming dynasty bedroom: a pale young woman lies ill in a canopy bed holding the hand of a young scholar in a long robe who kneels beside her, listening sadly. A flickering candle on a small table, willow branches outside the window."
+   },
+   {
+    "after": 6,
+    "img": "img/2026-12-11-classic-s4.jpg",
+    "video": "img/2026-12-11-classic-s4.mp4",
+    "alt": "깃발이 나부끼는 군영, 창을 든 병사들 사이로 두루마리를 든 선비가 군막 쪽으로 걸어 들어간다. 군막이 늘어서고 깃발이 바람에 펄럭인다",
+    "ai": "A Ming dynasty army camp with tents and flapping banners: a young scholar in a long robe carrying a scroll and brush case walks among soldiers in armor, looking back over his shoulder sadly. A river and distant mountains."
+   }
+  ],
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0053297",
+   "https://ko.wikisource.org/wiki/%EC%A3%BC%EC%83%9D%EC%A0%84",
+   "https://db.koreascholar.com/Article/Detail/416786"
+  ]
+ },
+ "modern": {
+  "title": "키친",
+  "title_orig": "キッチン",
+  "writer": "요시모토 바나나",
+  "year": 1988,
+  "origin": "국외",
+  "where": "1987년 가이엔 신인문학상을 받고 1988년 책으로 나온 중편. 1980년대 도쿄",
+  "oneline": "하나뿐인 가족을 잃은 아가씨가, 남의 집 부엌에서 다시 살아갈 힘을 얻는다.",
+  "img": "img/2026-12-11-modern.jpg",
+  "video": "img/2026-12-11-modern.mp4",
+  "alt": "한밤의 아파트 부엌, 바닥에 이불을 펴 둔 단발머리 아가씨가 담요를 두른 채 냉장고에 기대 서서 눈을 감고 그 소리를 듣는다. 걸어 둔 냄비들이 흔들리고 냉장고 위 작은 등이 깜박인다",
+  "ai": "A cozy modern Japanese apartment kitchen at night: a young woman with a short bob haircut lies curled up on a futon on the kitchen floor beside a humming refrigerator, eyes open, peaceful. Hanging pots and pans, potted plants on the window sill, a small warm lamp.",
+  "story": [
+   "사쿠라이 미카게는 대학생입니다. 일찍 부모를 여의고 할아버지까지 떠나보낸 뒤 할머니와 단둘이 살았는데, 얼마 전 그 할머니마저 세상을 떠났어요. 혼자 남은 그녀가 잠들 수 있는 곳은 부엌뿐이었습니다. 웅웅거리는 냉장고 곁에 이불을 깔고 누우면, 그 소리가 자신을 지켜 주는 것만 같았지요.",
+   "장례를 치르고 며칠 뒤, 다나베 유이치라는 청년이 찾아왔습니다. 할머니가 자주 들르던 꽃집에서 일하던 같은 대학 후배였어요. 유이치는 혼자 지내기 힘들 테니 당분간 자기 집에 와 있으라고 말합니다. 얼떨떨한 채 찾아간 그 집에서 미카게가 가장 먼저 반한 것은, 넓고 잘 꾸며진 부엌이었습니다.",
+   "유이치는 어머니 에리코와 둘이 살았습니다. 눈부시게 아름다운 에리코는 사실 유이치의 아버지였어요. 아내를 병으로 잃은 뒤 여자로 살기로 했고, 지금은 밤마다 클럽을 꾸린다고 했지요. 미카게는 놀랐지만, 다정하고 거침없는 에리코가 금세 좋아졌습니다. 그 집 소파에서 그녀는 오랜만에 깊이 잠들었어요.",
+   "미카게는 그 집 부엌에서 날마다 요리를 했습니다. 그 여름 그녀는 요리책을 끼고 살며 서툰 요리부터 하나하나 익혀 나갔지요. 셋이 둘러앉아 밥을 먹는 사이 슬픔이 조금씩 옅어졌지요. 이윽고 그녀는 요리 연구가의 조수 일을 얻어 집을 나와 혼자 살게 됩니다. 떠나던 날, 미카게는 그 부엌이 자신을 다시 살게 해 주었다는 것을 알았습니다.",
+   "몇 달 뒤 유이치에게서 전화가 걸려 옵니다. 에리코가 세상을 떠났다는 소식이었어요. 클럽에서 에리코에게 집착하던 한 남자가 저지른 일이었습니다. 유이치는 장례를 다 치른 뒤에야 겨우 연락할 수 있었다고 했지요. 두 사람은 다시 그 부엌에서 마주 앉아, 말없이 많은 음식을 만들어 먹었습니다.",
+   "그러나 너무 많은 것을 잃은 두 사람은 오히려 서로 멀어집니다. 미카게는 일 때문에 이즈로 출장을 떠났고, 유이치는 홀로 다른 고장의 여관에 머물렀어요. 어느 밤, 이즈의 작은 식당에서 가쓰돈을 먹던 미카게는 그 맛에 깜짝 놀랍니다. 이 맛있는 것을 지금 유이치에게 먹이고 싶다는 생각이 들었지요."
+  ],
+  "ending": "미카게는 가쓰돈 하나를 포장해 달라 하고, 한밤중 택시를 잡아 먼 길을 달렸습니다. 유이치가 묵는 여관에 닿자 담을 타고 지붕에 올라 그의 방 창문을 두드렸지요. 놀란 유이치는 아직 따뜻한 가쓰돈을 맛있게 먹었습니다. 며칠 뒤 미카게가 도쿄로 돌아가겠다고 전화하자, 유이치는 역으로 마중 나가겠다고 말합니다.",
+  "why": "가족을 잃은 사람들이 밥을 지어 먹으며 서로를 살리는 이야기로, 1980년대 말 일본에서 '바나나 현상'이라 불릴 만큼 큰 사랑을 받았습니다. 상실을 다정하게 건너는 법을 보여 주지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-11-modern-s1.jpg",
+    "video": "img/2026-12-11-modern-s1.mp4",
+    "alt": "아파트 복도, 작은 꽃다발을 든 키 큰 청년이 고개 숙여 인사하고, 단발머리 아가씨가 열린 문 앞에서 놀란 눈으로 바라본다. 복도 창과 화분 잎이 흔들린다",
+    "ai": "Two people at the door of a small Tokyo apartment: a tall slim young man in a sweater holding a small bouquet bows politely to a young woman with a short bob haircut in a cardigan who stands in the open doorway. A corridor window with evening light, a potted plant."
+   },
+   {
+    "after": 2,
+    "img": "img/2026-12-11-modern-s2.jpg",
+    "video": "img/2026-12-11-modern-s2.mp4",
+    "alt": "넓은 거실, 굽슬굽슬한 머리에 발목까지 오는 치마를 입은 키 큰 여인이 두 팔을 벌려 반기고, 단발머리 아가씨가 가방을 든 채 수줍게 웃는다. 큰 화분과 소파, 창밖 도시 불빛이 깜박인다",
+    "ai": "Two people in a spacious stylish 1980s Tokyo apartment living room: a tall glamorous woman with long wavy hair in an elegant dress opens her arms warmly to welcome a shy young woman with a short bob haircut holding a travel bag. Large potted plants, a sofa, city lights outside."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-11-modern-s3.jpg",
+    "video": "img/2026-12-11-modern-s3.mp4",
+    "alt": "밤 부엌 식탁, 단발머리 아가씨와 스웨터 차림 청년이 여러 접시 음식과 냄비를 사이에 두고 말없이 마주 앉아 먹는다. 냄비에서 김이 오르고 천장 등이 흔들린다",
+    "ai": "Two people at a kitchen table at night in a Tokyo apartment: a young woman with a short bob and a young man in a sweater sit facing each other quietly eating from many dishes of home-cooked Japanese food, steam rising from a pot, a hanging pendant lamp."
+   },
+   {
+    "after": "ending",
+    "img": "img/2026-12-11-modern-s4.jpg",
+    "video": "img/2026-12-11-modern-s4.mp4",
+    "alt": "달 밝은 밤, 여관 1층 기와지붕 위에 올라선 단발머리 아가씨가 보자기에 싼 그릇을 들고 불 켜진 2층 창문을 두드린다. 창에 사람 그림자가 비치고, 처마 등과 소나무가 보인다",
+    "ai": "Moonlit night: a young woman with a short bob haircut in a coat crouches on the tiled roof of a traditional Japanese inn, holding a takeout bowl wrapped in cloth, knocking on a lit second-floor paper window where a young man's silhouette appears. Pine branches."
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kitchen_(novel)",
+   "https://www.encyclopedia.com/arts/educational-magazines/kitchen",
+   "https://www.lrb.co.uk/v15/n02/penelope-fitzgerald/ninjo",
+   "https://people.willamette.edu/~rloftus/kitchen.htm"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "버지니아 울프의 『댈러웨이 부인』은 한 여인의 일생을 수십 년에 걸쳐 따라가는 소설이다.",
+   "a": "X",
+   "why": "1923년 6월의 단 하루, 파티를 여는 아침부터 밤까지가 소설의 시간 전부예요. 지난 세월은 인물들의 기억 속에서만 흘러나오지요."
+  },
+  {
+   "q": "루쉰의 「공을기」에서 공을기는 선술집에서 서서 술을 마시는 손님 가운데 유일하게 긴 두루마기(장삼)를 입은 사람이다.",
+   "a": "O",
+   "why": "짧은 옷 입은 일꾼들 틈에서 서서 마시면서도 글 읽은 사람의 장삼만은 벗지 않았지요. 오늘 '문학 한술'의 회향두가 그의 안주예요."
+  },
+  {
+   "q": "「주생전」의 주인공 주생은 조선 선비다.",
+   "a": "X",
+   "why": "주생은 명나라 사람입니다. 임진왜란 때 명나라 군대를 따라 조선에 왔다가 송도에서 앓아누웠고, 그곳에서 조선 선비에게 자기 이야기를 들려주지요."
+  }
+ ],
+ "trivia_sources": [
+  "https://bookriot.com/analysis-of-the-first-line-of-mrs-dalloway/",
+  "https://zh.wikisource.org/wiki/%E5%AD%94%E4%B9%99%E5%B7%B1",
+  "https://encykorea.aks.ac.kr/Article/E0053297"
+ ],
+ "calendar": "1911년 12월 11일 — 『카이로 3부작』의 이집트 작가 나기브 마푸즈, 카이로에서 태어나다(1988년 아랍어 작가로 처음 노벨문학상)",
+ "calendar_sources": [
+  "https://www.nobelprize.org/prizes/literature/1988/mahfouz/facts/",
+  "https://www.nobelprize.org/prizes/literature/1988/mahfouz/biographical/",
+  "https://www.britannica.com/facts/Naguib-Mahfouz"
+ ],
+ "onthisday": [
+  {
+   "year": "1918",
+   "title": "『이반 데니소비치의 하루』의 솔제니친, 키슬로보츠크에서 태어나다",
+   "body": "1918년 오늘, 러시아 작가 알렉산드르 솔제니친이 캅카스의 온천 도시 키슬로보츠크에서 태어났습니다. 수용소에서 보낸 여덟 해를 바탕으로 쓴 『이반 데니소비치의 하루』로 이름을 알렸고, 1970년 노벨문학상을 받았지요.",
+   "sources": [
+    "https://www.nobelprize.org/prizes/literature/1970/solzhenitsyn/facts",
+    "https://www.Britannica.com/biography/Aleksandr-Solzhenitsyn",
+    "https://www.wilsoncenter.org/article/infographic-today-history-aleksandr-solzhenitsyn-born"
+   ]
+  },
+  {
+   "year": "1810",
+   "title": "『세기아의 고백』의 시인 알프레드 드 뮈세, 파리에서 태어나다",
+   "body": "1810년 오늘, 프랑스 낭만주의 시인이자 극작가 알프레드 드 뮈세가 파리에서 태어났습니다. 연작시 「밤」과 희곡 「로렌자초」, 소설 『세기아의 고백』을 남겼고, 조르주 상드와의 사랑으로도 유명하지요.",
+   "sources": [
+    "https://www.britannica.com/biography/Alfred-de-Musset",
+    "https://en.wikipedia.org/wiki/Alfred_de_Musset",
+    "https://www.ebsco.com/research-starters/history/alfred-de-musset"
+   ]
+  }
+ ],
+ "man": {
+  "kind": "탐험가",
+  "name": "에드먼드 힐러리 (Edmund Hillary)",
+  "sub": "뉴질랜드 · 1919–2008 · 벌을 치던 사나이, 세계 꼭대기에 처음 선 산악인",
+  "img": "img/2026-12-11-man.jpg",
+  "video": "img/2026-12-11-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "눈발 날리는 히말라야 설산 능선, 두꺼운 방한복에 털모자와 배낭 차림의 등반가가 얼음도끼를 짚고 정면을 향해 서 있다. 뒤로 눈 덮인 봉우리와 텐트, 깃발이 보인다(실제 인물 아님)",
+  "ai": "A mountaineer in a thick 1950s down climbing suit, goggles pushed up on a knit hat and a heavy backpack stands facing the viewer on a snowy Himalayan ridge holding an ice axe, a small flag on the summit behind, tents along the ridge, blowing snow. Seen from a moderate distance, no facial detail.",
+  "bio": "1919년 뉴질랜드 오클랜드에서 태어나 아버지와 함께 벌을 치며 자랐습니다. 열여섯에 처음 눈 덮인 산을 보고 산에 빠졌지요. 1953년 셰르파 텐징 노르가이와 함께 에베레스트에 처음 올랐고, 그 뒤 평생 네팔 산골에 학교와 병원을 지으며 '산이 준 빚'을 갚았습니다.",
+  "feats": [
+   {
+    "when": "1953.5.29 에베레스트",
+    "text": "영국 원정대의 일원으로 텐징 노르가이와 함께 해발 8,848m 정상에 처음 섰습니다. 그는 늘 '둘이 함께 올랐다'고만 말했어요."
+   },
+   {
+    "when": "1958.1 남극점",
+    "text": "영연방 남극 횡단 원정대에서 개조한 농업용 트랙터를 몰고 남극점에 닿았습니다. 아문센·스콧 이후 처음으로 땅 위로 남극점에 이른 원정이었지요."
+   },
+   {
+    "when": "1960~ 히말라야 트러스트",
+    "text": "셰르파 마을 사람들의 부탁을 듣고 재단을 세워 쿰중을 시작으로 학교와 병원, 다리를 지었습니다."
+   },
+   {
+    "when": "뉴질랜드 5달러",
+    "text": "살아 있을 때부터 뉴질랜드 5달러 지폐에 얼굴이 실렸고, 2008년 세상을 떠나자 국장으로 배웅받았습니다."
+   }
+  ],
+  "sources": [
+   "https://teara.govt.nz/en/biographies/6h1/hillary-edmund-percival",
+   "https://nzhistory.govt.nz/people/edmund-hillary",
+   "https://nzhistory.govt.nz/culture/edmund-hillary/everest-to-south-pole",
+   "https://en.wikipedia.org/wiki/Edmund_Hillary"
+  ]
+ },
+ "go": {
+  "title": "「열여덟의 반집」 흑281",
+  "game": "제2회 몽백합배 세계바둑오픈 결승 5번기 제5국 (커제-이세돌)",
+  "date": "2016-01-05",
+  "black": "커제 9단",
+  "white": "이세돌 9단",
+  "result": "흑 281수 반집승",
+  "moves": "pd dd qp dq nq qf nc qj cf fc cn ce df cj cq cp dp bq cr do ep co br gq fq gp eo dn en dm jp hn ci dj ed ec cc de be bd bf bc ee ef dc cd gd cb di bi bh bj gf ff gg fd fh qm iq jn rd np oq mp lr kq ko lm lq ph gc ge he fe id hf ih if kd ke ld kh ej ek fj fk gk ik jj ij kg jh ii ji jg lh lg mg mf mh hj po qo qn oo pp op pq qq pn pr mn ho io gn ig lf gl hk go il jk hm hp jl kk fl el fm kn of mq mr on rr nf ne ng rf oe qe gb hb me le nd md hc hd ib ic ha jb qg rg rh eg bp lo hc sh ja kb si sg ri ne se re me kl ll ne or nr me nn nm ne qr qs me no od oc pe pc mo hb gh gi hc ln km hb hh hi hc ne pf hb fg hg hc mm ml hb fb rn rm ro hr ir hc lp mm hb ps os hc qh og hb ar er hc gr gs fr hq is ka la bs ds ia hb ga lb hs ah gh hh im bk dl ip fo fn ai sm sl sn ae af ad jo fs es in aq ap hl ho fp me hc aq cs ne as em jm dg eh bs lk kj as rl bs",
+  "from": 272,
+  "to": 281,
+  "key": 281,
+  "key_label": "B1",
+  "lead": "2승 2패로 맞선 마지막 판, 세계 우승이 반집, 곧 반 칸 차이로 갈렸습니다.",
+  "body": [
+   "몽백합배는 중국에서 열리는 세계 바둑 대회입니다. 2015년 말부터 2016년 1월 초까지 이어진 결승 5번기에서, 세계 최강으로 꼽히던 이세돌 9단과 열여덟 살 중국 기사 커제 9단이 맞붙었지요. 두 사람은 두 판씩 나눠 가지며 2승 2패로 마지막 판까지 왔습니다.",
+   "제5국은 끝까지 한 치도 물러서지 않는 판이었어요. 판 위 번호는 끝판 272수부터 281수까지입니다. 왼쪽 아래 귀 맨 가장자리(A1·B1)에서 같은 자리를 번갈아 따내는 '패'를 주고받은 끝에 흑281이 놓였고, 집을 세어 보니 흑이 반집을 앞섰습니다. 바둑에는 반집이라는 집이 없지만, 비기지 않게 흑이 먼저 두는 대가로 백에게 얹어 주는 '덤'에 반이 붙어 생기는 가장 작은 차이지요.",
+   "이 판으로 커제는 세계 정상의 자리를 굳히며 새 시대의 주인공으로 떠올랐습니다. 두 달 뒤 이세돌은 알파고와 마주 앉게 되지요."
+  ],
+  "lit": "주생의 혼례가 전쟁 하나에 엇갈렸다면, 이 판의 우승은 반집 하나에 엇갈렸네요.",
+  "sources": [
+   "https://www.segye.com/newsView/20160106001304",
+   "https://nocutnews.co.kr/news/4528080",
+   "https://mobile.busan.com/view/busan/view.php?code=20160105000273",
+   "https://github.com/yenw/computer-go-dataset (기보: Professional/pro2000+.zip → pro2000+.txt, GN[2016-01-05a] PB[Ke Jie] PW[Yi Se-tol] RE[B+0.75], 281수)"
+  ]
+ },
+ "food": {
+  "name": "회향두",
+  "hanja": "茴香豆",
+  "work": "공을기(孔乙己)",
+  "writer": "루쉰",
+  "year": "1919",
+  "where": "청나라 말, 저장성 루전 마을의 선술집 셴헝주점",
+  "img": "img/2026-12-11-food.jpg",
+  "video": "img/2026-12-11-food.mp4",
+  "alt": "낡은 나무 술청 위 흰 접시에 갈색으로 졸인 누에콩이 수북하고, 곁에 김이 오르는 황주 사발과 술 데우는 주전자, 구멍 뚫린 엽전 몇 닢이 놓였다. 뒤로 술독과 선반, 창이 보인다",
+  "ai": "On a worn wooden tavern counter in an old Chinese town: a small white dish of brown simmered broad beans with wrinkled skins (fennel beans), a ceramic bowl of warm amber rice wine with steam rising, a few old copper coins with square holes, a pewter wine-warming jug. A paper lantern hangs at the eaves.",
+  "quote": "술 두 사발 데우고, 회향두 한 접시 주게.",
+  "quote_by": "셴헝주점에 들른 공을기가 술청에 동전을 늘어놓으며 하는 말",
+  "body": [
+   "「공을기」는 1919년 잡지 『신청년』에 실린 루쉰의 단편입니다. 루전 마을 선술집 셴헝주점에는 서서 마시는 일꾼들 틈에 단 한 사람, 해진 장삼을 걸친 공을기가 있었지요. 과거에 붙지 못한 늙은 서생은 술 두 사발과 회향두 한 접시를 시키고, 놀림을 받으면 어려운 옛말로 둘러대곤 했습니다.",
+   "회향두는 말린 누에콩을 회향·계피 같은 향신료와 간장, 소금을 넣고 삶아 졸인 사오싱 지방의 안주입니다. 껍질이 쪼글쪼글하고 짭짤해 따뜻하게 데운 사오싱 황주와 짝을 이루지요. 값싸고 오래 씹을 수 있어 일꾼들이 즐겨 먹던 소박한 먹을거리였습니다.",
+   "공을기는 아이들이 몰려오면 콩을 한 알씩 나눠 주다가, 접시를 손으로 덮고 '많지 않아, 많지 않아. 많은가? 많지 않도다' 하고 고개를 젓습니다. 점원 소년에게는 '회(茴)' 자를 쓰는 법이 네 가지라며 자랑하지요. 셴헝주점이라는 이름은 루쉰 집안 사람들이 사오싱에 열었던 실제 가게에서 따왔다고 전해지고, 지금 사오싱에는 같은 이름의 주점이 손님에게 회향두를 내놓습니다.",
+   "공을기는 끝내 외상 열아홉 푼을 칠판에 남긴 채 선술집에 다시 나타나지 않습니다. 콩 한 알을 아끼던 그 손이 마지막까지 붙들고 있던 것은 체면이었을지 모르지요. 콩 한 접시가 한 시대의 쓸쓸한 지식인을 이렇게 오래 기억하게 합니다."
+  ],
+  "try": "오늘 한술 — 삶은 콩이나 볶은 땅콩 한 접시를 놓고, 따뜻한 차 한 잔과 천천히 씹어 보세요.",
+  "sources": [
+   "https://zh.wikisource.org/wiki/%E5%AD%94%E4%B9%99%E5%B7%B1",
+   "https://m.jiemian.com/article/2301996.html",
+   "https://www.bilibili.com/opus/1041893091071492099",
+   "https://tidenews.com.cn/news.html?id=2954971",
+   "https://m.thepaper.cn/newsDetail_forward_19474812"
+  ],
+  "short": {
+   "hook": "루쉰의 「공을기」, 선술집 서생 공을기가 아끼던 회향두 이야기예요.",
+   "lines": [
+    "청나라 말 사오싱 근처 선술집, 해진 장삼을 걸친 늙은 서생 공을기가 들어섭니다.",
+    "과거에 번번이 떨어진 그는 놀림을 받으면 어려운 옛말로 둘러대곤 했어요.",
+    "술 두 사발 데우고, 회향두 한 접시 주게.",
+    "회향두는 말린 누에콩을 회향과 간장으로 졸인 사오싱의 값싼 안주예요.",
+    "아이들이 몰려오면 콩을 한 알씩 나눠 주다, 접시를 덮고 '많지 않아' 하며 고개를 젓지요.",
+    "지금도 사오싱의 셴헝주점에서는 황주에 회향두를 곁들여 낸답니다."
+   ],
+   "outro": "오늘 문학늬우스에서 공을기의 쓸쓸한 술청을 더 만나 보세요.",
+   "thumb": [
+    "콩 한 알도",
+    "아까운 서생"
+   ],
+   "title": "루쉰 공을기, 선술집 서생의 회향두 한 접시 | 문학 한술 #루쉰 #공을기 #회향두 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "가을에는 / 기도하게 하소서",
+   "writer": "김현승",
+   "work": "가을의 기도",
+   "note": "한 해의 끝자락, 바라는 것 하나를 조용히 마음속으로 말해 보세요. 말해 둔 마음은 길을 찾아요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0011044",
+    "https://www.korean.go.kr/nkview/nknews/200302/55_8.html"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "흐르는 것이 물뿐이랴",
+   "writer": "정희성",
+   "work": "저문 강에 삽을 씻고",
+   "year": 1978,
+   "note": "고된 하루 끝에 흘러간 것들을 너무 붙잡지 마세요. 강물처럼 흘려보내고 내일을 맞아요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0071160",
+    "https://www.ajunews.com/view/20191229161652620"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "호랑이",
+   "text": "사랑하는 것은 / 사랑을 받느니보다 행복하나니라",
+   "writer": "유치환",
+   "work": "행복",
+   "note": "받기를 기다리기보다 먼저 건네 보세요. 오늘의 작은 다정함이 나를 더 행복하게 해요.",
+   "sources": [
+    "https://lady.khan.co.kr/culture/article/5392",
+    "https://www.imaeil.com/page/view/2008022607434478094"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "세상에 나를 알아주는 벗이 있으면 / 하늘 끝도 이웃과 같다",
+   "orig": "海內存知己 / 天涯若比鄰",
+   "translator": "금로동 옮김",
+   "writer": "왕발",
+   "work": "송두소부지임촉주(送杜少府之任蜀州)",
+   "year": "7세기",
+   "note": "멀리 있는 벗에게 짧은 안부 한 줄 보내 보세요. 마음이 닿으면 거리는 금세 줄어요.",
+   "sources": [
+    "https://www.edb.gov.hk/attachment/tc/curriculum-development/kla/chi-edu/recommended-passages/KS3_09.pdf"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "큰바람 타고 물결 헤칠 날 반드시 오리니 / 구름 돛 곧게 달고 푸른 바다 건너리라",
+   "orig": "長風破浪會有時 / 直掛雲帆濟滄海",
+   "translator": "금로동 옮김",
+   "writer": "이백",
+   "work": "행로난(行路難)",
+   "year": "8세기",
+   "note": "길이 막힌 듯해도 돛을 접지 마세요. 바람은 생각보다 가까이에서 불어올 거예요.",
+   "sources": [
+    "https://www.news.cn/book/20230718/1273cea9259249ed93ee2a0ffa49ea53/c.html"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "겨울 바다에 가 보았지",
+   "writer": "김남조",
+   "work": "겨울 바다",
+   "year": 1967,
+   "note": "추운 날일수록 탁 트인 곳을 한 번 바라보세요. 차가운 바람이 마음을 맑게 해 줄 거예요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0070512",
+    "https://www.khan.co.kr/article/202312311938035"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "어져 내 일이야 그릴 줄을 모르더냐 / 이시라 하더면 가랴마는 제 구태여 / 보내고 그리는 정은 나도 몰라 하노라",
+   "writer": "황진이",
+   "work": "어져 내 일이야(시조)",
+   "year": "16세기",
+   "note": "붙잡지 못한 일이 떠오르면 자신을 탓하기보다, 그리운 마음을 고이 접어 두세요.",
+   "sources": [
+    "https://ppss.kr/archives/55981",
+    "https://ko.wikisource.org/wiki/%EC%A0%80%EC%9E%90:%ED%99%A9%EC%A7%84%EC%9D%B4"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "좋은 비는 때를 알아 / 봄이 되니 내리네",
+   "orig": "好雨知時節 / 當春乃發生",
+   "translator": "금로동 옮김",
+   "writer": "두보",
+   "work": "춘야희우(春夜喜雨)",
+   "year": 761,
+   "note": "서두르지 않아도 때가 되면 오는 것이 있어요. 오늘은 기다림을 너그럽게 대해 보세요.",
+   "sources": [
+    "https://www.ourchinastory.com/cn/10765"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "춤추는 별 하나를 낳으려면 / 사람은 제 안에 혼돈을 품고 있어야 한다",
+   "orig": "man muss noch Chaos in sich haben, um einen tanzenden Stern gebären zu können.",
+   "translator": "금로동 옮김",
+   "writer": "프리드리히 니체",
+   "work": "차라투스트라는 이렇게 말했다(머리말 5)",
+   "year": 1883,
+   "note": "마음이 어수선한 날도 괜찮아요. 그 어지러움 속에서 새로운 생각 하나가 반짝일지 몰라요.",
+   "sources": [
+    "https://gutenberg.org/ebooks/7205.kindle.images",
+    "https://thefloatinglibrary.com/2009/03/31/one-must-still-have-chaos-in-oneself-to-be-able-to-give-birth-to-a-dancing-star/"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "가야 할 때가 언제인가를 / 분명히 알고 가는 이의 / 뒷모습은 얼마나 아름다운가",
+   "writer": "이형기",
+   "work": "낙화",
+   "note": "끝낼 일은 미련 없이 마무리해 보세요. 잘 맺은 끝이 다음 시작을 가볍게 해 줘요.",
+   "sources": [
+    "https://www.seoul.co.kr/news/2008/04/16/20080416030008",
+    "https://ko.wikisource.org/wiki/%EB%82%99%ED%99%94"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "도롱이 하나로 안개비 속 한평생을 맡기리라",
+   "orig": "一蓑煙雨任平生",
+   "translator": "금로동 옮김",
+   "writer": "소식(소동파)",
+   "work": "정풍파(定風波)",
+   "year": 1082,
+   "note": "갑자기 비를 만나도 너무 서두르지 마세요. 천천히 걷는 사람에게 비는 금세 그쳐요.",
+   "sources": [
+    "https://www.thepaper.cn/newsDetail_forward_8990588",
+    "https://www.epochtimes.com/gb/20/2/8/n11854153.htm"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "나타나엘이여, 나는 너에게 열정을 가르쳐 주리라.",
+   "orig": "Nathanaël, je t'enseignerai la ferveur.",
+   "translator": "금로동 옮김",
+   "writer": "앙드레 지드",
+   "work": "지상의 양식(제1권)",
+   "year": 1897,
+   "note": "오늘 하루 한 가지만은 온 마음을 다해 해 보세요. 뜨겁게 한 일은 오래 남아요.",
+   "sources": [
+    "https://fr.wikisource.org/wiki/Nourritures_terrestres/Livre_I",
+    "https://en.wikipedia.org/wiki/The_Fruits_of_the_Earth"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   6,
+   9
+  ],
+  "words": [
+   {
+    "n": 1,
+    "dir": "across",
+    "r": 0,
+    "c": 5,
+    "a": "고금주",
+    "clue": "「공후인」이 실려 전하는 중국 진나라 책"
+   },
+   {
+    "n": 4,
+    "dir": "across",
+    "r": 2,
+    "c": 1,
+    "a": "공무도하가",
+    "clue": "임이여 그 물을 건너지 마오, 고조선의 노래"
+   },
+   {
+    "n": 5,
+    "dir": "across",
+    "r": 2,
+    "c": 7,
+    "a": "전당",
+    "clue": "주생이 배도를 다시 만난 고장"
+   },
+   {
+    "n": 6,
+    "dir": "across",
+    "r": 3,
+    "c": 0,
+    "a": "가을",
+    "clue": "김현승이 기도하게 해 달라던 계절"
+   },
+   {
+    "n": 7,
+    "dir": "across",
+    "r": 4,
+    "c": 1,
+    "a": "기사",
+    "clue": "바둑을 업으로 두는 사람"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 5,
+    "a": "고대가요",
+    "clue": "「공무도하가」「구지가」 같은 아주 옛 노래"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 0,
+    "c": 7,
+    "a": "주생전",
+    "clue": "권필이 1593년 지은 애정 한문 소설"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 1,
+    "c": 3,
+    "a": "송도",
+    "clue": "주생이 앓아누운 조선 땅, 지금의 개성"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 2,
+    "c": 1,
+    "a": "공을기",
+    "clue": "해진 장삼을 걸친 선술집의 늙은 서생"
+   },
+   {
+    "n": 8,
+    "dir": "down",
+    "r": 4,
+    "c": 2,
+    "a": "사발",
+    "clue": "공을기가 데워 달라던 술 두 ○○"
+   }
+  ]
+ },
+ "audio": {
+  "classic": "audio/2026-12-11-classic.mp3",
+  "day": "audio/2026-12-11-day.mp3",
+  "modern": "audio/2026-12-11-modern.mp3",
+  "novel": "audio/2026-12-11-novel.mp3",
+  "poem": "audio/2026-12-11-poem.mp3",
+  "sentence": "audio/2026-12-11-sentence.mp3",
+  "writer": "audio/2026-12-11-writer.mp3"
+ }
+}
