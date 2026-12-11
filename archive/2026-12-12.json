@@ -1,0 +1,695 @@
+{
+ "date": "2026-12-12",
+ "no": 30,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 열이틀, 토요일 아침입니다. 오늘은 '저마다 홀로 견디는 마음'을 골랐어요. 고려의 한 여인은 섣달까지 열두 달 내내 임을 그리고, 플로베르의 엠마는 죽고 싶으면서도 파리에 살고 싶어 하지요. 1분 문학은 누명을 쓰고 스러졌다 다시 눈을 뜨는 선녀의 「숙영낭자전」과, 골목의 이상한 시인을 지켜본 아이의 「원미동 시인」이에요.",
+ "sentence": {
+  "text": "모두 병들었는데 아무도 아프지 않았다",
+  "speaker": "시적 화자",
+  "work": "그날",
+  "writer": "이성복",
+  "year": 1980,
+  "origin": "국내",
+  "meaning": "모두가 병들어 있는데 정작 아픔을 느끼는 사람은 하나도 없다는 역설입니다. 아픔조차 느끼지 못할 만큼 무뎌진 마음이 가장 깊은 병이라는 말이지요.",
+  "context": "1980년 나온 이성복의 첫 시집 『뒹구는 돌은 언제 잠 깨는가』에 실린 「그날」의 마지막 줄입니다. 아버지는 기차를 타고 떠나고 어머니의 다리는 부어오르는, 한 가족과 거리의 평범한 하루를 담담히 늘어놓다가 이 한 줄로 끝맺지요.",
+  "craft": "'병들었는데'와 '아프지 않았다'를 한 문장에 맞세운 역설입니다. 감정 없이 이어 온 나열 끝에 놓여, 무감각해진 시대 전체를 한 번에 찌르는 효과를 내지요.",
+  "sources": [
+   "https://m.seoul.co.kr/news/1996/08/03/19960803011001",
+   "https://en.wikipedia.com/wiki/Yi_Seongbok",
+   "https://oak.chosun.ac.kr/bitstream/2020.oak/13660/2/%ec%9d%b4%ec%84%b1%eb%b3%b5%20%ec%8b%9c%ec%9d%98%20%ec%97%90%eb%a1%9c%ec%8a%a4%ec%99%80%20%ed%83%80%eb%82%98%ed%86%a0%ec%8a%a4%20%ec%97%b0%ea%b5%ac.pdf"
+  ]
+ },
+ "poem": {
+  "title": "동동(動動) — 서사·정월·섣달",
+  "writer": "작자 미상(고려가요)",
+  "year": "고려(연대 미상)",
+  "origin": "국내",
+  "book": "고려가요, 『악학궤범』(1493)에 한글로 실려 전함. 서사와 열두 달 노래 열세 연 가운데 세 연",
+  "public_domain": true,
+  "translator": "금로동 옮김",
+  "orig_lang": "옛한글",
+  "lines": [
+   "덕일랑 뒷잔에 받잡고",
+   "복일랑 앞잔에 받잡고",
+   "덕이며 복이라 하는 것을",
+   "드리러 왔습니다",
+   "아으 동동다리",
+   "",
+   "정월 냇물은",
+   "아아, 얼었다 녹았다 하는데",
+   "세상 가운데 태어나",
+   "이 몸은 홀로 지내는구나",
+   "아으 동동다리",
+   "",
+   "섣달 분지나무로 깎은",
+   "아아, 차려 올릴 소반 위 젓가락 같구나",
+   "임 앞에 가지런히 놓았더니",
+   "손님이 가져다 입에 무는구나",
+   "아으 동동다리"
+  ],
+  "lines_orig": [
+   "德으란 곰ᄇᆡ예 받ᄌᆞᆸ고",
+   "福으란 림ᄇᆡ예 받ᄌᆞᆸ고",
+   "德이여 福이라 호ᄂᆞᆯ",
+   "나ᅀᆞ라 오소이다",
+   "아으 動動다리",
+   "",
+   "正月ㅅ 나릿므른",
+   "아으 어져 녹져 ᄒᆞ논ᄃᆡ",
+   "누릿 가온ᄃᆡ 나곤",
+   "몸하 ᄒᆞ올로 녈셔",
+   "아으 動動다리",
+   "",
+   "十二月ㅅ 분디남ᄀᆞ로 갓곤",
+   "아으 나ᄋᆞᆯ 盤잇 져 다호라",
+   "니믜 알ᄑᆡ 드러 얼이노니",
+   "소니 가재다 므ᄅᆞᅀᆞᆸ노ᅌᅵ다",
+   "아으 動動다리"
+  ],
+  "img": "img/2026-12-12-poem.jpg",
+  "video": "img/2026-12-12-poem.mp4",
+  "alt": "섣달 밤 한옥 방, 머리를 곱게 쪽 진 한복 여인이 소반 앞에 홀로 앉아 가지런히 놓인 젓가락을 바라본다. 창밖에 눈이 내리고 촛불이 흔들린다",
+  "ai": "A Korean woman in a traditional hanbok: short jeogori jacket and long full chima skirt, hair in a low bun, kneels alone at night beside a small wooden table set with one bowl and a pair of chopsticks, looking at them sadly. A candle, a paper window with snow falling outside.",
+  "analysis": "고려 때 궁중에서 춤과 함께 불린 노래로, 조선 『악학궤범』에 한글로 적혀 전합니다. 복을 비는 서사에 이어 정월부터 섣달까지 달마다 한 연씩, 모두 열세 연으로 임을 그리는 우리 문학 첫 월령체 노래지요. 정월에는 얼었다 녹는 냇물에 홀로인 몸을 비추고, 섣달에는 임 앞에 놓은 젓가락을 엉뚱한 손님이 집어 가는 서글픔을 그립니다. 후렴 '아으 동동다리'는 북소리를 흉내 낸 말로 봅니다.",
+  "oneline": "한 해의 마지막 달, 가지런히 놓아 둔 젓가락처럼 기다리는 마음이 아직 거기 있네요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0016353",
+   "https://ko.wikisource.org/wiki/%EB%8F%99%EB%8F%99",
+   "https://sgsg.hankyung.com/article/2018030247181"
+  ]
+ },
+ "novel": {
+  "title": "마담 보바리",
+  "title_orig": "Madame Bovary",
+  "writer": "귀스타브 플로베르",
+  "year": 1857,
+  "origin": "국외",
+  "where": "1856년 잡지 연재, 1857년 책으로 나온 장편. 1840년대 프랑스 노르망디의 시골 마을",
+  "quote": "그녀는 죽고 싶기도 했고, 파리에 가서 살고 싶기도 했다.",
+  "orig": "Elle souhaitait à la fois mourir et habiter Paris.",
+  "translator": "금로동 옮김",
+  "img": "img/2026-12-12-novel.jpg",
+  "video": "img/2026-12-12-novel.mp4",
+  "alt": "시골집 창가, 머리를 올린 여인이 탁자 위에 펼친 큰 지도를 손가락으로 짚으며 창밖을 바라본다. 뒤에서 조끼 차림의 남편이 신문을 읽고, 커튼과 촛불이 흔들린다",
+  "ai": "A young 1840s French provincial wife with her hair parted and pinned up, in a long dress, sits by a window tracing a large paper map of Paris on a table with her finger, gazing outside dreamily. Behind her, a plain country doctor husband in a waistcoat reads a newspaper. Curtains, a candle.",
+  "context": "1부 9장, 시골 의사 샤를과 결혼한 엠마가 귀족의 무도회에 다녀온 뒤 단조로운 마을 생활에 지쳐 가는 대목입니다. 파리 지도를 사서 손가락으로 거리를 짚어 가며 가 보지 못한 도시를 꿈꾸고, 그 꿈과 지금의 삶 사이에서 마음이 병들어 가지요.",
+  "analysis": "엠마는 소설에서 읽은 화려한 사랑을 꿈꾸지만 곁에는 착하고 무던한 남편과 지루한 시골뿐입니다. '죽고 싶다'와 '파리에 살고 싶다'를 한 문장에 나란히 놓아, 절망과 허영이 한 사람 안에 뒤섞인 모습을 군더더기 없이 드러내지요. 플로베르는 인물을 꾸짖지도 감싸지도 않는 차가운 문체로 그렸고, 이 소설은 사실주의 소설의 본보기가 되었습니다.",
+  "sources": [
+   "https://fr.wikisource.org/wiki/Madame_Bovary/Premi%C3%A8re_partie/9",
+   "https://www.gutenberg.org/ebooks/14155.epub.noimages",
+   "https://daily.jstor.org/what-madame-bovary-revealed-about-the-freedom-of-the-press/"
+  ]
+ },
+ "writer": {
+  "name": "귀스타브 플로베르",
+  "life": "1821–1880",
+  "bio": "1821년 12월 12일 프랑스 루앙에서 외과 의사의 아들로 태어났습니다. 파리에서 법학을 공부하다 신경 발작으로 그만두고, 센강 가 크루아세 집에 머물며 평생 글만 썼지요. 꼭 맞는 단 하나의 낱말을 찾아 한 문장을 몇 날씩 고쳤고, 첫 장편 『마담 보바리』로 법정에 섰다가 무죄를 받았습니다.",
+  "works": [
+   "마담 보바리",
+   "감정 교육",
+   "세 가지 이야기"
+  ],
+  "link": "오늘의 소설 구절 『마담 보바리』를 썼고, 오늘이 그의 생일입니다. 5년 가까이 공들여 다듬은 첫 장편이지요.",
+  "img": "img/2026-12-12-writer.png",
+  "alt": "얼굴 세부 없이 그린, 콧수염을 기른 덩치 큰 사내가 강이 보이는 창가 책상에 앉아 원고를 고치는 옆모습 실루엣 펜화",
+  "sources": [
+   "https://www.britannica.com/biography/Gustave-Flaubert",
+   "https://www.universalis.fr/encyclopedie/flaubert-reperes-chronologiques/",
+   "https://loki.editorial.aetnd.com/this-day-in-history/flaubert-is-born"
+  ]
+ },
+ "classic": {
+  "title": "숙영낭자전",
+  "title_orig": "淑英娘子傳",
+  "writer": "작자 미상",
+  "year": "조선 후기",
+  "origin": "국내",
+  "where": "조선 후기 널리 읽힌 애정 소설. 세종 때 경상도 안동과 깊은 산속 옥연동",
+  "oneline": "하늘에서 내려온 선녀 숙영이 모함으로 누명을 쓰고 스러지는, 조선판 사랑과 억울함의 이야기.",
+  "img": "img/2026-12-12-classic.jpg",
+  "video": "img/2026-12-12-classic.mp4",
+  "alt": "깊은 산속 맑은 못가 정자, 쪽 진 머리의 한복 여인이 난간에 서서 돌아보고, 두루마기에 갓을 쓴 젊은 선비가 놀라 손을 내민다. 버드나무와 구름이 흔들리고 물결이 인다",
+  "ai": "Two people at a pavilion beside a clear mountain pond in Joseon Korea: a graceful young woman in a Korean hanbok, short jeogori jacket and long full chima skirt, no sash, stands at the railing looking back, and a young scholar in a white durumagi coat and black gat hat reaches out his hand in wonder. Willows, mist, mountains.",
+  "story": [
+   "조선 세종 때 경상도 안동 땅에 백 공이라는 선비가 아내 정씨와 살았습니다. 늘그막에 얻은 아들 선군은 얼굴이 옥 같고 글재주가 뛰어났지요. 어느 날 선군의 꿈에 한 선녀가 나타나 말했습니다. 자신은 하늘에서 죄를 짓고 내려온 숙영인데, 둘은 하늘이 정한 인연이니 삼 년만 기다려 달라고요.",
+   "그날부터 선군은 숙영을 그리다 그만 병이 들었습니다. 숙영은 다시 꿈에 나타나 시녀 매월을 곁에 두고 마음을 달래라 했지만 소용이 없었지요. 마침내 선군은 꿈에서 들은 옥연동을 찾아 나섭니다. 깊은 산속 맑은 못가 정자에서 그를 맞은 숙영은, 아직 때가 이르다며 망설이다가 끝내 선군을 따라나섰습니다.",
+   "두 사람은 부부가 되어 여덟 해를 행복하게 살며 딸 춘앵과 아들 동춘을 낳았습니다. 그런데 아버지는 아들이 아내 곁만 지키는 것이 못마땅했어요. 과거를 보러 가라는 성화에 선군은 길을 떠났지만, 아내가 그리워 밤이면 몰래 돌아와 숙영의 방에서 지내고 새벽에 다시 떠났지요.",
+   "그 밤, 며느리 방에서 사내 목소리를 들은 시아버지는 의심을 품었습니다. 숙영이 들어온 뒤 찬밥 신세가 된 매월은 이때다 싶었지요. 매월은 하인 돌쇠를 꾀어, 밤중에 숙영의 방에서 낯선 사내가 나오는 것처럼 꾸며 보였습니다. 크게 노한 시아버지는 숙영을 불러내 매섭게 다그쳤습니다.",
+   "숙영은 하늘을 우러러 억울함을 호소했습니다. 머리의 옥비녀를 뽑아 하늘로 던지며, 자신이 결백하다면 저 비녀가 섬돌에 박히리라 했지요. 비녀는 정말로 섬돌에 꽂혔습니다. 시부모는 놀라 잘못을 빌었지만, 씻을 수 없는 누명에 깊이 상처 입은 숙영은 끝내 스스로 세상을 떠나고 맙니다. 그 몸은 아무리 해도 자리에서 움직이지 않았어요.",
+   "한편 서울에서 장원 급제한 선군은 기쁜 마음으로 고향에 돌아옵니다. 부모는 아들이 슬퍼할까 두려워 숙영의 죽음을 숨기고, 이웃 임 진사의 딸과 새 혼처까지 정해 두었지요. 집에 닿은 선군은 그제야 차갑게 식은 아내를 마주했습니다. 넋을 잃고 아내를 끌어안던 선군의 눈앞에서, 파랑새들이 날아오르며 무언가를 알리듯 울었습니다."
+  ],
+  "ending": "선군은 매월을 붙잡아 모든 진실을 밝혀내고 엄히 벌했습니다. 그날 밤 꿈에 숙영이 나타나, 자신의 몸을 옥연동 못가로 옮겨 달라고 했지요. 시신을 옥연동으로 옮기자, 숙영은 긴 잠에서 깨어나듯 다시 눈을 떴습니다. 하늘이 억울한 죽음을 가엾게 여겨 되살려 준 것이었어요. 혼인을 약속했던 임 낭자도 끝내 기다려, 선군은 그녀도 아내로 맞았습니다. 세 사람은 오래 함께 살다 한날 하늘로 올라갔다지요.",
+  "why": "조선 후기 널리 읽히고 판소리로도 불린 애정 소설입니다. 부부를 갈라놓는 의심과 모함을 정면으로 그려, 억울한 여인의 목소리를 오래 남겼지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-12-classic-s1.jpg",
+    "video": "img/2026-12-12-classic-s1.mp4",
+    "alt": "구름 걸린 산 아래 맑은 못가, 갓 쓴 선비가 정자 쪽으로 걸어가며 손을 들고, 정자 난간의 한복 여인이 그를 돌아본다. 못물이 일렁이고 소나무 가지가 흔들린다",
+    "ai": "Two people at a mountain pond in Joseon Korea: a young scholar in a white durumagi coat and black gat hat walks toward a small wooden pavilion raising one hand, and a young woman in a hanbok with short jeogori and long full chima skirt stands at the pavilion railing turning to look at him. Pine trees, mist."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-12-classic-s2.jpg",
+    "video": "img/2026-12-12-classic-s2.mp4",
+    "alt": "달밤 한옥 마당, 창호지 문 앞에서 머릿수건을 쓴 시녀가 손가락으로 방을 가리키며 속삭이고, 갓 쓴 늙은 시아버지가 굳은 얼굴로 돌아본다. 처마 등롱이 흔들린다",
+    "ai": "Night in a Joseon Korean house courtyard: a scheming young maid in a plain hanbok with a head kerchief points at a lit paper door and whispers to a stern old gentleman in a white durumagi and black gat hat who turns to look. A hanging lantern, tiled roof eaves."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-12-classic-s3.jpg",
+    "video": "img/2026-12-12-classic-s3.mp4",
+    "alt": "한옥 대청 앞 섬돌, 한복 여인이 하늘을 우러러 한 손을 높이 들어 올리고, 시아버지와 시어머니가 놀라 물러선다. 처마 끝 풍경과 마당 나뭇가지가 흔들린다",
+    "ai": "In a Joseon Korean house courtyard: a young woman in a hanbok with short jeogori and long full chima skirt looks up to the sky raising a jade hairpin high in one hand, while an old gentleman in a gat hat and an old lady in a hanbok step back in astonishment. Stone steps, tiled roof."
+   }
+  ],
+  "sources": [
+   "https://ko.wikisource.org/wiki/%EC%88%99%EC%98%81%EB%82%AD%EC%9E%90%EC%A0%84_(%ED%95%9C%EA%B5%AC1391)",
+   "https://s-space.snu.ac.kr/handle/10371/168241",
+   "https://www.earticle.net/Article/A212962"
+  ]
+ },
+ "modern": {
+  "title": "원미동 시인",
+  "writer": "양귀자",
+  "year": 1986,
+  "origin": "국내",
+  "where": "1986년 발표, 연작소설집 『원미동 사람들』(1987)에 실린 단편. 1980년대 경기도 부천 원미동",
+  "oneline": "골목의 이상한 시인 몽달씨와 일곱 살 경옥, 그리고 그날 밤 닫혀 버린 가게 문.",
+  "img": "img/2026-12-12-modern.jpg",
+  "video": "img/2026-12-12-modern.mp4",
+  "alt": "1980년대 동네 골목, 작은 슈퍼 앞 평상에 머리를 기른 청년이 시집을 펴 들고 앉아 무언가를 읊고, 단발머리 여자아이가 곁에 서서 올려다본다. 가게 차양과 전깃줄의 새가 흔들린다",
+  "ai": "Two people in front of a small 1980s Korean neighborhood grocery store: a thin young man with long messy hair in a shabby sweater sits on a wooden bench reading aloud from a small poetry book, and a little girl with a bob haircut stands beside him looking up. Shop awning, crates of bottles, power lines.",
+  "story": [
+   "1980년대, 서울 가까운 경기도 부천의 원미동. 이 동네 막내 경옥은 일곱 살이지만, 어른들이 생각하는 것보다 훨씬 많은 것을 알고 있다고 믿는 아이입니다. 부동산 아저씨와 지물포 주인, 슈퍼 아저씨까지, 골목 사람들은 저마다 경옥의 구경거리였지요. 그중에서도 가장 이상한 사람이 몽달씨였습니다.",
+   "몽달씨는 스물몇 살 먹은 청년으로, 머리를 길게 기르고 늘 시집을 들고 다녔습니다. 어른들은 그가 대학에 다니다 무슨 일을 겪고 정신이 조금 이상해졌다고 수군거렸지요. 하지만 경옥은 알아듣지 못할 시를 읊어 주는 그가 싫지 않았습니다. 경옥이 골목 계단에 쪼그려 앉아 있으면 몽달씨가 다가와 곁에 앉곤 했지요. 둘은 나이를 뛰어넘은 친구가 되었어요.",
+   "동네 형제슈퍼의 김 반장은 넉살 좋은 젊은 주인입니다. 경옥의 언니 선옥을 좋아해서, 경옥에게 과자를 쥐여 주며 환심을 사곤 했지요. 김 반장은 몽달씨를 동생처럼 아끼는 척하며 가게의 궂은일을 이것저것 시켰고, 몽달씨는 군말 없이 따랐습니다. 병 상자를 나르고 가게 앞을 쓸면서도, 그는 늘 김 반장을 형이라 부르며 고마워했어요.",
+   "어느 여름밤, 경옥은 몽달씨가 낯선 사내 둘에게 쫓기는 것을 보았습니다. 몽달씨는 살려 달라며 형제슈퍼로 뛰어들었지요. 그런데 김 반장은 그를 가게 밖으로 밀어내고 문을 닫아 버렸습니다. 몽달씨는 사내들에게 붙들려 크게 다쳤고, 경옥은 그 모든 것을 어둠 속에서 지켜보았어요.",
+   "그 일 뒤 몽달씨는 한동안 방에 틀어박혀 앓았습니다. 김 반장은 아무 일 없었다는 듯 동네 사람들 앞에서 몽달씨를 걱정하는 척했지요. 경옥은 화가 나서 견딜 수가 없었습니다. 그날 밤의 일을 아는 사람은 몽달씨와 자기, 그리고 김 반장뿐이었으니까요. 경옥은 김 반장이 건네는 과자도 더는 받지 않았습니다.",
+   "얼마 뒤, 상처가 겨우 아문 몽달씨가 다시 골목에 나타났습니다. 그런데 그는 놀랍게도 형제슈퍼 앞에서 예전처럼 김 반장의 심부름을 하고 있었어요. 경옥은 몽달씨를 붙잡고 따져 물었습니다. 그날 밤 김 반장이 무슨 짓을 했는지, 정말 모르느냐고요."
+  ],
+  "ending": "몽달씨는 대답 대신 바보처럼 헤헤 웃으며 시 한 구절을 읊었습니다. 슬픈 시였어요. 그 얼굴을 보며 경옥은 알게 됩니다. 몽달씨는 다 알고 있었다는 것을요. 알면서도 모른 척하는 것, 그것이 그가 이 골목에서 살아가는 방식이었습니다. 경옥은 어쩐지 울고 싶어졌습니다.",
+  "why": "1980년대 수도권 변두리 소시민의 삶을 그린 연작 『원미동 사람들』의 한 편입니다. 아이의 눈으로 어른의 비겁함과 약자의 슬픈 지혜를 함께 보여 주지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-12-modern-s1.jpg",
+    "video": "img/2026-12-12-modern-s1.mp4",
+    "alt": "골목 담벼락 아래 계단, 머리를 기른 청년이 시집을 들고 한 손을 펼쳐 시를 읊고, 단발머리 여자아이가 쪼그려 앉아 턱을 괴고 듣는다. 담 위 고양이 꼬리와 빨랫줄 빨래가 흔들린다",
+    "ai": "Two people on concrete steps in a narrow 1980s Korean alley: a thin young man with long hair in a worn sweater holds a small poetry book and gestures with one hand as he recites, and a little girl with a bob haircut squats beside him chin in hands, listening. Laundry line, brick walls."
+   },
+   {
+    "after": 2,
+    "img": "img/2026-12-12-modern-s2.jpg",
+    "video": "img/2026-12-12-modern-s2.mp4",
+    "alt": "작은 슈퍼 앞, 앞치마를 두른 젊은 주인이 웃으며 여자아이에게 과자 봉지를 건네고, 머리 긴 청년은 뒤에서 병 상자를 나른다. 차양과 매달린 전구가 흔들린다",
+    "ai": "In front of a small 1980s Korean grocery store: a cheerful young shopkeeper in an apron hands a bag of snacks to a little girl with a bob haircut, while behind them a thin young man with long hair carries a crate of bottles. Awning, hanging bulb."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-12-modern-s3.jpg",
+    "video": "img/2026-12-12-modern-s3.mp4",
+    "alt": "여름밤 골목, 불 꺼진 슈퍼의 닫힌 셔터 앞에서 머리 긴 청년이 두 손으로 문을 두드리며 돌아보고, 전봇대 뒤에 숨은 여자아이가 놀라 입을 가린다. 가로등 불빛과 나방이 흔들린다",
+    "ai": "Summer night in a 1980s Korean alley: a frightened thin young man with long hair pounds on the closed shutter of a dark small grocery store, looking back over his shoulder, while a little girl with a bob haircut hides behind a utility pole covering her mouth. A street lamp, moths."
+   }
+  ],
+  "sources": [
+   "https://weekly.khan.co.kr/article/202103191404511",
+   "https://www.kyeonggi.com/article/200708200243782",
+   "https://m.cafe.daum.net/hahaca/Qfge/243"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "귀스타브 플로베르는 『마담 보바리』 때문에 법정에 섰다.",
+   "a": "O",
+   "why": "1857년 풍속을 해쳤다는 혐의로 재판을 받았지만 무죄 판결을 받았어요. 재판 덕에 소설은 오히려 더 큰 화제가 되었지요."
+  },
+  {
+   "q": "고려가요 「동동」은 정월부터 섣달까지 열두 달을 차례로 노래한다.",
+   "a": "O",
+   "why": "복을 비는 서사에 열두 달 노래를 더해 모두 열세 연이에요. 달마다 임을 그리는, 우리 문학 첫 월령체 노래지요."
+  },
+  {
+   "q": "양귀자의 연작 『원미동 사람들』의 원미동은 작가가 지어낸 가상의 동네다.",
+   "a": "X",
+   "why": "경기도 부천에 실제로 있는 동네예요. 작가가 1980년대 이곳에 살며 이웃들의 이야기를 연작으로 썼지요."
+  }
+ ],
+ "trivia_sources": [
+  "https://daily.jstor.org/what-madame-bovary-revealed-about-the-freedom-of-the-press/",
+  "https://encykorea.aks.ac.kr/Article/E0016353",
+  "https://weekly.khan.co.kr/article/202103191404511"
+ ],
+ "calendar": "1821년 12월 12일 — 『마담 보바리』의 프랑스 소설가 귀스타브 플로베르, 루앙에서 태어나다(오늘의 문인)",
+ "calendar_sources": [
+  "https://www.britannica.com/biography/Gustave-Flaubert",
+  "https://loki.editorial.aetnd.com/this-day-in-history/flaubert-is-born"
+ ],
+ "onthisday": [
+  {
+   "year": "1928",
+   "title": "『자밀랴』의 친기즈 아이트마토프, 키르기스 산골에서 태어나다",
+   "body": "1928년 오늘, 키르기스스탄 작가 친기즈 아이트마토프가 탈라스 지방 셰케르 마을에서 태어났습니다. 중편 『자밀랴』로 이름을 알렸고, 장편 『백년보다 긴 하루』에 기억을 빼앗긴 노예 '만쿠르트' 이야기를 남겼지요.",
+   "sources": [
+    "https://www.britannica.com/print/article/46611",
+    "https://aa.com.tr/en/asia-pacific/chinghiz-aitmatov-emblem-of-kyrgyz-identity/1336819",
+    "https://ebsco.com/research-starters/biography/chingiz-aitmatov"
+   ]
+  },
+  {
+   "year": "1905",
+   "title": "『삶과 운명』의 바실리 그로스만, 베르디치우에서 태어나다",
+   "body": "1905년 오늘, 러시아 작가 바실리 그로스만이 지금의 우크라이나 베르디치우에서 태어났습니다. 종군기자로 스탈린그라드 전투를 기록했고, 장편 『삶과 운명』은 원고를 빼앗겼다가 그가 세상을 떠난 뒤 1980년에야 서방에서 처음 나왔지요.",
+   "sources": [
+    "https://www.yadvashem.org/research/research-projects/soldiers/vasilii-grossman",
+    "https://en.wikipedia.com/wiki/Life_and_Fate",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/grossman-vasily-1905-1964"
+   ]
+  }
+ ],
+ "man": {
+  "kind": "배우",
+  "name": "찰스 브론슨 (Charles Bronson)",
+  "sub": "미국 · 1921–2003 · 탄광 소년에서 할리우드의 강철 사나이로",
+  "img": "img/2026-12-12-man.jpg",
+  "video": "img/2026-12-12-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "흙먼지 이는 서부 마을 거리, 챙 넓은 모자에 긴 외투를 입은 단단한 사내가 정면을 향해 서 있다. 뒤로 나무 건물들과 물통, 말뚝 울타리가 보이고 회전초가 굴러간다(실제 인물 아님)",
+  "ai": "A rugged tough man in a wide-brimmed hat and a long dusty duster coat stands facing the viewer in the middle of a dirt street of an old western frontier town, wooden storefronts, a water trough and hitching post behind him, tumbleweed rolling. Seen from a moderate distance, no facial detail.",
+  "bio": "1921년 펜실베이니아 탄광촌에서 리투아니아계 이민자 집안의 열다섯 남매 가운데 열한째로 태어났습니다. 어려서부터 탄광에서 일했고, 2차 대전 때는 B-29 폭격기 사수로 싸웠지요. 늦깎이로 연기를 시작해, 말수 적고 단단한 사나이의 얼굴이 되었습니다.",
+  "feats": [
+   {
+    "when": "1943~ 육군 항공대",
+    "text": "B-29 폭격기 기관총 사수로 태평양 전선에 나섰고, 퍼플 하트 훈장을 받았습니다."
+   },
+   {
+    "when": "1954 새 이름",
+    "text": "본명 찰스 부친스키 대신 '브론슨'이라는 이름으로 영화에 나서기 시작했습니다."
+   },
+   {
+    "when": "1963 『대탈주』",
+    "text": "포로수용소 밑으로 땅굴을 파는 '땅굴 왕'을 맡았습니다. 어린 시절 탄광에서 일한 경험이 배역에 그대로 녹아들었다고 전하지요."
+   },
+   {
+    "when": "1968 서부극",
+    "text": "『옛날 옛적 서부에서』의 하모니카 부는 총잡이로, 말보다 눈빛이 먼저인 서부의 사나이가 되었습니다."
+   }
+  ],
+  "sources": [
+   "https://EN.wikipedia.com/wiki/Charles_Bronson",
+   "https://www.military.com/veteran-jobs/career-advice/military-transition/famous-veterans-charles-bronson.html",
+   "https://www.warhistoryonline.com/newsbreak/charles-bronson-was-awarded-a-purple-heart-for-his-service-as-an-aerial-gunner-during-world-war-ii-2.html",
+   "https://www.imdb.com:443/title/tt0057115/trivia"
+  ]
+ },
+ "go": {
+  "title": "「스물넷의 명인」 흑247",
+  "game": "제5기 일본 명인전 도전 7번기 제5국 (조치훈-오타케 히데오)",
+  "date": "1980-11-05",
+  "black": "조치훈 8단",
+  "white": "오타케 히데오 9단(명인)",
+  "result": "흑 247수 1집 반 승",
+  "moves": "qd pp cp dc eq oc ld of qg cf hc jc jd kc kd lc mc mb md nc pc ob ic jq pb pa qa oa qn np jb ka rb oe fc ie id ck cm gq rp qq pl de ph qf ng qe pd mf od nd ne nf me kb kg nh mh og oh mg ni lh mi lg jh li jj lk kp oj oi jp nk kl kn jo jn il in nl ol nm mp no mk ml lm ll kq go gn fo jr ir kr fn nq oq nr bp bo cq dp dr bq br ap er ff rq on nn dg cg dh bm bn or ko ch db cb di ci ec dd gj bl dn ho io ip hr iq jk kf jf kh jg ro qo rn rm qp sn sp dq cr is gr eb ej dj dk fi fe ge ar aq ef fg sg ri si rg qm ql sf sj sh rj ns mr ca ib fd gd pn pm po ms os om qm qn hq lj kj mj kk ji ki ja la ek fk el fl em hk fm jl fj hj cj bj hi hs js fq am al ke lf an rd rc rf sd se re rh qh rd sc eo do da ea eg eh ep dl bk ij mo lo gk oo op gm re pe pf ng",
+  "from": 238,
+  "to": 247,
+  "key": 247,
+  "key_label": "O13",
+  "lead": "여섯 살에 바다를 건넌 소년이, 스물넷에 일본 바둑의 꼭대기 '명인'에 올랐습니다.",
+  "body": [
+   "조치훈은 1962년 여섯 살 나이로 일본에 건너가 바둑을 배웠고, 열한 살에 프로가 되었습니다. 1980년 가을, 그는 명인 오타케 히데오 9단에게 도전해 일곱 판 가운데 네 판을 먼저 이기는 승부에 나섰지요.",
+   "앞선 네 판에서 3승 1패로 앞선 조치훈은 이 제5국에서 흑을 잡았습니다. 판 위 번호는 끝판 238수부터 마지막 247수까지예요. 둘 곳이 거의 없는 마지막 집 다툼까지 한 치도 물러서지 않았고, 집을 세어 보니 흑이 1집 반을 앞섰습니다. 먼저 두는 대가로 백에게 얹어 주는 '덤' 5집 반을 내주고도 이긴 셈이지요.",
+   "이 판으로 조치훈은 4승 1패로 명인에 올랐습니다. 일본 바둑의 가장 큰 타이틀 가운데 하나를 한국 출신 기사가 처음 차지한 순간이었어요."
+  ],
+  "lit": "엠마가 지도 위로만 파리에 닿았다면, 이 소년은 바다 건너 진짜 꼭대기에 닿았네요.",
+  "sources": [
+   "https://gobase.org/games/jp/meijin/5/",
+   "https://Www.wikipedia.org/wiki/Cho_Chikun",
+   "https://rongen17.home.xs4all.nl/Cho/Bio/cho2.html",
+   "https://github.com/yenw/computer-go-dataset (기보: Professional/pro1940-1999.zip → pro1940-1999.txt, GN[1980-11-05c] PB[Cho Chikun] PW[Otake Hideo] KM[5.5] RE[B+1.5], 247수)"
+  ]
+ },
+ "food": {
+  "name": "가지 요리 가상",
+  "hanja": "茄鯗",
+  "work": "홍루몽(紅樓夢)",
+  "writer": "조설근",
+  "year": "18세기 중엽",
+  "where": "청나라 때, 베이징 가씨 집안의 큰 정원 대관원",
+  "img": "img/2026-12-12-food.jpg",
+  "video": "img/2026-12-12-food.mp4",
+  "alt": "붉은 칠 탁자 위 푸른 무늬 자기 접시에 잘게 썬 가지와 버섯·죽순을 버무린 요리가 소복하고, 곁에 상아 젓가락과 작은 술잔, 술병이 놓였다. 뒤로 둥근 창과 매달린 등롱이 흔들린다",
+  "ai": "On a red lacquered table in a Qing dynasty Chinese garden pavilion: a blue-and-white porcelain plate heaped with finely diced braised eggplant mixed with diced mushrooms, bamboo shoots and dried fruits, glossy and brown, ivory chopsticks, a small wine cup and porcelain wine pot. Round moon window, hanging lantern.",
+  "quote": "놀리지 마시구려. 가지에서 이런 맛이 난다면 우린 곡식 말고 가지만 심겠소.",
+  "quote_by": "『홍루몽』 41회, 왕희봉이 떠먹여 준 가상을 맛본 시골 할머니 유 노파의 말",
+  "body": [
+   "『홍루몽』은 18세기 중엽 조설근이 쓴 청나라 장편으로, 큰 귀족 집안 가씨 집안의 번성과 몰락을 그립니다. 41회, 시골에서 온 유 노파가 대관원 잔치에 끼자, 집안 살림을 맡은 왕희봉이 가지 요리 한 젓가락을 떠먹여 주지요. 노파는 가지라는 말을 믿지 못해 고개를 젓습니다.",
+   "왕희봉이 들려준 만드는 법은 이렇습니다. 갓 딴 가지 껍질을 벗겨 속살만 잘게 썰어 닭기름에 튀기고, 닭 가슴살과 버섯, 새 죽순, 향신료에 졸인 두부, 갖가지 말린 과일을 같은 크기로 썰어 닭 국물에 졸인 뒤 참기름과 술지게미 기름으로 버무려 항아리에 봉해 둡니다. 먹을 때 볶은 닭고기와 섞으면 끝이지요.",
+   "다 듣고 난 유 노파는 부처님을 찾으며, 닭이 열 마리는 들어가야 이 맛이 나겠다고 혀를 내두릅니다. 가지 한 접시에 닭 열 마리라는 이 대목은 가씨 집안이 얼마나 사치스러웠는지 보여 주는 장면으로 오래 이야기되었고, 오늘날 중국에서는 이 요리를 되살려 보려는 이들도 많습니다.",
+   "그러나 소설은 이 화려한 식탁이 머지않아 무너질 것을 알고 있습니다. 시골 할머니의 놀란 웃음은, 끝을 모르는 잔치를 바라보는 가장 정직한 눈이었는지도 모르지요."
+  ],
+  "try": "오늘 한술 — 가지를 잘게 썰어 기름에 볶고 버섯을 함께 졸여, 밥 한 공기에 얹어 보세요.",
+  "sources": [
+   "https://zh.wikisource.org/wiki/%E7%B4%85%E6%A8%93%E5%A4%A2/%E7%AC%AC041%E5%9B%9E",
+   "https://www.chinawriter.com.cn/n1/2024/1104/c442005-40353189.html",
+   "https://m.bjnews.com.cn/detail/1727070761168021.html"
+  ],
+  "short": {
+   "hook": "조설근의 『홍루몽』, 시골 할머니를 놀라게 한 가지 요리 이야기예요.",
+   "lines": [
+    "청나라 귀족 가씨 집안의 큰 정원, 대관원 잔치에 시골 할머니 유 노파가 찾아옵니다.",
+    "집안 살림꾼 왕희봉이 가지 요리 한 젓가락을 떠먹여 주자, 노파는 이게 무슨 가지냐며 고개를 젓지요.",
+    "만드는 법은 이렇습니다. 가지 속살을 잘게 썰어 닭기름에 튀기고, 닭고기와 버섯, 죽순, 말린 과일을 넣어 닭 국물에 졸인 뒤 항아리에 봉해 둡니다.",
+    "다 들은 노파는, 닭이 열 마리는 들어가야 이 맛이 나겠다며 혀를 내두르지요.",
+    "가지 한 접시에 닭 열 마리, 끝 모를 잔치를 바라보는 가장 정직한 웃음이었습니다."
+   ],
+   "outro": "작품 속 다른 음식 이야기는 문학늬우스에서 만나요.",
+   "thumb": [
+    "가지 한 접시에",
+    "닭 열 마리"
+   ],
+   "title": "『홍루몽』 가지 요리 가상, 닭 열 마리가 들어간 가지 반찬 | 문학 한술 #홍루몽 #조설근 #중국문학 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "저렇게 많은 중에서 / 별 하나가 나를 내려다본다",
+   "writer": "김광섭",
+   "work": "저녁에",
+   "year": 1969,
+   "note": "많은 사람 사이에서도 나를 알아봐 주는 눈이 있어요. 오늘 그 눈을 한번 떠올려 보세요.",
+   "sources": [
+    "https://thewiki.kr/w/김광섭",
+    "https://m.cafe.daum.net/DearJang/IEod/1042"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "무르익는 것, 그것이 전부다",
+   "orig": "Ripeness is all.",
+   "translator": "금로동 옮김",
+   "writer": "윌리엄 셰익스피어",
+   "work": "리어 왕(5막 2장)",
+   "year": 1606,
+   "note": "서두르지 않아도 때는 와요. 오늘은 익어 가는 중인 일 하나를 느긋하게 지켜봐 주세요.",
+   "sources": [
+    "https://folger.edu/explore/shakespeares-works/king-lear/read/5/2",
+    "https://shakespeare.mit.edu/lear/lear.5.2.html"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "호랑이",
+   "text": "이것은 소리 없는 아우성",
+   "writer": "유치환",
+   "work": "깃발",
+   "year": 1936,
+   "note": "말로 다 못 한 마음도 펄럭이고 있어요. 오늘은 그 마음을 짧게라도 적어 보세요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0011205",
+    "https://knnews.co.kr/news/articleView.php?idxno=349990"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "저녁 해는 그지없이 좋건만 / 다만 황혼이 가깝구나",
+   "orig": "夕陽無限好 / 只是近黃昏",
+   "translator": "금로동 옮김",
+   "writer": "이상은",
+   "work": "낙유원(樂遊原)",
+   "year": "9세기",
+   "note": "한 해가 저물어도 지금 빛은 여전히 고와요. 오늘 저녁노을을 잠깐 올려다보세요.",
+   "sources": [
+    "https://www.wenxuecity.com/blog/202510/80301/5661.html",
+    "https://www.thepaper.cn/newsDetail_forward_1627966"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "만리길 나서는 길 / 처자를 내맡기며 / 맘 놓고 갈 만한 사람",
+   "writer": "함석헌",
+   "work": "그 사람을 가졌는가",
+   "note": "믿고 기댈 사람 한 명이 큰 힘이 돼요. 오늘은 그런 사람에게 안부 한 줄 보내 보세요.",
+   "sources": [
+    "https://pressian.com/pages/articles/58405",
+    "https://www.khan.co.kr/article/200104201823051"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "영원은 / 숱한 '지금'으로 지어져 있다",
+   "orig": "Forever – is composed of Nows –",
+   "translator": "금로동 옮김",
+   "writer": "에밀리 디킨슨",
+   "work": "영원은 지금들로 지어져 있다(690)",
+   "note": "먼 날을 걱정하기보다 지금 이 순간을 하나 잘 쌓아 보세요. 그게 영원의 벽돌이에요.",
+   "sources": [
+    "https://www.poetryfoundation.org/poems/52202/forever-is-composed-of-nows-690",
+    "https://poets.org/poem/forever-composed-nows-25"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "보리피리 불며 / 봄 언덕 / 고향 그리워",
+   "writer": "한하운",
+   "work": "보리피리",
+   "year": 1955,
+   "note": "그리운 곳이 있다는 건 돌아갈 마음이 있다는 뜻이에요. 오늘은 고향 이야기를 꺼내 보세요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0023303",
+    "https://kbmaeil.com/article/202402060384133"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "우리 인생길의 한가운데서",
+   "orig": "Nel mezzo del cammin di nostra vita",
+   "translator": "금로동 옮김",
+   "writer": "단테 알리기에리",
+   "work": "신곡 지옥편(제1곡)",
+   "year": "1321년경",
+   "note": "길 한가운데서 헤매는 것도 여정의 일부예요. 오늘은 잠시 멈춰 지도를 다시 펴 보세요.",
+   "sources": [
+    "https://it.wikisource.org/wiki/Divina_Commedia/Inferno/Canto_I",
+    "https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-1/"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "여산의 참모습을 알지 못함은 / 다만 내가 이 산속에 있기 때문",
+   "orig": "不識廬山眞面目 / 只緣身在此山中",
+   "translator": "금로동 옮김",
+   "writer": "소식(소동파)",
+   "work": "제서림벽(題西林壁)",
+   "year": 1084,
+   "note": "가까이 있을수록 잘 안 보일 때가 있어요. 오늘은 한 걸음 물러서서 바라보세요.",
+   "sources": [
+    "https://en.wikiquote.org/wiki/Su_Shi",
+    "https://www.epochtimes.com/gb/16/9/3/n8265561.htm"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "하늘과 땅은 만물이 묵어 가는 여관이요 / 세월은 백대를 지나가는 나그네라",
+   "orig": "夫天地者 萬物之逆旅 / 光陰者 百代之過客",
+   "translator": "금로동 옮김",
+   "writer": "이백",
+   "work": "춘야연도리원서(春夜宴桃李園序)",
+   "note": "잠시 머무는 길이니 오늘 만나는 사람과 즐겁게 한잔 나누세요. 그게 나그네의 지혜예요.",
+   "sources": [
+    "https://cd1.edb.hkedcity.net/cd/chi/jilei_2010/pdf_wen/jilei_wen_030.pdf",
+    "https://sharpgiving.com/Sharp/LiBai/poems/garden-orig.html"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "근심만 가득해 / 멈춰 서서 바라볼 틈 없다면 이 삶은 무엇인가",
+   "orig": "What is this life if, full of care, / We have no time to stand and stare.",
+   "translator": "금로동 옮김",
+   "writer": "W. H. 데이비스",
+   "work": "여가(Leisure)",
+   "year": 1911,
+   "note": "바쁜 하루에도 오 분만 멈춰 서서 하늘이나 나무를 바라보세요. 그 틈이 쉼이 돼요.",
+   "sources": [
+    "https://rpo.library.utoronto.ca/poems/leisure",
+    "https://EN.wikipedia.com/wiki/Leisure_(poem)"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "내 고향 남쪽 바다 / 그 파란 물 눈에 보이네",
+   "writer": "이은상",
+   "work": "가고파",
+   "year": 1932,
+   "note": "눈을 감으면 떠오르는 풍경이 있나요? 오늘은 그곳 사진 한 장을 꺼내 보세요.",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0000036",
+    "https://knnews.co.kr/news/articleView.php?idxno=627168"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   10,
+   6
+  ],
+  "words": [
+   {
+    "n": 2,
+    "dir": "across",
+    "r": 1,
+    "c": 4,
+    "a": "정월",
+    "clue": "한 해의 첫 달"
+   },
+   {
+    "n": 3,
+    "dir": "across",
+    "r": 2,
+    "c": 2,
+    "a": "양귀자",
+    "clue": "『원미동 사람들』의 작가"
+   },
+   {
+    "n": 4,
+    "dir": "across",
+    "r": 3,
+    "c": 1,
+    "a": "소반",
+    "clue": "작은 밥상"
+   },
+   {
+    "n": 5,
+    "dir": "across",
+    "r": 4,
+    "c": 0,
+    "a": "역설",
+    "clue": "겉보기엔 모순이지만 속에 진실을 담은 표현"
+   },
+   {
+    "n": 6,
+    "dir": "across",
+    "r": 5,
+    "c": 1,
+    "a": "가지",
+    "clue": "닭 열 마리 맛이 났다는 채소"
+   },
+   {
+    "n": 8,
+    "dir": "across",
+    "r": 6,
+    "c": 2,
+    "a": "도시",
+    "clue": "엠마가 꿈꾼 크고 번화한 곳"
+   },
+   {
+    "n": 10,
+    "dir": "across",
+    "r": 7,
+    "c": 3,
+    "a": "인연",
+    "clue": "하늘이 정한 숙영과 선군의 관계"
+   },
+   {
+    "n": 12,
+    "dir": "across",
+    "r": 8,
+    "c": 4,
+    "a": "못가",
+    "clue": "숙영이 기다리던 물가"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 5,
+    "a": "매월",
+    "clue": "숙영을 모함한 시녀"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 1,
+    "c": 4,
+    "a": "정자",
+    "clue": "숙영이 서 있던 못가 집"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 2,
+    "c": 2,
+    "a": "양반",
+    "clue": "조선의 지배 계층"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 3,
+    "c": 1,
+    "a": "소설가",
+    "clue": "소설을 쓰는 사람"
+   },
+   {
+    "n": 7,
+    "dir": "down",
+    "r": 5,
+    "c": 2,
+    "a": "지도",
+    "clue": "엠마가 손가락으로 짚던 파리 그림"
+   },
+   {
+    "n": 9,
+    "dir": "down",
+    "r": 6,
+    "c": 3,
+    "a": "시인",
+    "clue": "시를 쓰는 사람"
+   },
+   {
+    "n": 11,
+    "dir": "down",
+    "r": 7,
+    "c": 4,
+    "a": "연못",
+    "clue": "옥연동의 맑은 물"
+   },
+   {
+    "n": 13,
+    "dir": "down",
+    "r": 8,
+    "c": 5,
+    "a": "가게",
+    "clue": "김 반장이 꾸리던 곳"
+   }
+  ]
+ },
+ "audio": {
+  "classic": "audio/2026-12-12-classic.mp3",
+  "day": "audio/2026-12-12-day.mp3",
+  "modern": "audio/2026-12-12-modern.mp3",
+  "novel": "audio/2026-12-12-novel.mp3",
+  "poem": "audio/2026-12-12-poem.mp3",
+  "sentence": "audio/2026-12-12-sentence.mp3",
+  "writer": "audio/2026-12-12-writer.mp3"
+ }
+}

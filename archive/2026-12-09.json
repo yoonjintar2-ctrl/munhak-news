@@ -603,14 +603,5 @@
     "clue": "시 속에서 말하는 이"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-12-09-classic.mp3",
-  "day": "audio/2026-12-09-day.mp3",
-  "modern": "audio/2026-12-09-modern.mp3",
-  "novel": "audio/2026-12-09-novel.mp3",
-  "poem": "audio/2026-12-09-poem.mp3",
-  "sentence": "audio/2026-12-09-sentence.mp3",
-  "writer": "audio/2026-12-09-writer.mp3"
  }
 }
