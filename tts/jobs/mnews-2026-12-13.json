@@ -1,0 +1,924 @@
+{
+ "name": "mnews-2026-12-13",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "sentence_00_t0",
+   "text": "오늘의 문장, 장석주의 대추 한 알. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_00_t1",
+   "text": "오늘의 문장, 장석주의 대추 한 알. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t0",
+   "text": "저게 저절로 붉어질 리는 없다 / 저 안에 태풍 몇 개. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t1",
+   "text": "저게 저절로 붉어질 리는 없다 / 저 안에 태풍 몇 개. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t0",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t1",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t0",
+   "text": "작고 붉은 대추 한 알도 그냥 익지 않았다는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t1",
+   "text": "작고 붉은 대추 한 알도 그냥 익지 않았다는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t0",
+   "text": "겉으로는 저절로 된 듯 보이는 열매 속에, 견뎌 낸 비바람의 시간이 고스란히 들어 있다는 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t1",
+   "text": "겉으로는 저절로 된 듯 보이는 열매 속에, 견뎌 낸 비바람의 시간이 고스란히 들어 있다는 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t0",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t1",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t0",
+   "text": "장석주의 시 대추 한 알의 첫머리입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t1",
+   "text": "장석주의 시 대추 한 알의 첫머리입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t0",
+   "text": "이어서 천둥과 벼락, 무서리와 땡볕의 날들이 대추 안에 들어 있다고 노래하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t1",
+   "text": "이어서 천둥과 벼락, 무서리와 땡볕의 날들이 대추 안에 들어 있다고 노래하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t0",
+   "text": "광화문글판에 걸려 널리 사랑받았고, 이천이십오 년 시민이 뽑은 광화문글판 일위에 올랐습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t1",
+   "text": "광화문글판에 걸려 널리 사랑받았고, 이천이십오 년 시민이 뽑은 광화문글판 일위에 올랐습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t0",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t1",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t0",
+   "text": "저게, 저 안에처럼 손가락으로 가리키듯 말을 시작합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t1",
+   "text": "저게, 저 안에처럼 손가락으로 가리키듯 말을 시작합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_11_t0",
+   "text": "거창한 설명 없이 태풍 몇 개라는 셈법 하나로, 보이지 않는 고난을 손에 잡히는 크기로 바꿔 놓았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_11_t1",
+   "text": "거창한 설명 없이 태풍 몇 개라는 셈법 하나로, 보이지 않는 고난을 손에 잡히는 크기로 바꿔 놓았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t0",
+   "text": "오늘의 시, 하인리히 하이네의 로렐라이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t1",
+   "text": "오늘의 시, 하인리히 하이네의 로렐라이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t0",
+   "text": "알 수 없어라, 무슨 까닭인지. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t1",
+   "text": "알 수 없어라, 무슨 까닭인지. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t0",
+   "text": "내 마음 이리도 슬픈 것은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t1",
+   "text": "내 마음 이리도 슬픈 것은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t0",
+   "text": "아득한 옛날의 이야기 하나. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t1",
+   "text": "아득한 옛날의 이야기 하나. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t0",
+   "text": "머릿속을 떠나지 않네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t1",
+   "text": "머릿속을 떠나지 않네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t0",
+   "text": "바람은 서늘하고 날은 저물고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t1",
+   "text": "바람은 서늘하고 날은 저물고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t0",
+   "text": "라인강은 고요히 흐르는데,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t1",
+   "text": "라인강은 고요히 흐르는데,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t0",
+   "text": "산마루 꼭대기가 반짝이네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t1",
+   "text": "산마루 꼭대기가 반짝이네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t0",
+   "text": "저녁 햇살 속에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t1",
+   "text": "저녁 햇살 속에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t0",
+   "text": "더없이 고운 아가씨 하나. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t1",
+   "text": "더없이 고운 아가씨 하나. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t0",
+   "text": "저 위에 신비롭게 앉아 있네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t1",
+   "text": "저 위에 신비롭게 앉아 있네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t0",
+   "text": "금빛 장신구는 번쩍이고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t1",
+   "text": "금빛 장신구는 번쩍이고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t0",
+   "text": "금빛 머리를 빗고 있네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t1",
+   "text": "금빛 머리를 빗고 있네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t0",
+   "text": "금빛 빗으로 머리를 빗으며. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t1",
+   "text": "금빛 빗으로 머리를 빗으며. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t0",
+   "text": "노래를 한 가락 부르는데,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t1",
+   "text": "노래를 한 가락 부르는데,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t0",
+   "text": "그 노래는 이상하고도. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t1",
+   "text": "그 노래는 이상하고도. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t0",
+   "text": "힘찬 가락이라네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t1",
+   "text": "힘찬 가락이라네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t0",
+   "text": "작은 배 위의 뱃사공은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t1",
+   "text": "작은 배 위의 뱃사공은. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t0",
+   "text": "걷잡을 수 없는 아픔에 사로잡혀,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t1",
+   "text": "걷잡을 수 없는 아픔에 사로잡혀,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t0",
+   "text": "물 아래 바위는 보지 못하고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t1",
+   "text": "물 아래 바위는 보지 못하고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t0",
+   "text": "오직 저 높은 곳만 올려다보네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t1",
+   "text": "오직 저 높은 곳만 올려다보네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t0",
+   "text": "끝내 물결이 삼키고 말았으리. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t1",
+   "text": "끝내 물결이 삼키고 말았으리. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t0",
+   "text": "뱃사공과 그 작은 배를. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t1",
+   "text": "뱃사공과 그 작은 배를. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_23_t0",
+   "text": "그것은 그 노랫소리로. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_23_t1",
+   "text": "그것은 그 노랫소리로. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_24_t0",
+   "text": "로렐라이가 한 일이라네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_24_t1",
+   "text": "로렐라이가 한 일이라네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_25_t0",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_25_t1",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_26_t0",
+   "text": "라인강 가에 백삼십미터 넘게 솟은 바위 로렐라이에 얽힌 이야기를, 하이네가 나는 모르겠다는 혼잣말로 열었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_26_t1",
+   "text": "라인강 가에 백삼십미터 넘게 솟은 바위 로렐라이에 얽힌 이야기를, 하이네가 나는 모르겠다는 혼잣말로 열었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_27_t0",
+   "text": "전설을 그대로 옮기지 않고, 까닭 모를 슬픔에 잠긴 나가 떠올리는 옛이야기로 감싼 것이 묘미지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_27_t1",
+   "text": "전설을 그대로 옮기지 않고, 까닭 모를 슬픔에 잠긴 나가 떠올리는 옛이야기로 감싼 것이 묘미지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_28_t0",
+   "text": "민요처럼 쉬운 낱말과 일정한 가락 덕분에 천팔백삼십칠 년 프리드리히 질허가 곡을 붙인 노래가 독일 사람이면 누구나 아는 노래가 되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_28_t1",
+   "text": "민요처럼 쉬운 낱말과 일정한 가락 덕분에 천팔백삼십칠 년 프리드리히 질허가 곡을 붙인 노래가 독일 사람이면 누구나 아는 노래가 되었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_29_t0",
+   "text": "우리나라에서도 일찍이 박용철이 하이네 시를 우리말로 옮겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_29_t1",
+   "text": "우리나라에서도 일찍이 박용철이 하이네 시를 우리말로 옮겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t0",
+   "text": "오늘의 소설 구절, 황순원의 학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t1",
+   "text": "오늘의 소설 구절, 황순원의 학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t0",
+   "text": "어서 학이나 몰아오너라! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t1",
+   "text": "어서 학이나 몰아오너라! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t0",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t1",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t0",
+   "text": "전쟁으로 되찾은 고향 마을, 치안대원 성삼은 붙잡힌 어릴 적 단짝 덕재를 호송하게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t1",
+   "text": "전쟁으로 되찾은 고향 마을, 치안대원 성삼은 붙잡힌 어릴 적 단짝 덕재를 호송하게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t0",
+   "text": "어린 시절 둘이 잡았다가 놓아준 학을 떠올린 성삼은, 들판의 학 떼 앞에서 덕재의 포승을 풀고 이렇게 외치지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t1",
+   "text": "어린 시절 둘이 잡았다가 놓아준 학을 떠올린 성삼은, 들판의 학 떼 앞에서 덕재의 포승을 풀고 이렇게 외치지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t0",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t1",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t0",
+   "text": "학 사냥이라는 말로 도망치라는 뜻을 대신한 마지막 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t1",
+   "text": "학 사냥이라는 말로 도망치라는 뜻을 대신한 마지막 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t0",
+   "text": "이념의 이름으로 적이 된 두 사람 사이에, 함께 학을 길렀던 어린 날의 기억이 다리를 놓지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t1",
+   "text": "이념의 이름으로 적이 된 두 사람 사이에, 함께 학을 길렀던 어린 날의 기억이 다리를 놓지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t0",
+   "text": "황순원은 총소리나 다짐 대신 하늘로 날아오르는 학 몇 마리로 이야기를 맺습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t1",
+   "text": "황순원은 총소리나 다짐 대신 하늘로 날아오르는 학 몇 마리로 이야기를 맺습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t0",
+   "text": "미움을 꾸짖지 않고, 사람 안에 남은 순한 마음을 믿어 보는 그의 문학이 가장 짧게 담긴 단편이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t1",
+   "text": "미움을 꾸짖지 않고, 사람 안에 남은 순한 마음을 믿어 보는 그의 문학이 가장 짧게 담긴 단편이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t0",
+   "text": "오늘의 문인, 하인리히 하이네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t1",
+   "text": "오늘의 문인, 하인리히 하이네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t0",
+   "text": "천칠백구십칠 년 십이 월 십삼 일 라인강 가 뒤셀도르프의 유대인 상인 집안에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t1",
+   "text": "천칠백구십칠 년 십이 월 십삼 일 라인강 가 뒤셀도르프의 유대인 상인 집안에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t0",
+   "text": "장사에 실패하고 법학을 공부했지만, 천팔백이십칠 년 시집 노래의 책으로 단숨에 이름을 얻었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t1",
+   "text": "장사에 실패하고 법학을 공부했지만, 천팔백이십칠 년 시집 노래의 책으로 단숨에 이름을 얻었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t0",
+   "text": "천팔백삼십일 년 파리로 건너가 망명객으로 살았고, 마지막 여덟 해는 병으로 그가 매트리스 무덤이라 부른 침대에 누워 지내다 파리에서 숨졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t1",
+   "text": "천팔백삼십일 년 파리로 건너가 망명객으로 살았고, 마지막 여덟 해는 병으로 그가 매트리스 무덤이라 부른 침대에 누워 지내다 파리에서 숨졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t0",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t1",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t0",
+   "text": "이백사십이 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t1",
+   "text": "이백사십이 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t0",
+   "text": "영어 사전의 새뮤얼 존슨, 런던에서 세상을 떠나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t1",
+   "text": "영어 사전의 새뮤얼 존슨, 런던에서 세상을 떠나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t0",
+   "text": "천칠백팔십사 년 오늘, 영국 문인 새뮤얼 존슨이 런던에서 숨을 거두었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t1",
+   "text": "천칠백팔십사 년 오늘, 영국 문인 새뮤얼 존슨이 런던에서 숨을 거두었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t0",
+   "text": "천칠백오십오 년 펴낸 영어 사전으로 영어의 낱말과 쓰임을 정리했고, 웨스트민스터 사원에 묻혔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t1",
+   "text": "천칠백오십오 년 펴낸 영어 사전으로 영어의 낱말과 쓰임을 정리했고, 웨스트민스터 사원에 묻혔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t0",
+   "text": "백육십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t1",
+   "text": "백육십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t0",
+   "text": "니벨룽겐의 극작가 프리드리히 헤벨, 빈에서 숨지다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t1",
+   "text": "니벨룽겐의 극작가 프리드리히 헤벨, 빈에서 숨지다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t0",
+   "text": "천팔백육십삼 년 오늘, 독일 극작가 프리드리히 헤벨이 오스트리아 빈에서 쉰 살로 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t1",
+   "text": "천팔백육십삼 년 오늘, 독일 극작가 프리드리히 헤벨이 오스트리아 빈에서 쉰 살로 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t0",
+   "text": "비극 유디트와 마리아 막달레나, 삼부작 니벨룽겐을 남겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t1",
+   "text": "비극 유디트와 마리아 막달레나, 삼부작 니벨룽겐을 남겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

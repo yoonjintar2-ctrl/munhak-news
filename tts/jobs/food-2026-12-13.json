@@ -1,0 +1,112 @@
+{
+ "name": "food-2026-12-13",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "백석의 시 여우난골족, 명절날 큰집에 퍼지던 인절미 냄새 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "백석의 시 여우난골족, 명절날 큰집에 퍼지던 인절미 냄새 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "명절날, 아이는 엄마 아빠를 따라 큰집으로 갑니다. 고모들과 사촌들이 줄줄이 모여들지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "명절날, 아이는 엄마 아빠를 따라 큰집으로 갑니다. 고모들과 사촌들이 줄줄이 모여들지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "안간에서는 인절미와 송구떡, 콩가루차떡 냄새가 퍼져 나옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "안간에서는 인절미와 송구떡, 콩가루차떡 냄새가 퍼져 나옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "인절미는 찐 찹쌀을 떡메로 여럿이 번갈아 쳐서, 콩고물을 묻혀 만드는 떡이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "인절미는 찐 찹쌀을 떡메로 여럿이 번갈아 쳐서, 콩고물을 묻혀 만드는 떡이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "인조가 피란길에 맛본 임씨네 떡이라 임절미가 됐다는 이야기도 전하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "인조가 피란길에 맛본 임씨네 떡이라 임절미가 됐다는 이야기도 전하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "떡 치는 소리와 고물 냄새 속에 잠들던 그 밤이, 시인에게는 가장 따뜻한 고향이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "떡 치는 소리와 고물 냄새 속에 잠들던 그 밤이, 시인에게는 가장 따뜻한 고향이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "작품 속 다른 음식 이야기는 오늘 문학늬우스에서 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "작품 속 다른 음식 이야기는 오늘 문학늬우스에서 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
