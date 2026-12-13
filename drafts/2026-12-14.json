@@ -1,0 +1,637 @@
+{
+ "date": "2026-12-14",
+ "no": 32,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 열나흘, 월요일 아침입니다. 오늘은 '오래 들여다보는 마음'을 골랐어요. 풀꽃은 자세히 보아야 예쁘고, 눈 내리는 저녁의 빵과 포도주는 문턱을 넘어선 나그네에게만 빛나지요. 1분 문학은 허랑방탕한 남편을 남장한 아내가 바로잡는 「이춘풍전」과, 누에알을 찾아 세상 끝 일본까지 간 사내의 「비단」이에요.",
+ "sentence": {
+  "text": "자세히 보아야 예쁘다 / 오래 보아야 사랑스럽다 / 너도 그렇다",
+  "speaker": "시적 화자",
+  "work": "풀꽃",
+  "writer": "나태주",
+  "year": 2002,
+  "origin": "국내",
+  "meaning": "한눈에 띄지 않는 것도 가까이, 오래 보면 그 아름다움이 드러난다는 말입니다. 마지막 줄에서 그 눈길이 풀꽃에서 '너'에게로 옮겨 가며, 누구나 그렇게 보아 줄 만한 사람이라고 다독이지요.",
+  "context": "초등학교 교장이던 시인이 아이들과 풀꽃 그림을 그리던 일에서 나왔다고 알려진 짧은 시예요. 2012년 광화문글판에 걸리며 널리 사랑받았고, 시인에게는 '풀꽃 시인'이라는 이름이 붙었습니다.",
+  "craft": "'보아야'를 두 번 되풀이해 시선이 머무는 시간을 늘리고, 셋째 줄 '너도 그렇다'에서 대상을 갑자기 바꿉니다. 풀꽃 이야기인 줄 알았던 독자가 어느새 자기 이야기를 듣게 되는 반전이지요.",
+  "sources": [
+   "https://m.seoul.co.kr/news/2020/03/31/20200331022003",
+   "https://www.khan.co.kr/article/201707142152005",
+   "https://hangyo.com/mobile/article.html?no=46391"
+  ]
+ },
+ "poem": {
+  "title": "어느 겨울 저녁",
+  "title_orig": "Ein Winterabend",
+  "writer": "게오르크 트라클",
+  "year": 1913,
+  "origin": "국외",
+  "book": "1913년 잡지 『브레너』에 처음 싣고, 고쳐 쓴 글을 1915년 시집 『꿈속의 제바스티안』에 실음. 세 연 전문",
+  "public_domain": true,
+  "translator": "금로동 옮김",
+  "orig_lang": "독일어",
+  "lines": [
+   "눈이 창가에 내려앉고",
+   "저녁 종이 길게 울릴 때,",
+   "많은 이에게 식탁이 차려지고",
+   "집은 잘 갖추어져 있다.",
+   "",
+   "떠도는 길 위의 어떤 이는",
+   "어두운 오솔길을 지나 문 앞에 닿는다.",
+   "은총의 나무가 금빛으로 꽃핀다,",
+   "땅의 서늘한 수액을 길어 올려.",
+   "",
+   "나그네가 조용히 들어선다.",
+   "고통이 문턱을 돌로 굳혀 놓았다.",
+   "그때 맑은 빛 속에 반짝인다,",
+   "식탁 위의 빵과 포도주가."
+  ],
+  "lines_orig": [
+   "Wenn der Schnee ans Fenster fällt,",
+   "Lang die Abendglocke läutet,",
+   "Vielen ist der Tisch bereitet",
+   "Und das Haus ist wohlbestellt.",
+   "",
+   "Mancher auf der Wanderschaft",
+   "Kommt ans Tor auf dunklen Pfaden.",
+   "Golden blüht der Baum der Gnaden",
+   "Aus der Erde kühlem Saft.",
+   "",
+   "Wanderer tritt still herein;",
+   "Schmerz versteinerte die Schwelle.",
+   "Da erglänzt in reiner Helle",
+   "Auf dem Tische Brot und Wein."
+  ],
+  "img": "img/2026-12-14-poem.jpg",
+  "video": "img/2026-12-14-poem.mp4",
+  "alt": "눈 내리는 저녁, 불 켜진 집의 열린 문 앞에 외투 차림의 나그네가 모자를 벗고 들어서려 한다. 창가에 눈송이가 날리고, 안쪽 식탁 위에 빵 한 덩이와 포도주 잔이 놓여 있다",
+  "ai": "A tired traveler in a long winter coat, holding his hat in his right hand, pauses at the open door of a warmly lit country house on a snowy evening. Inside, a wooden table with a loaf of bread and a glass of red wine. Snow falling past the window, a small bell tower far away.",
+  "analysis": "오스트리아 잘츠부르크 출신 트라클이 스물여섯 무렵 쓴 시입니다. 첫 연은 눈과 종소리, 차려진 식탁으로 누구나 아는 겨울 저녁을 그리고, 둘째 연부터 어두운 길을 걸어온 나그네를 문 앞에 세우지요. 고통으로 굳은 문턱을 넘는 순간에야 빵과 포도주가 '맑은 빛'으로 빛납니다. 철학자 하이데거가 1950년 강연 「언어」에서 이 시 한 편을 붙들고 말이 무엇인지 풀었고, 안톤 베베른도 곡을 붙였어요.",
+  "oneline": "추운 길을 오래 걸어 본 사람에게만 식탁의 빵이 그렇게 환하게 보이는 거겠지요.",
+  "sources": [
+   "https://www.lieder.net/lieder/get_text.html?TextId=15917",
+   "https://www.gutenberg.org/etext/29006",
+   "https://www2.cpdl.org/wiki/index.php/Ein_Winterabend_(Anton_Webern)",
+   "https://myweb.uiowa.edu/fsboos/questions/heidegger.html"
+  ]
+ },
+ "novel": {
+  "title": "역마",
+  "title_orig": "驛馬",
+  "writer": "김동리",
+  "year": 1948,
+  "origin": "국내",
+  "where": "1948년 발표한 단편. 경상도와 전라도가 만나는 섬진강 가 화개장터",
+  "quote": "화개장터의 냇물은 길과 함께 세 갈래로 나 있었다.",
+  "translator": null,
+  "img": "img/2026-12-14-novel.jpg",
+  "video": "img/2026-12-14-novel.mp4",
+  "alt": "강가 장터 어귀의 세 갈래 길, 엿판을 등에 멘 청년이 등을 보인 채 갈림길에 서서 한쪽 길을 바라본다. 주막 처마 아래 장옷 차림의 여인이 손을 들어 배웅하고, 버드나무 가지와 강물이 흔들린다",
+  "ai": "A young Korean man in 1940s rural clothes carries a wooden candy tray on his back by shoulder straps and stands at a three-way fork of dirt roads by a river market town. An older woman in a white Korean hanbok, short jeogori jacket and long full chima skirt, no sash, waves goodbye from under a tavern eave. Willow branches, river, distant mountains.",
+  "context": "소설의 첫 문장입니다. 전라도 쪽에서 오는 물과 경상도 쪽 화개 골짜기에서 내려온 물이 장터에서 만나 섬진강을 따라 흘러가는 풍경이지요. 장터 주막의 아들 성기는 떠돌이 '역마살'을 타고났다는 말을 들으며 자랍니다.",
+  "analysis": "세 갈래 길은 그저 풍경이 아니라 성기 앞에 놓인 운명의 갈림길이에요. 어머니 옥화는 아들을 붙잡아 두려 하지만, 성기가 마음을 준 처녀 계연이 알고 보니 이모였다는 사실이 드러나며 모든 것이 어긋나지요. 김동리는 비극을 울부짖지 않고, 끝내 엿판을 메고 길을 나서는 성기의 콧노래로 운명을 받아들이는 사람을 그렸습니다.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0036599",
+   "https://sgsg.hankyung.com/article/2008111899351",
+   "https://knnews.co.kr/news/articleView.php?idxno=365035"
+  ]
+ },
+ "writer": {
+  "name": "김동리",
+  "life": "1913–1995",
+  "bio": "1913년 경북 경주에서 태어났고 본명은 김시종입니다. 1935년 「화랑의 후예」로 등단해 이듬해 「무녀도」를 내놓았지요. 무속과 불교, 떠도는 사람들의 운명을 파고들며 '순수문학'의 길을 고집했고, 서라벌예대와 중앙대에서 많은 작가를 길러 냈습니다. 1995년 6월 세상을 떠났어요.",
+  "works": [
+   "무녀도",
+   "등신불",
+   "사반의 십자가"
+  ],
+  "link": "오늘의 소설 구절 「역마」를 썼습니다. 운명을 거스르지 못하는 사람의 슬픔을 가장 서정적으로 그린 단편으로 꼽히지요.",
+  "img": "img/2026-12-14-writer.png",
+  "alt": "얼굴 세부 없이 그린, 짧은 머리에 두루마기를 입은 사내가 강가 버드나무 아래 서서 먼 갈림길을 바라보는 옆모습 실루엣 펜화",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0008984",
+   "https://m.seoul.co.kr/news/1995/06/19/19950619013001",
+   "https://en.wikipedia.org/wiki/Kim_Dongni"
+  ]
+ },
+ "classic": {
+  "title": "이춘풍전",
+  "title_orig": "李春風傳",
+  "writer": "작자 미상",
+  "year": "조선 후기",
+  "origin": "국내",
+  "where": "조선 후기 한글 소설. 숙종 때의 서울 다락골과 평양",
+  "oneline": "가산을 탕진한 한량 남편을, 남장한 아내가 평양까지 쫓아가 바로잡는 이야기.",
+  "img": "img/2026-12-14-classic.jpg",
+  "video": "img/2026-12-14-classic.mp4",
+  "alt": "초가 툇마루, 쪽 진 머리의 한복 아내가 등잔 아래 바느질을 하고, 갓을 삐딱하게 쓴 남편이 술병을 든 채 대문 밖으로 나서며 손을 흔든다. 등잔불이 흔들리고 담장 너머 나무가 바람에 일렁인다",
+  "ai": "Two people at a modest Korean thatched house at dusk: a hardworking wife in a Korean hanbok, short jeogori jacket and long full chima skirt, no sash, sits sewing cloth under an oil lamp on the wooden veranda, while her carefree husband in a white durumagi coat and black gat hat, holding a wine bottle in his right hand, waves as he walks out the gate.",
+  "story": [
+   "숙종 시절 서울 다락골에 사는 이춘풍은 넉넉한 집안의 외아들로 자랐습니다. 그러나 부모가 세상을 떠나자 물려받은 재산을 술과 노름, 기생집에 쏟아부었지요. 친구라며 모여든 한량들은 돈이 떨어지자 하나둘 발길을 끊었지요. 몇 해 지나지 않아 곳간은 텅 비었지만, 춘풍은 여전히 '사내가 큰일을 하려면 쓸 때 써야 한다'며 큰소리만 쳤어요.",
+   "아내 김씨는 남편을 탓하는 대신 밤낮으로 바느질품을 팔고 베를 짜 다시 살림을 일으켰습니다. 남의 집 옷을 짓고 혼례 이불을 꿰매며, 한 푼 두 푼 모은 돈으로 논밭까지 다시 사들였어요. 그리고 남편에게서 다시는 주색에 빠지지 않겠다는 다짐을 글로 받아 두었지요. 몇 해 만에 살림이 제법 넉넉해지자, 춘풍의 마음이 다시 들썩이기 시작합니다.",
+   "춘풍은 장사로 큰돈을 벌어 오겠다며 나라 살림을 맡은 호조에서 이천 냥을 빌립니다. 아내가 한사코 말렸지만 듣지 않고 평양으로 떠났지요. 그런데 평양에 닿자마자 이름난 기생 추월에게 홀려 장사는 뒷전이 되었고, 일 년도 못 가 이천 냥은 모두 추월의 손으로 넘어갔어요.",
+   "돈이 떨어지자 추월은 하루아침에 얼굴을 바꿉니다. 춘풍을 제 집 심부름꾼으로 부리며 불 때고 물 긷는 일을 시켰지요. 서울로 돌아가자니 호조 돈을 갚을 길이 없고, 아내 얼굴을 볼 낯도 없었습니다. 한때 서울 한량이라 으스대던 사내는, 찬밥 한 덩이에 고개를 숙이는 신세가 되었습니다.",
+   "서울의 김씨는 소식을 듣고 가만히 있지 않았어요. 마침 이웃의 참판이 평양 감사로 가게 되자, 그 집 어머니를 정성껏 모셔 믿음을 얻습니다. 사정을 들은 참판 댁은 김씨의 뜻을 기특하게 여겼지요. 김씨는 남자 옷으로 갈아입고 감사를 돕는 비장이 되어 평양으로 따라가지요.",
+   "평양에 이른 김 비장은 추월의 집부터 찾아갑니다. 때 묻은 옷으로 물동이를 나르는 남편을 보고도 모른 척했지요. 김 비장은 추월을 관가로 불러 호조 돈을 가로챈 죄를 엄하게 따지고, 춘풍의 돈을 낱낱이 돌려주라고 호령합니다. 그 자리에 불려 나온 춘풍은, 자기를 살려 준 젊은 비장이 누구인지 꿈에도 몰랐어요."
+  ],
+  "ending": "돈을 되찾은 춘풍은 거들먹거리며 서울로 돌아와, 먼저 와 있던 아내에게 평양에서 장사로 큰돈을 벌었다고 큰소리를 칩니다. 그날 밤 김씨가 비장 옷을 차려입고 나타나 평양 일을 꼬치꼬치 묻자, 춘풍은 혼비백산해 엎드리지요. 아내가 웃으며 정체를 밝히자 춘풍은 고개를 들지 못했고, 그 뒤로 마음을 고쳐먹었습니다.",
+  "why": "허세만 가득한 남편 대신 아내가 지혜와 배짱으로 집안을 일으킵니다. 남장한 여인이 남편을 꾸짖는 통쾌한 뒤집기로, 조선 후기 달라진 여성의 모습을 엿보게 하는 풍자 소설이에요.",
+  "scenes": [
+   {
+    "after": 2,
+    "img": "img/2026-12-14-classic-s1.jpg",
+    "video": "img/2026-12-14-classic-s1.mp4",
+    "alt": "평양 기생집 마루, 화려한 머리 장식의 기생이 부채를 펴 들고 웃고, 갓 쓴 사내가 엽전 꾸러미를 내밀며 넋을 놓고 바라본다. 처마 끝 등롱과 매화 가지가 흔들린다",
+    "ai": "Two people on the veranda of an elegant traditional Korean house in old Pyongyang: a glamorous gisaeng in a colorful Korean hanbok, short jeogori jacket and long full chima skirt, no sash, with an ornate hair ornament, smiles and holds an open folding fan, while a smitten man in a durumagi coat and black gat hat holds out a string of old brass coins in his right hand. Hanging lanterns, plum blossom branch."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-14-classic-s2.jpg",
+    "video": "img/2026-12-14-classic-s2.mp4",
+    "alt": "기생집 뒷마당, 낡은 옷의 사내가 물지게를 지고 고개를 숙인 채 걷고, 툇마루의 기생이 팔짱을 끼고 내려다본다. 장독대와 빨래, 아궁이 연기가 피어오른다",
+    "ai": "Two people in the backyard of a traditional Korean house: a humbled man in worn shabby white clothes and no hat carries two water buckets on a wooden yoke over his shoulders, head bowed, while a gisaeng in a Korean hanbok, short jeogori jacket and long full chima skirt, no sash, stands on the veranda with arms folded looking down at him. Earthenware jars, laundry line, smoke from a stove."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-14-classic-s3.jpg",
+    "video": "img/2026-12-14-classic-s3.mp4",
+    "alt": "관가 마당, 전립을 쓰고 군복 차림을 한 젊은 비장이 대청에서 손을 뻗어 호령하고, 마당에 선 기생이 놀라 고개를 숙인다. 한쪽에 낡은 옷의 사내가 멍하니 서 있고 깃발이 펄럭인다",
+    "ai": "Three people in the courtyard of a Joseon government office: a slender young military officer in a dark Joseon military uniform and a wide black brimmed jeollip hat stands on the raised wooden hall pointing sternly, a gisaeng in a Korean hanbok, short jeogori jacket and long full chima skirt, no sash, bows her head in the courtyard, and a shabby man stands aside in amazement. Flags flutter."
+   }
+  ],
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0046274",
+   "https://ko.wikisource.org/wiki/%EC%9D%B4%EC%B6%98%ED%92%8D%EC%A0%84_(%EA%B5%AD%EB%A6%BD%ED%95%9C%EA%B8%80%EB%B0%95%EB%AC%BC%EA%B4%80)"
+  ]
+ },
+ "modern": {
+  "title": "비단",
+  "title_orig": "Seta",
+  "writer": "알레산드로 바리코",
+  "year": 1996,
+  "origin": "국외",
+  "where": "1996년 이탈리아에서 나온 짧은 장편. 1860년대 프랑스 남부의 마을 라빌디외와 일본",
+  "translator": "금로동 옮김",
+  "oneline": "누에알을 사러 세상 끝 일본까지 간 사내가, 말 한마디 나누지 못한 여인을 평생 그리워한 이야기.",
+  "img": "img/2026-12-14-modern.jpg",
+  "video": "img/2026-12-14-modern.mp4",
+  "alt": "다다미방, 상인 차림의 서양 사내가 무릎을 꿇고 앉았고, 맞은편 기모노 차림의 젊은 여인이 찻잔을 건네며 그를 바라본다. 장지문 너머 대숲이 흔들리고 찻잔에서 김이 오른다",
+  "ai": "Two people in a quiet traditional Japanese tatami room in the 1860s: a Western silk merchant in a dark 19th-century travel coat kneels formally, and opposite him a young woman in an elegant kimono offers him a small tea cup with both hands while gazing at him. Sliding paper doors open to a bamboo grove, steam rising from the cup.",
+  "story": [
+   "1861년, 프랑스 남부의 작은 마을 라빌디외. 에르베 종쿠르는 누에알을 사다가 마을의 비단 공장들에 대는 일을 했습니다. 그런데 유럽의 누에에 병이 번져 알이 모두 못 쓰게 되자, 마을의 실력자 발다비우는 그에게 세상 끝에 있는 나라, 일본으로 가라고 해요. 그곳 누에알은 아직 건강하다는 것이었지요. 지도에도 제대로 나오지 않던, 외국인에게 문을 거의 닫아 둔 나라였습니다.",
+   "에르베는 아내 엘렌을 두고, 기차와 말과 배를 갈아타며 석 달 넘게 걸어 일본에 닿습니다. 산속 마을의 주인 하라 케이와 거래를 하던 날, 그는 하라 곁에 앉은 한 여인을 보게 돼요. 동양 사람의 눈매가 아닌, 아주 젊은 여인이었습니다. 여인은 찻잔을 건네며 그를 오래 바라보았지요. 둘은 한마디도 나누지 않았고, 서로의 말을 알지도 못했습니다.",
+   "누에알을 싣고 돌아오자 마을은 다시 비단을 짰습니다. 그러나 에르베는 그 눈빛을 잊지 못해 이듬해에도 일본으로 떠나요. 두 번째 길에 여인은 그의 손에 작은 쪽지를 몰래 쥐여 주었습니다. 일본 글자를 읽을 수 없던 그는 리옹에 사는 일본 여인 블랑슈 부인을 찾아가 뜻을 물었지요. 쪽지에는 '돌아오세요, 아니면 저는 죽을 거예요'라고 적혀 있었습니다.",
+   "몇 해 뒤 다시 찾아간 일본은 내전에 휩싸여 있었어요. 하라의 마을은 불타 사라졌고, 에르베는 여인을 끝내 찾지 못한 채 서둘러 사 온 누에알마저 돌아오는 길에 모두 잃었습니다. 누에알이 없으니 마을의 비단 공장들도 어려움을 겪었지요. 그 뒤로 그는 다시는 길을 떠나지 않았어요.",
+   "에르베는 엘렌과 조용히 살았습니다. 정원을 가꾸고, 호숫가를 걷고, 아내 곁에서 책을 읽었지요. 그러던 어느 날 일본 글자로 빼곡한 긴 편지가 도착합니다. 블랑슈 부인이 옮겨 읽어 준 편지는 여인의 목소리로, 우리는 다시 만나지 못할 것이니 이제는 서로를 놓아주자고 말하고 있었어요.",
+   "세월이 흘러 엘렌이 병으로 먼저 세상을 떠납니다. 에르베는 아내가 좋아하던 정원을 홀로 거닐며 몇 번이고 그 편지를 다시 읽었지요. 그러다 아내의 무덤가에 선 에르베는 문득 이상한 것을 깨닫고, 그 편지를 들고 다시 블랑슈 부인의 집 문을 두드렸어요."
+  ],
+  "ending": "블랑슈 부인은 마침내 털어놓습니다. 그 편지를 부른 사람은 일본의 여인이 아니라 엘렌이었다고요. 남편의 마음이 어디에 가 있는지 알았던 엘렌은, 그가 그리워하는 여인이 되어 한 번이라도 그 사랑을 건네고 싶어 부인에게 일본 글로 받아 적게 했던 것이었지요. 에르베는 남은 날들을 호숫가에 앉아 바람에 흔들리는 물을 바라보며 보냈습니다.",
+  "why": "백 쪽 남짓한 짧은 소설이 소리 내어 읽는 노래처럼 같은 문장을 되풀이하며 흘러갑니다. 먼 곳의 사랑을 좇는 동안 곁의 사랑을 보지 못한 사내의 이야기지요.",
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-14-modern-s1.jpg",
+    "video": "img/2026-12-14-modern-s1.mp4",
+    "alt": "눈 덮인 고개, 외투에 털모자를 쓴 서양 사내가 짐을 실은 말의 고삐를 잡고 오른쪽으로 걸어간다. 먼 산과 침엽수, 바람에 흩날리는 눈발",
+    "ai": "A lone Western traveler in a heavy 19th-century overcoat and fur hat walks to the right through a snowy mountain pass, leading a pack horse loaded with bags by its reins in his right hand. Pine trees, distant snowy peaks, wind-blown snow."
+   },
+   {
+    "after": 2,
+    "img": "img/2026-12-14-modern-s2.jpg",
+    "video": "img/2026-12-14-modern-s2.mp4",
+    "alt": "작은 방, 머리를 틀어 올린 중년 여인이 탁자 앞에서 쪽지를 펴 들고 읽어 주고, 맞은편 외투 차림의 사내가 몸을 앞으로 숙여 귀를 기울인다. 등잔불과 커튼이 흔들린다",
+    "ai": "Two people in a small dim 19th-century parlor in Lyon: a calm middle-aged woman with her hair in a neat bun, wearing a dark dress, holds a small paper note in both hands and reads it aloud at a table, while a Western man in a dark coat leans forward intently listening. Oil lamp, curtain, teapot."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-14-modern-s3.jpg",
+    "video": "img/2026-12-14-modern-s3.mp4",
+    "alt": "호숫가 정원 벤치, 긴 치마 차림의 여인이 책을 펴 들고 앉았고 곁의 사내가 먼 물을 바라본다. 버드나무 가지와 잔물결, 날아가는 새",
+    "ai": "Two people on a garden bench by a calm lake in 19th-century southern France: a gentle woman in a long pleated skirt and a shawl reads an open book in her hands, and a man in a waistcoat beside her gazes far across the water. Willow branches, ripples, a bird flying."
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.com/wiki/Silk_(novel)",
+   "https://www.studenti.it/seta-riassunto-significato-personaggi-romanzo-di-baricco.html",
+   "https://www.goodreads.com/book/show/91887"
+  ]
+ },
+ "trivia": [
+  {
+   "q": "김동리의 「역마」 무대인 화개장터는 경상도와 전라도가 만나는 섬진강 가에 있다.",
+   "a": "O",
+   "why": "경남 하동군 화개면에 있어요. 강 하나를 사이에 두고 전남 구례와 마주해, 두 지방 사람들이 함께 장을 보던 곳이지요."
+  },
+  {
+   "q": "트라클의 시 「어느 겨울 저녁」은 하이데거가 강연 「언어」에서 붙들고 풀어 읽은 시다.",
+   "a": "O",
+   "why": "1950년 강연에서 하이데거는 이 세 연짜리 시 한 편을 처음부터 끝까지 읽으며 '말이 말한다'는 생각을 펼쳤어요."
+  },
+  {
+   "q": "사람으로는 처음 남극점에 닿은 이는 영국의 로버트 스콧이다.",
+   "a": "X",
+   "why": "1911년 12월 14일 노르웨이의 로알 아문센 일행이 먼저 닿았어요. 스콧 일행은 약 다섯 주 뒤 도착해 아문센이 남긴 천막을 보았지요."
+  }
+ ],
+ "trivia_sources": [
+  "https://encykorea.aks.ac.kr/Article/E0036599",
+  "https://myweb.uiowa.edu/fsboos/questions/heidegger.html",
+  "https://www.history.com/this-day-in-history/december-14/amundsen-reaches-south-pole"
+ ],
+ "calendar": "1911년 12월 14일 — 노르웨이의 로알 아문센 일행, 사람으로는 처음 남극점에 닿다(오늘의 사나이)",
+ "calendar_sources": [
+  "https://snl.no/Roald_Amundsen",
+  "https://frammuseum.no/polar-history/expeditions/the-third-fram-expedition-1910-1914/"
+ ],
+ "onthisday": [
+  {
+   "year": "1895",
+   "title": "「자유」의 시인 폴 엘뤼아르, 생드니에서 태어나다",
+   "body": "1895년 오늘, 프랑스 시인 폴 엘뤼아르가 파리 북쪽 생드니에서 태어났습니다. 초현실주의 운동에 함께했고, 2차 대전 때 쓴 시 「자유」는 저항하는 사람들 사이에 몰래 퍼져 나갔지요.",
+   "sources": [
+    "https://www.poetryfoundation.org/poets/paul-eluard",
+    "https://poets.org/poet/paul-eluard",
+    "https://www.larousse.fr/encyclopedie/personnage/Eug%C3%A8ne_Grindel_dit_Paul_%C3%89luard/117963"
+   ]
+  },
+  {
+   "year": "1916",
+   "title": "「제비뽑기」의 셜리 잭슨, 샌프란시스코에서 태어나다",
+   "body": "1916년 오늘, 미국 작가 셜리 잭슨이 샌프란시스코에서 태어났습니다. 1948년 『뉴요커』에 실은 단편 「제비뽑기」로 항의 편지가 쏟아질 만큼 큰 파문을 일으켰고, 『힐 하우스의 유령』을 남겼지요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shirley_Jackson",
+    "https://interestingliterature.com/2015/12/december-14-in-literary-history-shirley-jackson-born/",
+    "https://www.mentalfloss.com/literature/11-facts-about-shirley-jacksons-lottery"
+   ]
+  }
+ ],
+ "man": {
+  "kind": "탐험가",
+  "name": "로알 아문센 (Roald Amundsen)",
+  "sub": "노르웨이 · 1872–1928 · 처음으로 남극점을 밟은 사나이",
+  "img": "img/2026-12-14-man.jpg",
+  "video": "img/2026-12-14-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "끝없는 설원, 털옷과 털모자 차림의 탐험가가 개썰매 곁에 서서 깃대를 눈에 꽂고 정면을 바라본다. 뒤로 썰매 개들과 작은 천막, 바람에 깃발이 펄럭이고 눈발이 날린다(실제 인물 아님)",
+  "ai": "A polar explorer in thick fur clothing and a fur hat stands beside a wooden dog sled on an endless snowfield, planting a flagpole with a plain flag into the snow, facing the viewer. Sled dogs, a small tent behind, blowing snow. Seen from a moderate distance, no facial detail, no logos.",
+  "bio": "1872년 노르웨이에서 태어났습니다. 어머니 뜻대로 의학을 공부하다 그만두고 바다로 나갔지요. 소년 시절부터 극지 탐험가를 꿈꿔 일부러 창문을 열고 자며 추위를 견디는 연습을 했다고 전합니다. 이누이트에게 개썰매와 털옷 쓰는 법을 배운 꼼꼼한 준비로, 남극점에 가장 먼저 닿았어요.",
+  "feats": [
+   {
+    "when": "1903–1906",
+    "text": "작은 배 그외아 호를 이끌고, 대서양에서 태평양으로 북극 바다를 빠져나가는 '북서 항로'를 처음 배로 지나갔습니다."
+   },
+   {
+    "when": "1911.12.14",
+    "text": "동료 네 명, 개썰매와 함께 남극점에 닿아 노르웨이 깃발을 꽂았어요. 영국 스콧 일행보다 약 다섯 주 앞섰지요."
+   },
+   {
+    "when": "1926",
+    "text": "비행선 노르게 호를 타고 북극점 위를 날아, 두 극지를 모두 다녀온 첫 사람들 가운데 하나가 되었습니다."
+   },
+   {
+    "when": "1928",
+    "text": "북극에서 조난한 이탈리아 비행선 탐험대를 구하러 비행기에 올랐다가, 바렌츠해 위에서 소식이 끊겼어요."
+   }
+  ],
+  "sources": [
+   "https://snl.no/Roald_Amundsen",
+   "https://www.ebsco.com/research-starters/history/amundsen-reaches-south-pole",
+   "https://frammuseum.no/polar-history/expeditions/the-third-fram-expedition-1910-1914/",
+   "https://thecanadianencyclopedia.ca/en/article/roald-amundsen",
+   "https://svalbardmuseum.no/en/amundsens-and-nobiles-airship-voyages"
+  ]
+ },
+ "go": {
+  "title": "「일지매의 마지막 한 수」 백288",
+  "game": "제3회 응씨배 세계프로바둑선수권 결승 5번기 제4국 (유창혁-요다 노리모토)",
+  "date": "1996-11-06",
+  "black": "요다 노리모토 9단",
+  "white": "유창혁 9단",
+  "result": "백 289수 5점 승",
+  "moves": "pd dp qp dd oq qj fc cf db cc ic qm cn cl fp dn dm cm dq co cq qg bn bo en do nd hq fr kq fe lc le jc jd kd jb ke kc kb jc ld pg qf pf qe pe kg qh rh ph ri qd je re sf mq ro qo rp rq qq qr sq pq qn dg cg dh ci ho ko km lr jp kp ir iq hr gq gr io in jn jm hn im go ch bh bi bj di cj df de cb mb ob hp ki he ee ih bg ai bc bd dc ce pl rr on ql bp ao hg ig hf if ij ja ia ka hc nb lf lg kn mo lo lp jq jo kr np nq ln lq lm ll ml lk hm hl hk gl ik il jk mk gk fm fq fk eq er gi nl el em fo jj kk kj ek fl fj kl mg cd mi nh li lj oj nj ni mm pb oc oa rb qq be bf ad po pp me ed ag rq ha ib qq eo ep rq bq br qq pr ok oo om nn pn mn lo op ol ne nf md mf rf rg rd fg ge gf hd ie aq qb ra rq rs dj fh hh hj gj ei sg qc na pi pj of ng oh ip jr gn se af dl dk ae jh eg fi mh lh ss nk mj gh eh ej ef gg cp ap pc pa qa nc mc qi oi og kh ji ii hi ff fn gm jl ml nm qs sr id mp no",
+  "from": 280,
+  "to": 289,
+  "key": 288,
+  "key_label": "N4",
+  "lead": "'바둑 올림픽' 응씨배에서, 한국은 이 판으로 세 대회 연속 우승을 이어 갔습니다.",
+  "body": [
+   "응씨배는 4년에 한 번 열려 '바둑 올림픽'이라 불렸어요. 1회 조훈현, 2회 서봉수가 우승컵을 가져온 뒤, 3회 결승에는 날카로운 공격으로 '일지매'라 불린 유창혁이 올랐지요. 상대는 일본의 요다 노리모토 9단이었습니다.",
+   "첫 판을 내준 유창혁은 내리 두 판을 이기고 이 제4국에서 백을 잡았어요. 판 위 번호는 280수부터 끝 289수까지, 동그라미는 유창혁의 마지막 돌 백288입니다. 끝내기까지 집을 흘리지 않았고, 응씨배 방식대로 '점'으로 세어 5점을 앞섰지요. 먼저 두는 흑이 백에게 얹어 주는 '덤'이 8점인 규칙이었어요.",
+   "이 판으로 유창혁은 3승 1패, 응씨배 우승컵을 들었습니다."
+  ],
+  "lit": "「역마」의 성기가 세 갈래 길에서 한 길을 골랐다면, 일지매는 수많은 갈래 가운데 이기는 길 하나를 끝까지 짚어 갔네요.",
+  "sources": [
+   "https://www.go4go.net/go/games/finals/1996",
+   "https://homepages.cwi.nl/~aeb/go/games/games/Ing",
+   "https://en.wikipedia.org/wiki/Norimoto_Yoda",
+   "https://github.com/yenw/computer-go-dataset (기보: Professional/pro1940-1999.zip → pro1940-1999.txt, GN[1996-11-06c] PB[Yoda Norimoto] PW[Yu Ch'ang-hyeok] KM[8.0] RE[W+5], 289수 — 같은 결승 KM[8.0] 대국: 1996-10-04 W+3(요다 백), 1996-10-06 W+3(유창혁 백), 1996-11-04 B+5(유창혁 흑))"
+  ]
+ },
+ "food": {
+  "name": "국밥",
+  "work": "긍정적인 밥",
+  "writer": "함민복",
+  "year": "1996",
+  "where": "1990년대, 강화도 바닷가에 살던 가난한 시인의 셈법",
+  "img": "img/2026-12-14-food.jpg",
+  "video": "img/2026-12-14-food.mp4",
+  "alt": "장터 국밥집 나무 탁자 위, 뚝배기에 밥을 만 국밥이 김을 올리고, 곁에 깍두기 종지와 숟가락, 굵은 소금 종지와 얇은 시집 한 권이 놓였다. 창밖에 눈발이 날린다",
+  "ai": "On a worn wooden table in a humble Korean market eatery: a black earthenware ttukbaegi bowl of hot beef soup with rice already in it, steam rising, a small dish of cubed radish kimchi, a long Korean spoon, a little dish of coarse sea salt, and a thin poetry book. Snow falling outside the window.",
+  "quote": "국밥이 한 그릇인데",
+  "quote_by": "시집 한 권 값 삼천 원을 셈하던 시인",
+  "body": [
+   "함민복의 시 「긍정적인 밥」은 시 한 편, 시집 한 권 값을 셈하는 시입니다. 시집 한 권에 삼천 원이면 들인 공에 비해 헐하다 싶다가도, 그게 국밥 한 그릇 값이라 생각하면 마음이 달라지지요. 시인은 자기 시집이 국밥 한 그릇만큼 사람들 가슴을 덥혀 줄 수 있을지 묻습니다.",
+   "국밥은 뜨거운 국에 밥을 말아 한 그릇에 담아 내는 음식이에요. 사람이 많이 오가는 장터와 길가 주막에서 빨리 차려 빨리 먹을 수 있어 사랑받았고, 조선 후기 장시가 늘어나며 장터 음식으로 자리를 잡았다고 봅니다.",
+   "식은 밥에 뜨거운 국물을 여러 번 부었다 따라 내며 데우는 '토렴'은 국밥집의 오래된 솜씨지요. 고기를 고아 낸 장국밥, 돼지 뼈로 끓인 돼지국밥, 콩나물국밥처럼 고장마다 국물이 다르고, 그만큼 저마다의 '우리 동네 국밥'이 있습니다.",
+   "시는 시집 한 권이 팔리면 시인에게 삼백 원이 돌아온다는 이야기로 이어집니다. 박하다 싶다가도 굵은 소금 한 됫박 값이라 생각하면, 상할 마음 하나 없다고요. 시인의 셈은 늘 밥 한 그릇, 소금 한 줌으로 돌아와 따뜻해집니다."
+  ],
+  "try": "오늘 한술 — 국밥 한 그릇 앞에 앉으면, 첫술은 국물만 떠서 천천히 맛보세요. 몸이 먼저 데워집니다.",
+  "sources": [
+   "https://sgsg.hankyung.com/article/2023011308821",
+   "https://m.cafe.daum.net/Boryunglitercil/DI8E/172",
+   "https://www.esquirekorea.co.kr/article/82208",
+   "https://www.munhwa.com/article/11216789"
+  ],
+  "short": {
+   "hook": "함민복의 시 「긍정적인 밥」, 시집 한 권 값을 국밥 한 그릇으로 셈한 이야기예요.",
+   "lines": [
+    "시집 한 권에 삼천 원. 시인은 들인 공에 비해 헐하다고 생각합니다.",
+    "그런데 그게 국밥 한 그릇 값이라 생각하니, 마음이 달라지지요.",
+    "국밥은 뜨거운 국에 밥을 말아 장터와 주막에서 빨리 먹던 음식이에요.",
+    "식은 밥에 뜨거운 국물을 여러 번 부었다 따라 내며 데우는 걸 '토렴'이라고 하지요.",
+    "시집 한 권이 팔리면 시인에게 돌아오는 돈은 삼백 원. 굵은 소금 한 됫박 값이라 생각하면, 상할 마음 하나 없다고 시인은 말합니다.",
+    "내 시가 국밥 한 그릇만큼 누군가의 가슴을 덥혀 줄 수 있을까. 시인의 물음이 오늘 저녁 밥상에 앉습니다."
+   ],
+   "outro": "작품 속 다른 음식 이야기는 오늘 문학늬우스에서 만나요.",
+   "thumb": [
+    "시집 한 권",
+    "국밥 한 그릇"
+   ],
+   "title": "함민복 「긍정적인 밥」 국밥, 시집 한 권 값을 국밥으로 셈한 시인 | 문학 한술 #함민복 #국밥 #한국시 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "나비야 청산 가자 범나비 너도 가자 / 가다가 저물거든 꽃에 들어 자고 가자 / 꽃에서 푸대접하거든 잎에서나 자고 가자",
+   "writer": "작자 미상",
+   "work": "나비야 청산 가자(시조)",
+   "year": "조선",
+   "note": "갈 길이 멀어도 해 저물면 쉬어 가도 괜찮아요. 오늘 머물 작은 자리 하나 마련해 두세요.",
+   "sources": [
+    "https://www.hankyung.com/article/202505231667Q"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "국화야 너는 어이 삼월 동풍 다 지내고 / 낙목한천에 네 홀로 피었느냐 / 아마도 오상고절은 너뿐인가 하노라",
+   "writer": "이정보",
+   "work": "국화야 너는 어이(시조)",
+   "year": "18세기",
+   "note": "남들이 다 핀 뒤에 피어도 늦은 게 아니에요. 오늘은 내 속도를 믿어 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%EA%B5%AD%ED%99%94%EC%95%BC_%EB%84%88%EB%8A%94_%EC%96%B4%EC%9D%B4_%EC%82%BC%EC%9B%94%EB%8F%99%ED%92%8D_%EC%8B%AB%EC%96%B4%ED%95%9C%EB%8B%A4",
+    "https://sgsg.hankyung.com/article/2024092065251"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "호랑이",
+   "text": "간밤에 불던 바람에 눈서리 치단 말가 / 낙락장송이 다 기울어 가노매라 / 하물며 못다 핀 꽃이야 일러 무삼하리오",
+   "writer": "유응부",
+   "work": "간밤에 불던 바람에(시조)",
+   "year": "15세기",
+   "note": "바람 센 날엔 아직 다 피지 못한 것부터 살펴 주세요. 곁의 작은 사람에게 한마디 건네 보세요.",
+   "sources": [
+    "https://sgsg.hankyung.com/article/2025040400891",
+    "https://ko.wikisource.org/wiki/%EA%B8%80%EB%A1%9C%EB%B2%8C_%EC%84%B8%EA%B3%84_%EB%8C%80%EB%B0%B1%EA%B3%BC%EC%82%AC%EC%A0%84/%EC%96%B8%EC%96%B4I%C2%B7%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%95%99%C2%B7%EB%85%BC%EC%88%A0/%EA%B3%A0%EB%A0%A4-%EC%A1%B0%EC%84%A0%EC%9D%98_%EB%AC%B8%ED%95%99/%EC%A1%B0%EC%84%A0_%EC%A0%84%EA%B8%B0_%EB%AC%B8%ED%95%99/%EC%8B%9C%EC%A1%B0_%EB%AC%B8%ED%95%99"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "뭇 새는 높이 날아 사라지고 / 외로운 구름 홀로 한가로이 가네 / 서로 보아도 싫지 않은 건 / 오직 경정산뿐이로구나",
+   "orig": "衆鳥高飛盡 / 孤雲獨去閑 / 相看兩不厭 / 只有敬亭山",
+   "translator": "금로동 옮김",
+   "writer": "이백",
+   "work": "독좌경정산(獨坐敬亭山)",
+   "year": "8세기",
+   "note": "다들 떠나 조용해진 자리에도 마주 볼 무언가는 남아 있어요. 오늘은 창밖 산이나 나무를 오래 바라보세요.",
+   "sources": [
+    "https://www.epochtimes.com/gb/7/8/4/n1791678.htm",
+    "https://chinesepoemsinenglish.blogspot.com/2008/04/li-bai-sitting-alone-at-mount-jingting.html?m=0"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "홀로 깊은 대숲에 앉아 / 거문고 타다 길게 휘파람 부네 / 숲이 깊어 아무도 모르는데 / 밝은 달이 와서 비추어 주네",
+   "orig": "獨坐幽篁裏 / 彈琴復長嘯 / 深林人不知 / 明月來相照",
+   "translator": "금로동 옮김",
+   "writer": "왕유",
+   "work": "죽리관(竹里館)",
+   "year": "8세기",
+   "note": "아무도 몰라주는 일에도 비추는 달은 있어요. 오늘은 혼자 즐기는 일 하나에 마음껏 빠져 보세요.",
+   "sources": [
+    "https://eastasiastudent.net/china/classical/wang-wei-bamboo-pavilion/",
+    "https://zh.wikisource.org/wiki/%E8%BC%9E%E5%B7%9D%E9%9B%86_(%E7%8E%8B%E7%B6%AD)"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "꿈을 아느냐 네게 물으면, / 플라타너스, / 너의 머리는 어느덧 파아란 하늘에 젖어 있다.",
+   "writer": "김현승",
+   "work": "플라타너스",
+   "year": 1953,
+   "note": "꿈을 물으면 말 대신 고개를 들어 하늘을 보세요. 오늘 길가 나무 한 그루에게 안부를 물어도 좋아요.",
+   "sources": [
+    "https://m.cafe.daum.net/IDAEMADO/cwGy/681"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "너를 기다리는 동안 / 나는 너에게 가고 있다",
+   "writer": "황지우",
+   "work": "너를 기다리는 동안",
+   "year": 1990,
+   "note": "기다림도 걸음이에요. 오늘 기다리는 일이 있다면, 그쪽으로 한 걸음 마음을 옮겨 두세요.",
+   "sources": [
+    "https://www.workingus.com/?p=409540",
+    "https://en.wikipedia.com/wiki/Hwang_Ji-u"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "한창때는 두 번 오지 않고 / 하루에 새벽은 두 번 없네 / 때를 만나면 힘써 즐길지니 / 세월은 사람을 기다리지 않는다",
+   "orig": "盛年不重來 / 一日難再晨 / 及時當勉勵 / 歲月不待人",
+   "translator": "금로동 옮김",
+   "writer": "도연명",
+   "work": "잡시(雜詩) 제1수",
+   "year": "5세기",
+   "note": "한 해가 저물기 전에, 미뤄 둔 반가운 약속 하나를 오늘 달력에 적어 보세요.",
+   "sources": [
+    "https://zh.wikisource.org/wiki/%E9%99%B6%E6%B7%B5%E6%98%8E%E9%9B%86/%E5%8D%B7%E5%9B%9B",
+    "https://language.chinadaily.com.cn/a/202105/14/WS609de485a31024ad0babde70.html"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "우리가 가진 시간이 짧은 것이 아니라, 많은 시간을 흘려보내는 것이다.",
+   "orig": "Non exiguum temporis habemus, sed multum perdidimus.",
+   "translator": "금로동 옮김",
+   "writer": "세네카",
+   "work": "인생의 짧음에 대하여",
+   "year": "1세기",
+   "note": "오늘 하루에도 시간은 넉넉해요. 흘려보내기 아까운 한 시간을 골라 나를 위해 써 보세요.",
+   "sources": [
+    "https://en.wikipedia.com/wiki/De_Brevitate_Vitae_(Seneca)",
+    "https://sententiaeantiquae.com/tag/time/page/3/"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "우리가 보고 우리가 보이는 모든 것은 / 꿈속의 꿈일 뿐",
+   "orig": "All that we see or seem / Is but a dream within a dream.",
+   "translator": "금로동 옮김",
+   "writer": "에드거 앨런 포",
+   "work": "꿈속의 꿈(A Dream Within a Dream)",
+   "year": 1849,
+   "note": "모든 게 꿈 같다면, 좋은 꿈 쪽을 골라 꾸면 되지요. 오늘은 기분 좋은 상상 하나를 오래 붙들어 보세요.",
+   "sources": [
+    "https://www.poetryfoundation.org/poem/237388",
+    "https://www.eapoe.org/Works/poems/drmwdrma.htm"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "부드러운 비가 오리라, 흙 내음과 함께",
+   "orig": "There will come soft rains and the smell of the ground,",
+   "translator": "금로동 옮김",
+   "writer": "세라 티즈데일",
+   "work": "부드러운 비가 오리라(There Will Come Soft Rains)",
+   "year": 1918,
+   "note": "거친 날 뒤에도 순한 비는 와요. 오늘 저녁엔 창문을 열고 바깥 공기 냄새를 맡아 보세요.",
+   "sources": [
+    "https://en.Wikipedia.com/wiki/There_Will_Come_Soft_Rains_(poem)",
+    "https://nationalpoetryday.co.uk/poem/there-will-come-soft-rains/"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "누가 말했던가, 한 치 풀의 마음으로 / 석 달 봄볕의 은혜를 갚을 수 있다고",
+   "orig": "誰言寸草心 / 報得三春暉",
+   "translator": "금로동 옮김",
+   "writer": "맹교",
+   "work": "유자음(遊子吟)",
+   "year": "8세기 말",
+   "note": "다 갚지 못해도 괜찮아요. 오늘은 부모님이나 나를 길러 준 이에게 짧은 안부 한 통이면 충분해요.",
+   "sources": [
+    "https://chinesepoemsinenglish.blogspot.com/2014/12/meng-jiao-song-of-travelling-son.html",
+    "https://www.cna.com.tw/news/acn/201705140092.aspx"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   9,
+   7
+  ],
+  "words": [
+   {
+    "n": 1,
+    "dir": "across",
+    "r": 0,
+    "c": 2,
+    "a": "엘렌",
+    "clue": "에르베의 아내, 편지의 비밀"
+   },
+   {
+    "n": 2,
+    "dir": "across",
+    "r": 3,
+    "c": 1,
+    "a": "노르웨이",
+    "clue": "아문센의 나라"
+   },
+   {
+    "n": 5,
+    "dir": "across",
+    "r": 5,
+    "c": 2,
+    "a": "김동리",
+    "clue": "「역마」「무녀도」의 소설가"
+   },
+   {
+    "n": 6,
+    "dir": "across",
+    "r": 6,
+    "c": 4,
+    "a": "아문센",
+    "clue": "처음으로 남극점에 닿은 노르웨이 탐험가"
+   },
+   {
+    "n": 8,
+    "dir": "across",
+    "r": 7,
+    "c": 0,
+    "a": "저녁종",
+    "clue": "눈 내릴 때 길게 울리는 것"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 2,
+    "a": "엘뤼아르",
+    "clue": "1895년 12월 14일 태어난 프랑스 시인"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 3,
+    "c": 4,
+    "a": "이탈리아",
+    "clue": "바리코의 나라"
+   },
+   {
+    "n": 4,
+    "dir": "down",
+    "r": 5,
+    "c": 0,
+    "a": "겨울저녁",
+    "clue": "트라클 시의 때"
+   },
+   {
+    "n": 5,
+    "dir": "down",
+    "r": 5,
+    "c": 2,
+    "a": "김시종",
+    "clue": "김동리의 본명"
+   },
+   {
+    "n": 7,
+    "dir": "down",
+    "r": 6,
+    "c": 5,
+    "a": "문턱",
+    "clue": "트라클의 시에서 고통이 돌로 굳힌 곳"
+   }
+  ]
+ }
+}

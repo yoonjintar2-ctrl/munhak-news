@@ -1,0 +1,126 @@
+{
+ "name": "food-2026-12-14",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "함민복의 시 긍정적인 밥, 시집 한 권 값을 국밥 한 그릇으로 셈한 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "함민복의 시 긍정적인 밥, 시집 한 권 값을 국밥 한 그릇으로 셈한 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "시집 한 권에 삼천 원. 시인은 들인 공에 비해 헐하다고 생각합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "시집 한 권에 삼천 원. 시인은 들인 공에 비해 헐하다고 생각합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "그런데 그게 국밥 한 그릇 값이라 생각하니, 마음이 달라지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "그런데 그게 국밥 한 그릇 값이라 생각하니, 마음이 달라지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "국밥은 뜨거운 국에 밥을 말아 장터와 주막에서 빨리 먹던 음식이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "국밥은 뜨거운 국에 밥을 말아 장터와 주막에서 빨리 먹던 음식이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "식은 밥에 뜨거운 국물을 여러 번 부었다 따라 내며 데우는 걸 토렴이라고 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "식은 밥에 뜨거운 국물을 여러 번 부었다 따라 내며 데우는 걸 토렴이라고 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "시집 한 권이 팔리면 시인에게 돌아오는 돈은 삼백 원. 굵은 소금 한 됫박 값이라 생각하면, 상할 마음 하나 없다고 시인은 말합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "시집 한 권이 팔리면 시인에게 돌아오는 돈은 삼백 원. 굵은 소금 한 됫박 값이라 생각하면, 상할 마음 하나 없다고 시인은 말합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "내 시가 국밥 한 그릇만큼 누군가의 가슴을 덥혀 줄 수 있을까. 시인의 물음이 오늘 저녁 밥상에 앉습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "내 시가 국밥 한 그릇만큼 누군가의 가슴을 덥혀 줄 수 있을까. 시인의 물음이 오늘 저녁 밥상에 앉습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t0",
+   "text": "작품 속 다른 음식 이야기는 오늘 문학늬우스에서 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t1",
+   "text": "작품 속 다른 음식 이야기는 오늘 문학늬우스에서 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
