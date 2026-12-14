@@ -682,14 +682,5 @@
     "clue": "김 반장이 꾸리던 곳"
    }
   ]
- },
- "audio": {
-  "classic": "audio/2026-12-12-classic.mp3",
-  "day": "audio/2026-12-12-day.mp3",
-  "modern": "audio/2026-12-12-modern.mp3",
-  "novel": "audio/2026-12-12-novel.mp3",
-  "poem": "audio/2026-12-12-poem.mp3",
-  "sentence": "audio/2026-12-12-sentence.mp3",
-  "writer": "audio/2026-12-12-writer.mp3"
  }
 }
