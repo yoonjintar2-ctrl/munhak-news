@@ -1,0 +1,910 @@
+{
+ "name": "shorts-2026-12-15",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "open_00_t0",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "open_00_t1",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t0",
+   "text": "천구백삼십팔 년, 채만식의 단편 소설. 일본 사람이 되고 싶은 조카가 대학 나온 아저씨를 흉보는, 치숙 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t1",
+   "text": "천구백삼십팔 년, 채만식의 단편 소설. 일본 사람이 되고 싶은 조카가 대학 나온 아저씨를 흉보는, 치숙 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t0",
+   "text": "이야기하는 나는 어려서부터 일본 사람이 하는 가게에서 심부름을 하며 자란 젊은이입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t1",
+   "text": "이야기하는 나는 어려서부터 일본 사람이 하는 가게에서 심부름을 하며 자란 젊은이입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t0",
+   "text": "그는 듣는 이를 붙잡고 하소연하듯 말을 꺼내지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t1",
+   "text": "그는 듣는 이를 붙잡고 하소연하듯 말을 꺼내지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t0",
+   "text": "세상에 우리 아저씨처럼 딱한 사람은 다시 없을 거라고, 대학까지 나온 사람이 어쩌면 저렇게 어리석을 수가 있느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t1",
+   "text": "세상에 우리 아저씨처럼 딱한 사람은 다시 없을 거라고, 대학까지 나온 사람이 어쩌면 저렇게 어리석을 수가 있느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t0",
+   "text": "아저씨는 일본까지 건너가 대학을 마친 사람이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t1",
+   "text": "아저씨는 일본까지 건너가 대학을 마친 사람이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t0",
+   "text": "그런데 돌아와서는 돈 벌 궁리는커녕 사회주의라는 것을 하다가 붙잡혀 다섯 해 동안 감옥살이를 했고, 나올 때는 폐병까지 얻어 왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t1",
+   "text": "그런데 돌아와서는 돈 벌 궁리는커녕 사회주의라는 것을 하다가 붙잡혀 다섯 해 동안 감옥살이를 했고, 나올 때는 폐병까지 얻어 왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t0",
+   "text": "젊은 시절 아주머니를 두고 신식 여자와 살림을 차리기도 했던 아저씨를, 아주머니는 남의 집 일과 바느질품으로 먹이고 약을 달여 바칩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t1",
+   "text": "젊은 시절 아주머니를 두고 신식 여자와 살림을 차리기도 했던 아저씨를, 아주머니는 남의 집 일과 바느질품으로 먹이고 약을 달여 바칩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t0",
+   "text": "나에게는 꿈이 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t1",
+   "text": "나에게는 꿈이 있습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t0",
+   "text": "부지런히 일해 주인의 눈에 들고, 주인이 중매를 서 주는 일본 여자와 혼인하는 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t1",
+   "text": "부지런히 일해 주인의 눈에 들고, 주인이 중매를 서 주는 일본 여자와 혼인하는 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t0",
+   "text": "이름도 일본식으로 고치고, 집에서도 일본말만 쓰고, 아이들은 일본 학교에 보내 조선 사람 티를 말끔히 지우는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t1",
+   "text": "이름도 일본식으로 고치고, 집에서도 일본말만 쓰고, 아이들은 일본 학교에 보내 조선 사람 티를 말끔히 지우는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t0",
+   "text": "그렇게 돈을 모아 떵떵거리며 사는 것이 나의 계획입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t1",
+   "text": "그렇게 돈을 모아 떵떵거리며 사는 것이 나의 계획입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t0",
+   "text": "나는 그 꿈을 위해 벌써 몸가짐부터 바꾸고 있다고 자랑합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t1",
+   "text": "나는 그 꿈을 위해 벌써 몸가짐부터 바꾸고 있다고 자랑합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t0",
+   "text": "조선 신문이나 소설은 재미없다며 거들떠보지 않고, 일본 사람들과 어울려야 장사도 배우고 대접도 받는다고 믿지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t1",
+   "text": "조선 신문이나 소설은 재미없다며 거들떠보지 않고, 일본 사람들과 어울려야 장사도 배우고 대접도 받는다고 믿지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t0",
+   "text": "그런 나에게, 남 잘살게 하자는 일에 제 몸까지 버린 아저씨가 곱게 보일 리 없습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t1",
+   "text": "그런 나에게, 남 잘살게 하자는 일에 제 몸까지 버린 아저씨가 곱게 보일 리 없습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t0",
+   "text": "그러니 나의 눈에 아저씨는 한심하기 짝이 없습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t1",
+   "text": "그러니 나의 눈에 아저씨는 한심하기 짝이 없습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t0",
+   "text": "어느 날 나는 병석의 아저씨를 찾아가 단단히 타이르기로 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t1",
+   "text": "어느 날 나는 병석의 아저씨를 찾아가 단단히 타이르기로 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t0",
+   "text": "경제학을 공부했다면서 어째서 돈 한 푼 못 모으느냐고, 남의 재물을 나눠 갖자는 사회주의는 결국 도둑놈 심보 아니냐고, 그러다 또 잡혀가면 아주머니는 어쩌느냐고 쏘아붙이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t1",
+   "text": "경제학을 공부했다면서 어째서 돈 한 푼 못 모으느냐고, 남의 재물을 나눠 갖자는 사회주의는 결국 도둑놈 심보 아니냐고, 그러다 또 잡혀가면 아주머니는 어쩌느냐고 쏘아붙이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t0",
+   "text": "아저씨는 화도 내지 않고 빙긋이 웃습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t1",
+   "text": "아저씨는 화도 내지 않고 빙긋이 웃습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t0",
+   "text": "그러고는 네가 말하는 경제와 내가 배운 경제학은 다른 것이라며, 세상이 왜 이렇게 생겼는지 생각해 본 적이 있느냐고 되묻습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t1",
+   "text": "그러고는 네가 말하는 경제와 내가 배운 경제학은 다른 것이라며, 세상이 왜 이렇게 생겼는지 생각해 본 적이 있느냐고 되묻습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t0",
+   "text": "어려운 말이 이어지자 나는 말문이 막힙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t1",
+   "text": "어려운 말이 이어지자 나는 말문이 막힙니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t0",
+   "text": "그래도 지지 않으려 얼버무리면서, 속으로는 공부를 너무 많이 해서 오히려 세상 물정을 모르게 된 것이라고, 저러니 딱하다고 혀를 차지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t1",
+   "text": "그래도 지지 않으려 얼버무리면서, 속으로는 공부를 너무 많이 해서 오히려 세상 물정을 모르게 된 것이라고, 저러니 딱하다고 혀를 차지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t0",
+   "text": "그래도 나는 포기하지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t1",
+   "text": "그래도 나는 포기하지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t0",
+   "text": "마지막으로 하나만 묻겠다며 아저씨 앞에 바짝 다가앉지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t1",
+   "text": "마지막으로 하나만 묻겠다며 아저씨 앞에 바짝 다가앉지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t0",
+   "text": "몸이 다 나으면 이제는 무엇을 하며 사실 거냐고, 정말로 마음을 고쳐먹을 생각이 없느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t1",
+   "text": "몸이 다 나으면 이제는 무엇을 하며 사실 거냐고, 정말로 마음을 고쳐먹을 생각이 없느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t0",
+   "text": "아저씨는 뜻을 굽히지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t1",
+   "text": "아저씨는 뜻을 굽히지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t0",
+   "text": "몸이 나아도 제 길을 바꿀 생각은 없다는 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t1",
+   "text": "몸이 나아도 제 길을 바꿀 생각은 없다는 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t0",
+   "text": "나는 기가 막혀 고개를 내젓고, 저런 사람은 아무리 타일러도 소용없다며 불쌍한 건 아주머니뿐이라고 혀를 차며 돌아섭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t1",
+   "text": "나는 기가 막혀 고개를 내젓고, 저런 사람은 아무리 타일러도 소용없다며 불쌍한 건 아주머니뿐이라고 혀를 차며 돌아섭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t0",
+   "text": "그러나 이야기를 다 들은 우리 눈에는, 제 나라 말과 이름까지 버리려는 나야말로 진짜 어리석은 사람으로 보이게 되지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t1",
+   "text": "그러나 이야기를 다 들은 우리 눈에는, 제 나라 말과 이름까지 버리려는 나야말로 진짜 어리석은 사람으로 보이게 되지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t0",
+   "text": "남을 어리석다 비웃던 목소리가, 끝내 자기 얼굴을 비추고 있었네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t1",
+   "text": "남을 어리석다 비웃던 목소리가, 끝내 자기 얼굴을 비추고 있었네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t0",
+   "text": "오늘 문학늬우스 지면에는 롱펠로의 겨울 시 눈송이와 김동인의 배따라기, 마흔에 전차장이 된 배우 장 가뱅 이야기도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t1",
+   "text": "오늘 문학늬우스 지면에는 롱펠로의 겨울 시 눈송이와 김동인의 배따라기, 마흔에 전차장이 된 배우 장 가뱅 이야기도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t0",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t1",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t0",
+   "text": "천구백팔십오 년, 박완서의 단편 소설. 치매에 걸린 시어머니를 모시던 며느리가 오래된 바가지 하나를 떠올리는, 해산바가지 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t1",
+   "text": "천구백팔십오 년, 박완서의 단편 소설. 치매에 걸린 시어머니를 모시던 며느리가 오래된 바가지 하나를 떠올리는, 해산바가지 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t0",
+   "text": "나는 서울의 아파트에 사는 중년 주부입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t1",
+   "text": "나는 서울의 아파트에 사는 중년 주부입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t0",
+   "text": "남편과 다 자란 아이들, 그리고 연세 많은 시어머니와 함께 살지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t1",
+   "text": "남편과 다 자란 아이들, 그리고 연세 많은 시어머니와 함께 살지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t0",
+   "text": "어느 날부터 시어머니가 조금씩 이상해졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t1",
+   "text": "어느 날부터 시어머니가 조금씩 이상해졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t0",
+   "text": "방금 한 말을 또 하고, 밥을 드시고도 안 먹었다 하시고, 물건을 어디 두었는지 잊어버리셨어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t1",
+   "text": "방금 한 말을 또 하고, 밥을 드시고도 안 먹었다 하시고, 물건을 어디 두었는지 잊어버리셨어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t0",
+   "text": "병은 날이 갈수록 깊어졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t1",
+   "text": "병은 날이 갈수록 깊어졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t0",
+   "text": "밤낮을 가리지 못해 한밤중에 일어나 집 안을 헤매고, 며느리를 알아보지 못하는 날도 생겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t1",
+   "text": "밤낮을 가리지 못해 한밤중에 일어나 집 안을 헤매고, 며느리를 알아보지 못하는 날도 생겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t0",
+   "text": "집안은 늘 긴장 속에 있었고, 나는 몸보다 마음이 먼저 지쳐 갔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t1",
+   "text": "집안은 늘 긴장 속에 있었고, 나는 몸보다 마음이 먼저 지쳐 갔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t0",
+   "text": "시어머니가 밉다는 생각이 들 때마다 그런 자신이 무서워졌어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t1",
+   "text": "시어머니가 밉다는 생각이 들 때마다 그런 자신이 무서워졌어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t0",
+   "text": "한때 정정하던 시어머니를 기억하기에 나는 더 괴로웠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t1",
+   "text": "한때 정정하던 시어머니를 기억하기에 나는 더 괴로웠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t0",
+   "text": "정성을 다해도 돌아오는 것은 엉뚱한 말과 끝없는 수발뿐이었고, 이대로 가다가는 집안 모두가 무너지겠다는 두려움이 나를 짓눌렀지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t1",
+   "text": "정성을 다해도 돌아오는 것은 엉뚱한 말과 끝없는 수발뿐이었고, 이대로 가다가는 집안 모두가 무너지겠다는 두려움이 나를 짓눌렀지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t0",
+   "text": "이렇게 사는 것이 서로에게 무슨 의미가 있을까, 하는 생각이 밤마다 나를 붙들었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t1",
+   "text": "이렇게 사는 것이 서로에게 무슨 의미가 있을까, 하는 생각이 밤마다 나를 붙들었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t0",
+   "text": "견디다 못한 나는 남편과 함께, 노인들을 맡아 돌본다는 시설을 알아보러 나섭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t1",
+   "text": "견디다 못한 나는 남편과 함께, 노인들을 맡아 돌본다는 시설을 알아보러 나섭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t0",
+   "text": "겉보기엔 깨끗하고 조용한 곳이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t1",
+   "text": "겉보기엔 깨끗하고 조용한 곳이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t0",
+   "text": "그러나 그곳에 시어머니를 맡기는 장면을 떠올리자 나의 마음은 이상하게 무거워졌고, 돌아오는 길 내내 아무 말도 할 수 없었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t1",
+   "text": "그러나 그곳에 시어머니를 맡기는 장면을 떠올리자 나의 마음은 이상하게 무거워졌고, 돌아오는 길 내내 아무 말도 할 수 없었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t0",
+   "text": "그 무렵 나의 머릿속에 오래 잊고 지냈던 기억 하나가 떠오릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t1",
+   "text": "그 무렵 나의 머릿속에 오래 잊고 지냈던 기억 하나가 떠오릅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t0",
+   "text": "젊은 날 아이를 낳을 때마다, 시어머니는 흠 없는 새 바가지를 골라 와 해산미역국에 쓸 쌀을 정성껏 씻으셨어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t1",
+   "text": "젊은 날 아이를 낳을 때마다, 시어머니는 흠 없는 새 바가지를 골라 와 해산미역국에 쓸 쌀을 정성껏 씻으셨어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t0",
+   "text": "바가지를 다루는 손길은 마치 귀한 제사를 모시듯 경건했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t1",
+   "text": "바가지를 다루는 손길은 마치 귀한 제사를 모시듯 경건했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t0",
+   "text": "아들이 귀하던 시절이었지만, 딸을 낳았을 때도 그 정성은 조금도 덜하지 않았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t1",
+   "text": "아들이 귀하던 시절이었지만, 딸을 낳았을 때도 그 정성은 조금도 덜하지 않았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t0",
+   "text": "아들이냐 딸이냐를 따지기 전에, 시어머니에게는 새로 온 목숨 하나하나가 그저 귀한 손님이었던 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t1",
+   "text": "아들이냐 딸이냐를 따지기 전에, 시어머니에게는 새로 온 목숨 하나하나가 그저 귀한 손님이었던 것이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t0",
+   "text": "그 깨끗한 바가지를 떠올리자 나는 부끄러워졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t1",
+   "text": "그 깨끗한 바가지를 떠올리자 나는 부끄러워졌습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t0",
+   "text": "지금 내 앞에서 아이처럼 헤매는 이 노인은, 한때 우리 아이들을 그렇게 맞아 준 바로 그 사람이었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t1",
+   "text": "지금 내 앞에서 아이처럼 헤매는 이 노인은, 한때 우리 아이들을 그렇게 맞아 준 바로 그 사람이었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t0",
+   "text": "나는 잠든 시어머니의 얼굴을 오래 들여다봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t1",
+   "text": "나는 잠든 시어머니의 얼굴을 오래 들여다봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t0",
+   "text": "기억을 잃어 가는 노인의 주름진 손에서, 그 옛날 새 바가지를 받쳐 들던 손을 찾아보려는 것처럼요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t1",
+   "text": "기억을 잃어 가는 노인의 주름진 손에서, 그 옛날 새 바가지를 받쳐 들던 손을 찾아보려는 것처럼요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t0",
+   "text": "나는 시어머니를 시설에 보내지 않기로 마음을 정합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t1",
+   "text": "나는 시어머니를 시설에 보내지 않기로 마음을 정합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t0",
+   "text": "병이 나아진 것은 아니었지만, 미움 대신 그 옛날 해산바가지를 대하던 마음으로 시어머니를 대하자 하루하루가 견딜 만해졌지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t1",
+   "text": "병이 나아진 것은 아니었지만, 미움 대신 그 옛날 해산바가지를 대하던 마음으로 시어머니를 대하자 하루하루가 견딜 만해졌지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t0",
+   "text": "시어머니는 남은 날들을 집에서 가족과 함께 보냈고, 나는 생명을 귀하게 여기던 그분의 마음을 오래 간직합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t1",
+   "text": "시어머니는 남은 날들을 집에서 가족과 함께 보냈고, 나는 생명을 귀하게 여기던 그분의 마음을 오래 간직합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t0",
+   "text": "돌봄이 무거운 날에도, 한때 나를 귀하게 맞아 준 손을 떠올리면 조금은 견딜 만해지나 봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t1",
+   "text": "돌봄이 무거운 날에도, 한때 나를 귀하게 맞아 준 손을 떠올리면 조금은 견딜 만해지나 봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t0",
+   "text": "오늘 문학늬우스 지면에는 황동규의 즐거운 편지와 헤밍웨이가 파리에서 먹은 굴 한 다스, 이세돌의 마지막 칠십팔수도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t1",
+   "text": "오늘 문학늬우스 지면에는 황동규의 즐거운 편지와 헤밍웨이가 파리에서 먹은 굴 한 다스, 이세돌의 마지막 칠십팔수도 실려 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t0",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t1",
+   "text": "영상 아래 링크로 가볍게 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

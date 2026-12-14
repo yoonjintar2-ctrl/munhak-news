@@ -1,0 +1,112 @@
+{
+ "name": "food-2026-12-15",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "헤밍웨이의 파리는 날마다 축제, 소설 한 편을 끝낸 날 먹은 굴 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "헤밍웨이의 파리는 날마다 축제, 소설 한 편을 끝낸 날 먹은 굴 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "천구백이십 년대 파리, 비 오는 날 카페에서 소설을 쓰던 가난한 청년 헤밍웨이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "천구백이십 년대 파리, 비 오는 날 카페에서 소설을 쓰던 가난한 청년 헤밍웨이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "한 편을 끝내자 허전하고 배가 고파, 굴 열두 개와 화이트 와인을 시킵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "한 편을 끝내자 허전하고 배가 고파, 굴 열두 개와 화이트 와인을 시킵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "바다 맛이 나는 굴을 차가운 와인으로 씻어 내리자, 허전함이 가시고 다시 계획을 세우기 시작했다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "바다 맛이 나는 굴을 차가운 와인으로 씻어 내리자, 허전함이 가시고 다시 계획을 세우기 시작했다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "그가 먹은 건 길쭉하고 우묵한 포르투갈 굴. 천팔백육십팔 년 바다에 버려진 배 짐에서 퍼졌다는 이야기가 전하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "그가 먹은 건 길쭉하고 우묵한 포르투갈 굴. 천팔백육십팔 년 바다에 버려진 배 짐에서 퍼졌다는 이야기가 전하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "그런데 이 굴은 천구백칠십 년 무렵 병이 돌며 프랑스에서 거의 사라졌습니다. 지금 파리의 굴은 대부분 다른 굴이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "그런데 이 굴은 천구백칠십 년 무렵 병이 돌며 프랑스에서 거의 사라졌습니다. 지금 파리의 굴은 대부분 다른 굴이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "작품 속 다른 음식 이야기는 오늘 문학늬우스에서 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "작품 속 다른 음식 이야기는 오늘 문학늬우스에서 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

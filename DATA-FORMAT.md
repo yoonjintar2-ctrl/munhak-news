@@ -95,6 +95,7 @@
 - 화면은 처음부터 to 수까지 두어 보며(따낸 돌 자동 제거) from~to 수에 번호를 달고 key 수에 동그라미. 좌표 표기는 A~T(I 없음)·1~19(아래가 1).
 - 기보는 **실제 SGF 파일**에서만 가져온다(지어내기 금지): github.com/yenw/computer-go-dataset(Professional·AI 폴더), homepages.cwi.nl/~aeb/go/games(일본 프로 기보) 등. 소개하는 수 번호·좌표는 기사·해설과 대조해 맞는지 확인.
 - colors(선택): 접바둑·놓고 시작하는 판처럼 흑백이 번갈아 두지 않을 때 수마다 "B"/"W" 배열.
+- setup(선택, 12/15~): 접바둑 치석(미리 놓는 흑돌) SGF 좌표 배열, 예: ["pd","dp"]. moves 에는 넣지 않는다(수 번호가 밀리지 않게). 치석이 있으면 백이 먼저 두므로 colors 도 함께 준다.
 
 ## zodiac — ⑫ 띠별 오늘의 문장 (발행인 11/15)
 `"zodiac": [{"key":"rat|ox|tiger|rabbit|dragon|snake|horse|sheep|monkey|rooster|dog|pig","animal":"쥐","text":"문장(시는 / 로 줄바꿈)","orig":"(외국어면 원문)","translator":"금로동 옮김","writer":"","work":"","year":1938,"note":"오늘 참고할 한두 문장(40~60자, 운세 말투 말고 다정한 권유)","sources":["원문 확인 URL"]}]` — 12개, 쥐부터 돼지 순. 띠 그림은 img/zodiac/<key>.png(Noto Emoji 흑백, OFL). 출생 연도는 화면이 자동 계산.

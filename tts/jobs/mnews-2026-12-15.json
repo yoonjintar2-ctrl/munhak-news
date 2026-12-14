@@ -1,0 +1,840 @@
+{
+ "name": "mnews-2026-12-15",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "sentence_00_t0",
+   "text": "오늘의 문장, 황동규의 즐거운 편지. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_00_t1",
+   "text": "오늘의 문장, 황동규의 즐거운 편지. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t0",
+   "text": "내 그대를 생각함은 항상 그대가 앉아 있는 배경에서 / 해가 지고 바람이 부는 일처럼. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t1",
+   "text": "내 그대를 생각함은 항상 그대가 앉아 있는 배경에서 / 해가 지고 바람이 부는 일처럼. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t0",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t1",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t0",
+   "text": "그대를 생각하는 일이 해 지고 바람 부는 일처럼 늘 곁에 있어 눈에 띄지 않는 사소한 일이라는 고백입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t1",
+   "text": "그대를 생각하는 일이 해 지고 바람 부는 일처럼 늘 곁에 있어 눈에 띄지 않는 사소한 일이라는 고백입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t0",
+   "text": "거창하게 외치는 사랑이 아니라, 날마다 되풀이되어 그대의 배경이 되어 주는 사랑이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t1",
+   "text": "거창하게 외치는 사랑이 아니라, 날마다 되풀이되어 그대의 배경이 되어 주는 사랑이지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t0",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t1",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t0",
+   "text": "시인이 고등학생 시절에 쓴 시로, 천구백오십팔 년 현대문학 추천을 받으며 세상에 나왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t1",
+   "text": "시인이 고등학생 시절에 쓴 시로, 천구백오십팔 년 현대문학 추천을 받으며 세상에 나왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t0",
+   "text": "시는 이 사소함으로 언젠가 괴로움 속을 헤매는 그대를 불러 보겠다고 이어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t1",
+   "text": "시는 이 사소함으로 언젠가 괴로움 속을 헤매는 그대를 불러 보겠다고 이어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t0",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t1",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t0",
+   "text": "사랑을 사소하다고 낮추어 말하는 반어로 오히려 그 사랑이 변하지 않는다는 것을 드러냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t1",
+   "text": "사랑을 사소하다고 낮추어 말하는 반어로 오히려 그 사랑이 변하지 않는다는 것을 드러냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t0",
+   "text": "해가 지고 바람이 부는 자연의 되풀이에 마음을 얹어, 기다림을 끝없는 시간으로 늘려 놓지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t1",
+   "text": "해가 지고 바람이 부는 자연의 되풀이에 마음을 얹어, 기다림을 끝없는 시간으로 늘려 놓지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t0",
+   "text": "오늘의 시, 헨리 워즈워스 롱펠로의 눈송이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t1",
+   "text": "오늘의 시, 헨리 워즈워스 롱펠로의 눈송이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t0",
+   "text": "대기의 품에서,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t1",
+   "text": "대기의 품에서,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t0",
+   "text": "흔들려 떨어진 구름 옷자락의 주름에서,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t1",
+   "text": "흔들려 떨어진 구름 옷자락의 주름에서,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t0",
+   "text": "헐벗은 갈색 숲 위로,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t1",
+   "text": "헐벗은 갈색 숲 위로,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t0",
+   "text": "거두고 버려둔 들판 위로,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t1",
+   "text": "거두고 버려둔 들판 위로,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t0",
+   "text": "고요히, 부드럽게, 천천히. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t1",
+   "text": "고요히, 부드럽게, 천천히. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t0",
+   "text": "눈이 내린다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t1",
+   "text": "눈이 내린다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t0",
+   "text": "흐릿한 우리의 생각이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t1",
+   "text": "흐릿한 우리의 생각이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t0",
+   "text": "문득 어떤 거룩한 표정으로 모양을 얻듯,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t1",
+   "text": "문득 어떤 거룩한 표정으로 모양을 얻듯,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t0",
+   "text": "괴로운 마음이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t1",
+   "text": "괴로운 마음이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t0",
+   "text": "하얀 얼굴로 고백을 하듯,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t1",
+   "text": "하얀 얼굴로 고백을 하듯,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t0",
+   "text": "어지러운 하늘이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t1",
+   "text": "어지러운 하늘이. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t0",
+   "text": "제 슬픔을 털어놓는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t1",
+   "text": "제 슬픔을 털어놓는다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t0",
+   "text": "이것은 대기가 쓰는 시,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t1",
+   "text": "이것은 대기가 쓰는 시,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t0",
+   "text": "소리 없는 음절로 천천히 적어 내린 시. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t1",
+   "text": "소리 없는 음절로 천천히 적어 내린 시. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t0",
+   "text": "이것은 절망의 비밀,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t1",
+   "text": "이것은 절망의 비밀,. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t0",
+   "text": "구름 가슴에 오래 쌓아 두었다가. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t1",
+   "text": "구름 가슴에 오래 쌓아 두었다가. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t0",
+   "text": "이제야 숲과 들에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t1",
+   "text": "이제야 숲과 들에. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t0",
+   "text": "속삭여 드러내는 비밀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t1",
+   "text": "속삭여 드러내는 비밀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t0",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t1",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t0",
+   "text": "미국 메인주에서 태어난 롱펠로가 쉰여섯에 낸 시집에 실린 겨울 시입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t1",
+   "text": "미국 메인주에서 태어난 롱펠로가 쉰여섯에 낸 시집에 실린 겨울 시입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t0",
+   "text": "세 연 모두 길게 늘어진 넉 줄 뒤에 짧은 두 줄로 내려앉아, 눈이 고요히, 부드럽게, 천천히 쌓이는 속도를 형식으로 흉내 내지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t1",
+   "text": "세 연 모두 길게 늘어진 넉 줄 뒤에 짧은 두 줄로 내려앉아, 눈이 고요히, 부드럽게, 천천히 쌓이는 속도를 형식으로 흉내 내지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t0",
+   "text": "천팔백육십일 년 아내 패니를 화재 사고로 잃은 뒤에 쓴 시라, 하늘이 털어놓는 슬픔과 절망의 비밀을 시인 자신의 슬픔과 겹쳐 읽기도 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t1",
+   "text": "천팔백육십일 년 아내 패니를 화재 사고로 잃은 뒤에 쓴 시라, 하늘이 털어놓는 슬픔과 절망의 비밀을 시인 자신의 슬픔과 겹쳐 읽기도 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t0",
+   "text": "오늘의 소설 구절, 김동인의 배따라기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t1",
+   "text": "오늘의 소설 구절, 김동인의 배따라기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t0",
+   "text": "좋은 일기이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t1",
+   "text": "좋은 일기이다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t0",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t1",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t0",
+   "text": "소설의 첫 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t1",
+   "text": "소설의 첫 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t0",
+   "text": "일기는 날씨를 뜻해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t1",
+   "text": "일기는 날씨를 뜻해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t0",
+   "text": "삼짇날 봄볕 속에 대동강 가에 나온 나는 어디선가 들려오는 영유 배따라기 노래에 이끌려, 그 노래를 부르는 뱃사람을 찾아가 그의 지난 이야기를 듣게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t1",
+   "text": "삼짇날 봄볕 속에 대동강 가에 나온 나는 어디선가 들려오는 영유 배따라기 노래에 이끌려, 그 노래를 부르는 뱃사람을 찾아가 그의 지난 이야기를 듣게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t0",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t1",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t0",
+   "text": "뱃사람은 고향 영유에서 아내와 아우를 두고 질투에 사로잡혔던 날을 털어놓습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t1",
+   "text": "뱃사람은 고향 영유에서 아내와 아우를 두고 질투에 사로잡혔던 날을 털어놓습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t0",
+   "text": "쥐를 잡느라 옷매무새가 흐트러진 두 사람을 보고 오해해 아내를 내쫓았고, 이튿날 아내는 바다에서 주검으로 돌아왔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t1",
+   "text": "쥐를 잡느라 옷매무새가 흐트러진 두 사람을 보고 오해해 아내를 내쫓았고, 이튿날 아내는 바다에서 주검으로 돌아왔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t0",
+   "text": "고향을 떠난 아우를 찾아 스무 해째 떠도는 그의 이야기를, 김동인은 나의 액자에 담아 한 번 더 바깥에서 바라보게 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t1",
+   "text": "고향을 떠난 아우를 찾아 스무 해째 떠도는 그의 이야기를, 김동인은 나의 액자에 담아 한 번 더 바깥에서 바라보게 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t0",
+   "text": "아름다운 봄날 첫 문장과 돌이킬 수 없는 운명이 맞서는 짜임이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t1",
+   "text": "아름다운 봄날 첫 문장과 돌이킬 수 없는 운명이 맞서는 짜임이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t0",
+   "text": "오늘의 문인, 김동인. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t1",
+   "text": "오늘의 문인, 김동인. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t0",
+   "text": "천구백 년 평양의 부유한 집안에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t1",
+   "text": "천구백 년 평양의 부유한 집안에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t0",
+   "text": "천구백십구 년 도쿄에서 주요한 등과 함께 첫 순문예 동인지 창조를 펴내고 약한 자의 슬픔을 실었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t1",
+   "text": "천구백십구 년 도쿄에서 주요한 등과 함께 첫 순문예 동인지 창조를 펴내고 약한 자의 슬픔을 실었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t0",
+   "text": "군더더기 없는 문장으로 근대 단편의 틀을 다졌다는 평을 받지만, 일제 말기의 친일 행적으로 비판도 받습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t1",
+   "text": "군더더기 없는 문장으로 근대 단편의 틀을 다졌다는 평을 받지만, 일제 말기의 친일 행적으로 비판도 받습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_04_t0",
+   "text": "천구백오십일 년 서울에서 눈을 감았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_04_t1",
+   "text": "천구백오십일 년 서울에서 눈을 감았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t0",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t1",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t0",
+   "text": "백십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t1",
+   "text": "백십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t0",
+   "text": "죽은 자들의 책의 시인 뮤리얼 루카이저, 뉴욕에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t1",
+   "text": "죽은 자들의 책의 시인 뮤리얼 루카이저, 뉴욕에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t0",
+   "text": "천구백십삼 년 오늘, 미국 시인 뮤리얼 루카이저가 뉴욕에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t1",
+   "text": "천구백십삼 년 오늘, 미국 시인 뮤리얼 루카이저가 뉴욕에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t0",
+   "text": "터널 공사장 노동자들의 규폐증 참사를 시로 기록한 죽은 자들의 책(천구백삼십팔)으로 시가 증언이 될 수 있음을 보여 주었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t1",
+   "text": "터널 공사장 노동자들의 규폐증 참사를 시로 기록한 죽은 자들의 책(천구백삼십팔)으로 시가 증언이 될 수 있음을 보여 주었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t0",
+   "text": "구십육 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t1",
+   "text": "구십육 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t0",
+   "text": "시골 소녀들의 에드나 오브라이언, 아일랜드 클레어에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t1",
+   "text": "시골 소녀들의 에드나 오브라이언, 아일랜드 클레어에서 태어나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t0",
+   "text": "천구백삼십 년 오늘, 아일랜드 작가 에드나 오브라이언이 클레어주 투엄그레이니에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t1",
+   "text": "천구백삼십 년 오늘, 아일랜드 작가 에드나 오브라이언이 클레어주 투엄그레이니에서 태어났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t0",
+   "text": "첫 장편 시골 소녀들(천구백육십)은 고국에서 금서가 되었지만, 그는 끝까지 여성들의 목소리를 써 나갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t1",
+   "text": "첫 장편 시골 소녀들(천구백육십)은 고국에서 금서가 되었지만, 그는 끝까지 여성들의 목소리를 써 나갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

@@ -778,6 +778,7 @@ function goBoard(G){
   function grp(x,y){var c=b[x+','+y],seen={},st=[[x,y]],libs=0,g=[];seen[x+','+y]=1;
     while(st.length){var p=st.pop();g.push(p);nb(p[0],p[1]).forEach(function(q){var k=q[0]+','+q[1];if(seen[k])return;if(!b[k]){seen[k]=1;libs++}else if(b[k]===c){seen[k]=1;st.push(q)}})}
     return{g:g,libs:libs}}
+  (G.setup||[]).forEach(function(m){b[(m.charCodeAt(0)-97)+','+(m.charCodeAt(1)-97)]='B'});// 접바둑 치석(흑)
   for(var i=0;i<Math.min(mv.length,G.to);i++){var m=mv[i];if(m.length<2)continue;var x=m.charCodeAt(0)-97,y=m.charCodeAt(1)-97,c=i%2?'W':'B',k=x+','+y;
     if(G.colors)c=G.colors[i];b[k]=c;if(i+1>=G.from)num[k]=i+1;
     nb(x,y).forEach(function(q){var kk=q[0]+','+q[1];if(b[kk]&&b[kk]!==c){var r=grp(q[0],q[1]);if(!r.libs)r.g.forEach(function(p){delete b[p[0]+','+p[1]];delete num[p[0]+','+p[1]]})}})}
