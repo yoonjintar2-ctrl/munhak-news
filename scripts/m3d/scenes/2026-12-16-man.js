@@ -1,0 +1,20 @@
+// 오늘의 사나이 안창남(3D 삽화, 실제 인물 아님): 겨울 강변 비행장. 비행모·고글·흰 목도리 비행사(정면)와 쌍날개기(기수 = 화면 왼쪽 앞, 정지·프로펠러 회전). 세로 720×860
+import { grp, ball, thatch, bare, stream, snowfall, steam, bike, bright, whiten } from './2026-12-16-lib.js';
+export const secs = 3;
+export const opts = { bg: 0xf1f0ec, fog: [0xecebe6, 30, 100], fov: 40, w: 720, h: 860 };
+export default function (K) { const { THREE, scene, cam } = K; bright(K, 0.8);
+  K.backdrop(scene, { kind: 'shore', seed: 1612 }); K.ground(scene, { color: '#e6e3da', line: '#dcd9d0', tiles: 4, repeat: 4 }); [[-3, 1.6], [2.4, 2.2], [-1.4, -1.6], [3.5, -6]].forEach(([x, z]) => ball(K, scene, 1, 0xffffff, x, 0, z, 1.3, 0.05, 0.6));
+  const A = grp(K, scene, 2.5, 0, -4.6, -2.05); // 기체 앞 = +x(로컬) → 화면 왼쪽 앞으로
+  const body = K.cyl(0.62, 0.28, 5.2, 0xb5b2a9, -1.0, 1.9, 0, A, 12); body.rotation.z = -Math.PI / 2; K.cyl(0.66, 0.66, 0.9, 0x45443f, 1.9, 1.9, 0, A, 16).rotation.z = Math.PI / 2;
+  [1.55, 3.35].forEach(y => K.box(1.3, 0.1, 7.6, 0xe6e3da, 0.9, y, 0, A)); [-3.2, -1.6, 1.6, 3.2].forEach(z => [0.45, 1.35].forEach(x => K.cyl(0.04, 0.04, 1.75, 0x45443f, x, 2.45, z, A, 6))); [[-3.2, -1.6], [1.6, 3.2]].forEach(([a, b]) => { K.line([[0.9, 1.6, a], [0.9, 3.3, b]], A); K.line([[0.9, 3.3, a], [0.9, 1.6, b]], A); }); [-0.4, 0.4].forEach(z => K.cyl(0.04, 0.04, 1.0, 0x45443f, 0.9, 2.85, z, A, 6));
+  K.box(0.9, 0.08, 2.4, 0xe6e3da, -3.4, 2.0, 0, A); K.box(0.8, 1.1, 0.08, 0xd8d6ce, -3.5, 2.5, 0, A); [-0.8, 0.8].forEach(z => { const w = K.cyl(0.45, 0.45, 0.16, 0x1e1e1e, 1.2, 0.45, z, A, 18); w.rotation.x = Math.PI / 2; const s = K.cyl(0.05, 0.05, 1.2, 0x45443f, 1.1, 1.0, z * 0.8, A, 6); }); K.cyl(0.04, 0.04, 1.7, 0x45443f, 1.2, 0.45, 0, A, 6).rotation.x = Math.PI / 2;
+  const pr = grp(K, A, 2.45, 1.9, 0); K.box(0.08, 2.6, 0.22, 0x55493a, 0, 0, 0, pr); ball(K, pr, 0.16, 0x2e2e2c, 0.05, 0, 0);
+  K.cyl(0.05, 0.06, 4.6, 0x55534e, -3.6, 2.3, -5, scene, 6); const ws = grp(K, scene, -3.6, 4.5, -5); [0, 1, 2, 3].forEach(i => { const c = K.cyl(0.26 - i * 0.04, 0.3 - i * 0.04, 0.45, i % 2 ? 0xffffff : 0x55534e, 0.25 + i * 0.44, 0, 0, ws, 12); c.rotation.z = -Math.PI / 2; });
+  const cr = []; for (let i = 0; i < 14; i++) { const g = grp(K, scene, -6 + i * 0.95, 0, -13 - (i % 3) * 0.6); K.cyl(0.2, 0.32, 1.3, i % 2 ? 0xf2f0ea : 0x6e6a62, 0, 0.65, 0, g, 8); ball(K, g, 0.22, 0xd9d2c8, 0, 1.5, 0); const a = K.cyl(0.05, 0.05, 0.8, 0xe2dfd5, 0.25, 1.5, 0, g, 5); a.rotation.z = -0.4; cr.push(g); }
+  const P = K.person(scene, { x: -1.25, z: 1.2, rot: Math.PI - 0.1, coat: 0x55493a, outfit: 'longcoat', pants: 0x2e2e2c, hair: 'short', eyes: 'dot', brows: 'thick', mouth: 'smile', scarf: 0xffffff, seed: 16121 });
+  const hel = K.inked(new THREE.Mesh(new THREE.SphereGeometry(0.47, 18, 12, 0, Math.PI * 2, 0, Math.PI * 0.42), K.lam(0x3a332a)), 40); hel.position.y = 0.34; P.headG.add(hel); [-1, 1].forEach(s => { ball(K, P.headG, 0.17, 0x3a332a, s * 0.42, 0.24, 0.04, 0.5, 1.3, 1); const g = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.03, 6, 16), K.flat(0x111111)); g.position.set(s * 0.14, 0.66, -0.36); g.rotation.x = 0.6; P.headG.add(g); const l = new THREE.Mesh(new THREE.CircleGeometry(0.1, 16), K.lam(0xe8ecee, { side: THREE.DoubleSide })); l.position.copy(g.position); l.rotation.x = 0.6; P.headG.add(l); });
+  const nk = new THREE.Mesh(new THREE.TorusGeometry(0.36, 0.15, 8, 18), K.lam(0xffffff)); nk.rotation.x = Math.PI / 2; nk.position.y = 1.62; P.torso.add(nk);
+  const sc = grp(K, P.torso, 0.3, 1.6, 0.1); const seg = []; let par = sc; for (let i = 0; i < 4; i++) { const g = grp(K, par, i ? 0.38 : 0, 0, 0); K.box(0.42, 0.28, 0.05, 0xffffff, 0.2, 0, 0, g); seg.push(g); par = g; }
+  cam.position.set(-0.4, 2.5, 10.8); cam.lookAt(-0.45, 2.15, -0.6);
+  return (t, ph) => { P.pose({ headYaw: 0.1 * Math.sin(ph), headPitch: 0.08, armR: { fwd: 0.15, out: 0.45, elbow: 1.1 }, armL: { fwd: 0.1, out: 0.1, elbow: 0.2 } }); sc.rotation.y = 0.2; seg.forEach((g, i) => { g.rotation.z = 0.28 * Math.sin(ph * 2 - i * 0.9); });
+    pr.rotation.x = ph * 4; ws.rotation.z = -0.15 + 0.12 * Math.sin(ph * 2); ws.rotation.y = 0.2 * Math.sin(ph); cr.forEach((g, i) => g.position.y = 0.08 * Math.abs(Math.sin(ph * 2 + i))); }; }

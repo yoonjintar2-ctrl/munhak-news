@@ -1,0 +1,17 @@
+// 「돌다리」 장면3(옛일): 봄, 가마꾼 둘이 신부 가마를 메고 돌다리를 오른쪽(+x)으로 건넘 — 가마꾼 rot -π/2, 배경 나비·개울
+import { grp, ball, thatch, bare, stream, snowfall, steam, bike, bright, whiten } from './2026-12-16-lib.js';
+export const secs = 3;
+export const opts = { bg: 0xf6f4ee, fog: [0xf1efe8, 30, 95] };
+export default function (K) { const { THREE, scene, cam } = K; bright(K, 0.8);
+  K.backdrop(scene, { kind: 'country', seed: 1606 }); K.ground(scene, { color: '#ebe7da', line: '#e0dccf', tiles: 5, repeat: 5 }); thatch(K, scene, -6.2, -7.5, 1, 0.3); thatch(K, scene, 3.2, -9, 0.9, -0.2);
+  const w = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 40), K.lam(0xc9d0d0)); w.rotation.x = -Math.PI / 2; w.position.set(0, 0.03, -4); scene.add(w); const rip = []; for (let i = 0; i < 12; i++) rip.push([K.box(0.05, 0.01, 0.8, 0xfafaf6, -2.8 + (i * 0.618 % 1) * 5.6, 0.06, 0, scene), i / 12]);
+  [-2.1, 0, 2.1].forEach(x => K.box(0.75, 0.7, 1.9, 0x8a867e, x, 0.35, 0, scene)); [-3.1, -1.05, 1.05, 3.1].forEach((x, i) => K.box(2.0, 0.26, 2.1, i % 2 ? 0xb5b2a9 : 0xcac7be, x, 0.82, 0, scene));
+  const trees = [[-5.0, -2.6, 1.1], [5.3, -2.8, 1.3]].map(([x, z, s]) => { const g = bare(K, scene, x, z, s); for (let i = 0; i < 9; i++) ball(K, g, 0.5, i % 3 ? 0xfaf5f2 : 0xdcd2cc, Math.cos(i * 2.4) * 1.1, 3.6 + (i % 4) * 0.4, Math.sin(i * 2.4) * 0.7); return g; });
+  const T = grp(K, scene, 0, 0.95, 0); const mkP = (x, s) => K.person(T, { x, z: 0, rot: -Math.PI / 2 - 0.25, coat: 0xe8e6e0, outfit: 'jeogori', pants: 0xbcb9b1, hair: s ? 'kerchief' : 'topknot', beard: s ? null : 'mustache', eyes: s ? 'smile' : 'dot', brows: s ? 'up' : 'thick', mouth: s ? 'smile' : 'open', scale: 0.8, seed: 16061 + s });
+  const A = mkP(2.3, 0), B = mkP(-2.3, 1); whiten(K, A); whiten(K, B); const pal = grp(K, T, 0, 0.9, 0); K.box(1.7, 1.6, 1.4, 0x55493a, 0, 0.8, 0, pal); K.box(1.0, 1.0, 0.05, 0xf8f6ee, 0, 0.95, 0.72, pal); [-0.25, 0, 0.25].forEach(x => K.box(0.03, 1.0, 0.04, 0x2e2e2c, x, 0.95, 0.75, pal));
+  const rf = K.inked(new THREE.Mesh(new THREE.ConeGeometry(1.5, 0.7, 4), K.lam(0x2e2e2c)), 20); rf.rotation.y = Math.PI / 4; rf.position.y = 1.95; pal.add(rf); ball(K, pal, 0.13, 0xd8d6ce, 0, 2.4, 0); [-0.62, 0.62].forEach(z => { const p = K.cyl(0.05, 0.05, 5.6, 0x8a7f68, 0, 0.35, z, pal, 6); p.rotation.z = Math.PI / 2; }); const tas = [-1, 1].map(s => { const g = grp(K, pal, s * 1.0, 1.65, 0.85); K.cyl(0.03, 0.08, 0.5, 0xf2e8e0, 0, -0.25, 0, g, 6); return g; });
+  const bf = [0, 1, 2].map(i => { const g = grp(K, scene, 0, 0, 0); const l = K.box(0.22, 0.02, 0.28, 0x8a867e, 0.11, 0, 0, g), r = K.box(0.22, 0.02, 0.28, 0x8a867e, -0.11, 0, 0, g); return [g, l, r, i]; });
+  cam.position.set(1.2, 3.1, 9.0); cam.lookAt(0.1, 2.1, -0.6);
+  return (t, ph) => { const u = t / 3; rip.forEach(([r, k]) => { r.position.z = -9 + 13 * ((u + k) % 1); }); const b = 0.06 * Math.abs(Math.sin(ph * 2)); T.position.x = 0.12 * Math.sin(ph); pal.position.y = 0.9 + b; pal.rotation.z = 0.02 * Math.sin(ph * 2);
+    [A, B].forEach((P, i) => P.pose({ bob: b, lean: -0.08, headTilt: 0.05 * Math.sin(ph + i), armL: { fwd: 0.35, out: 0.1, elbow: 0.15 }, armR: { fwd: 0.35, out: 0.1, elbow: 0.15 } })); tas.forEach((g, i) => g.rotation.z = 0.25 * Math.sin(ph * 2 + i));
+    bf.forEach(([g, l, r, i]) => { g.position.set(-2.5 + i * 2.6 + 0.6 * Math.sin(ph + i), 4.3 + 0.4 * Math.sin(ph * 2 + i * 2), 1.2); l.rotation.z = 0.8 * Math.sin(ph * 6 + i); r.rotation.z = -l.rotation.z; }); trees.forEach((g, i) => g.rotation.z = 0.015 * Math.sin(ph + i)); }; }
