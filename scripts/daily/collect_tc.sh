@@ -16,8 +16,10 @@ for n in shorts food mnews; do
   rm -rf /tmp/q/out/$n-$D; mkdir -p /tmp/q/out/$n-$D; python3 -c "import zipfile,sys;zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])" /tmp/q/$n-$D.zip /tmp/q/out/$n-$D
   touch /tmp/q/out/$n-$D/DONE; echo "$n-$D: $(ls /tmp/q/out/$n-$D/*.wav | wc -l)개"
 done
-cp tts/jobs/mnews-$D.script.json /tmp/q/jobs/
 python3 -c "import resemblyzer, librosa" 2>/dev/null || pip install --break-system-packages -q resemblyzer librosa soundfile >/dev/null 2>&1
+if [ ! -f tts/typecast/mnews-$D.json ]; then   # 12/16~ 영상 전용(사이트 업데이트 중단): 사이트 mp3 없음, 영상 음성만 받고 끝
+  python3 scripts/tts/to_typecast.py $D --dry | tail -1; echo "영상 전용: 사이트 mp3 생략"; exit 0; fi
+cp tts/jobs/mnews-$D.script.json /tmp/q/jobs/
 python3 scripts/tts/tts_post.py /tmp/q $D audio 2>&1 | grep -E "mp3:|빠진" | tail -12
 [ -f shorts/scripts/$D.json ] && { python3 scripts/shorts/site_audio.py shorts/scripts/$D.json /tmp/q audio 2>&1 | tail -2; }   # 1분 코너는 영상 나레이션으로 덮음(반드시 tts_post 뒤)
 python3 scripts/tts/audio_guard.py site $D /tmp/q audio 2>/dev/null || { echo "❌ 음성 확인 실패 — 사이트 mp3 를 올리지 않음(보고)"; git checkout -- audio 2>/dev/null; exit 1; }

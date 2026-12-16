@@ -28,8 +28,11 @@ def main(script, kind, timeline, repo='.'):
         e = next((i['a'] for i in T if i.get('ln') == ln), None)
     L = [f"1분 만에 떠먹여 주는, 1분 문학 — 오늘은 {C['writer']}의 「{C['title']}」({C.get('year', '')}).",
          '틀어 두고 들으세요. 줄거리를 연필이가 처음부터 결말까지 읽어 드려요.', '',
-         f"⏱ 0:00 인트로 · {ts(b)} 줄거리" + (f" · {ts(e)} 결말" if e else '') + f" · {ts(o)} 연필이의 정리·오늘의 지면", '']
-    if D:
+         f"⏱ 0:00 인트로 · {ts(b)} 줄거리" + (f" · {ts(e)} 결말" if e else '') + f" · {ts(o)} 연필이의 정리" + ('' if (D or {}).get('video_only') else '·오늘의 지면'), '']
+    if D and D.get('video_only'):   # 12/16 발행인: 사이트 업데이트 중단, 영상만 → 지면 소개 대신 같은 날 다른 영상
+        other = 'modern' if kind == 'classic' else 'classic'
+        if D.get(other): x = D[other]; L += [f"▶ 같은 날 {'1분 현대문학' if other == 'modern' else '1분 고전'} — {x['writer']} 「{x['title']}」도 채널에서 함께 보세요.", '']
+    elif D:
         no = D.get('no'); md = f"{int(D0[5:7])}월 {int(D0[8:])}일"
         L.append(f"📰 오늘({md}, 제{no}호) 문학늬우스 지면에는")
         add = lambda s: L.append('· ' + s)
