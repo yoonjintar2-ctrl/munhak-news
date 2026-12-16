@@ -1,0 +1,938 @@
+{
+ "name": "mnews-2026-12-17",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "sentence_00_t0",
+   "text": "오늘의 문장, 고정희의 상한 영혼을 위하여. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_00_t1",
+   "text": "오늘의 문장, 고정희의 상한 영혼을 위하여. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t0",
+   "text": "뿌리 깊으면야 / 밑둥 잘리어도 새 순은 돋거니. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_01_t1",
+   "text": "뿌리 깊으면야 / 밑둥 잘리어도 새 순은 돋거니. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t0",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_02_t1",
+   "text": "이 문장이 품은 뜻. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t0",
+   "text": "겉으로 보이는 것이 다 꺾여도 뿌리가 살아 있으면 끝이 아니라는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_03_t1",
+   "text": "겉으로 보이는 것이 다 꺾여도 뿌리가 살아 있으면 끝이 아니라는 말입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t0",
+   "text": "다친 사람에게 괜찮다고 서둘러 달래는 대신, 네 안에는 아직 뿌리가 있다고 일러 주지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_04_t1",
+   "text": "다친 사람에게 괜찮다고 서둘러 달래는 대신, 네 안에는 아직 뿌리가 있다고 일러 주지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t0",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_05_t1",
+   "text": "누가, 어느 장면에서. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t0",
+   "text": "시집 이 시대의 아벨에 실린 시의 첫머리입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_06_t1",
+   "text": "시집 이 시대의 아벨에 실린 시의 첫머리입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t0",
+   "text": "화자는 바람에 흔들리는 상한 갈대를 바라보다가, 상처 입은 영혼을 향해 함께 흔들리며 고통 쪽으로 걸어가 보자고 말을 건네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_07_t1",
+   "text": "화자는 바람에 흔들리는 상한 갈대를 바라보다가, 상처 입은 영혼을 향해 함께 흔들리며 고통 쪽으로 걸어가 보자고 말을 건네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t0",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_08_t1",
+   "text": "작가가 노린 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t0",
+   "text": "깊으면야, 돋거니 같은 옛 노래 투의 말끝이 다독이는 가락을 만듭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_09_t1",
+   "text": "깊으면야, 돋거니 같은 옛 노래 투의 말끝이 다독이는 가락을 만듭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t0",
+   "text": "잘림과 돋음을 한 줄에 붙여 놓아, 상처가 난 바로 그 자리에서 새순을 보게 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "sentence_10_t1",
+   "text": "잘림과 돋음을 한 줄에 붙여 놓아, 상처가 난 바로 그 자리에서 새순을 보게 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t0",
+   "text": "오늘의 시, 김소월의 산. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_00_t1",
+   "text": "오늘의 시, 김소월의 산. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t0",
+   "text": "산새도 오리나무. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_01_t1",
+   "text": "산새도 오리나무. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t0",
+   "text": "위에서 운다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_02_t1",
+   "text": "위에서 운다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t0",
+   "text": "산새는 왜 우노, 시메산골. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_03_t1",
+   "text": "산새는 왜 우노, 시메산골. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t0",
+   "text": "영 넘어가려고 그래서 울지. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_04_t1",
+   "text": "영 넘어가려고 그래서 울지. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t0",
+   "text": "눈은 내리네, 와서 덮이네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_05_t1",
+   "text": "눈은 내리네, 와서 덮이네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t0",
+   "text": "오늘도 하룻길. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_06_t1",
+   "text": "오늘도 하룻길. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t0",
+   "text": "칠팔십 리. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_07_t1",
+   "text": "칠팔십 리. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t0",
+   "text": "돌아서서 육십 리는 가기도 했소. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_08_t1",
+   "text": "돌아서서 육십 리는 가기도 했소. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t0",
+   "text": "불귀, 불귀, 다시 불귀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_09_t1",
+   "text": "불귀, 불귀, 다시 불귀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t0",
+   "text": "삼수갑산에 다시 불귀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_10_t1",
+   "text": "삼수갑산에 다시 불귀. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t0",
+   "text": "사나이 속이라 잊으련만. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_11_t1",
+   "text": "사나이 속이라 잊으련만. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t0",
+   "text": "십오 년 정분을 못 잊겠네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_12_t1",
+   "text": "십오 년 정분을 못 잊겠네. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t0",
+   "text": "산에는 오는 눈, 들에는 녹는 눈. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_13_t1",
+   "text": "산에는 오는 눈, 들에는 녹는 눈. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t0",
+   "text": "산새도 오리나무. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_14_t1",
+   "text": "산새도 오리나무. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t0",
+   "text": "위에서 운다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_15_t1",
+   "text": "위에서 운다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t0",
+   "text": "삼수갑산 가는 길은 고개의 길. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_16_t1",
+   "text": "삼수갑산 가는 길은 고개의 길. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t0",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_17_t1",
+   "text": "읽기. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t0",
+   "text": "불귀는 돌아가지 못한다는 뜻이고, 삼수와 갑산은 함경도의 험한 산골입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_18_t1",
+   "text": "불귀는 돌아가지 못한다는 뜻이고, 삼수와 갑산은 함경도의 험한 산골입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t0",
+   "text": "나그네는 하루에 칠팔십 리를 걸었다가 육십 리를 되돌아설 만큼 발길이 무겁지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_19_t1",
+   "text": "나그네는 하루에 칠팔십 리를 걸었다가 육십 리를 되돌아설 만큼 발길이 무겁지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t0",
+   "text": "넘지 못할 고개 앞에서 우는 산새는 곧 그의 마음이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_20_t1",
+   "text": "넘지 못할 고개 앞에서 우는 산새는 곧 그의 마음이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t0",
+   "text": "불귀를 세 번 되뇌는 대목은 새소리 같기도 하고 한숨 같기도 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_21_t1",
+   "text": "불귀를 세 번 되뇌는 대목은 새소리 같기도 하고 한숨 같기도 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t0",
+   "text": "들의 눈은 녹아도 산의 눈은 내내 내린다는 끝 연에서, 십오 년 정분은 녹지 않는 쪽에 남습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "poem_22_t1",
+   "text": "들의 눈은 녹아도 산의 눈은 내내 내린다는 끝 연에서, 십오 년 정분은 녹지 않는 쪽에 남습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t0",
+   "text": "오늘의 소설 구절, 알베르 카뮈의 이방인. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_00_t1",
+   "text": "오늘의 소설 구절, 알베르 카뮈의 이방인. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t0",
+   "text": "오늘 엄마가 죽었다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_01_t1",
+   "text": "오늘 엄마가 죽었다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t0",
+   "text": "어쩌면 어제였는지도, 나는 잘 모르겠다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_02_t1",
+   "text": "어쩌면 어제였는지도, 나는 잘 모르겠다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t0",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_03_t1",
+   "text": "앞뒤 맥락. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t0",
+   "text": "소설의 맨 첫 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_04_t1",
+   "text": "소설의 맨 첫 문장입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t0",
+   "text": "사무원 뫼르소는 양로원에서 온 짧은 전보를 받아요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_05_t1",
+   "text": "사무원 뫼르소는 양로원에서 온 짧은 전보를 받아요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t0",
+   "text": "전보에는 어머니의 사망과 장례 소식만 있을 뿐 언제 돌아가셨는지는 분명하지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_06_t1",
+   "text": "전보에는 어머니의 사망과 장례 소식만 있을 뿐 언제 돌아가셨는지는 분명하지 않습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t0",
+   "text": "그는 휴가를 얻어 버스를 타고 양로원으로 떠나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_07_t1",
+   "text": "그는 휴가를 얻어 버스를 타고 양로원으로 떠나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t0",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_08_t1",
+   "text": "문체와 인물. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t0",
+   "text": "슬프다는 말 대신 모르겠다가 나옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_09_t1",
+   "text": "슬프다는 말 대신 모르겠다가 나옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t0",
+   "text": "뫼르소는 거짓으로 슬픈 척하지 않는 사람이고, 세상은 바로 그 점을 낯설어하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_10_t1",
+   "text": "뫼르소는 거짓으로 슬픈 척하지 않는 사람이고, 세상은 바로 그 점을 낯설어하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_11_t0",
+   "text": "짧게 끊어지는 문장이 서로 이어지지 않은 채 나란히 놓여, 읽는 이도 그의 마음을 짐작만 할 뿐입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_11_t1",
+   "text": "짧게 끊어지는 문장이 서로 이어지지 않은 채 나란히 놓여, 읽는 이도 그의 마음을 짐작만 할 뿐입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_12_t0",
+   "text": "어머니의 장례에서 울지 않았다는 사실은 뒷날 법정에서 그를 옥죄는 근거가 돼요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_12_t1",
+   "text": "어머니의 장례에서 울지 않았다는 사실은 뒷날 법정에서 그를 옥죄는 근거가 돼요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_13_t0",
+   "text": "첫 줄이 이미 소설 전체를 품고 있는 셈입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "novel_13_t1",
+   "text": "첫 줄이 이미 소설 전체를 품고 있는 셈입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t0",
+   "text": "오늘의 문인, 김유정. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_00_t1",
+   "text": "오늘의 문인, 김유정. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t0",
+   "text": "강원도 춘천 실레마을이 고향입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_01_t1",
+   "text": "강원도 춘천 실레마을이 고향입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t0",
+   "text": "어려서 부모를 여의었고, 고향에 내려와 야학을 열어 마을 사람들을 가르쳤지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_02_t1",
+   "text": "어려서 부모를 여의었고, 고향에 내려와 야학을 열어 마을 사람들을 가르쳤지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t0",
+   "text": "천구백삼십오 년 신춘문예로 이름을 알린 뒤 구인회에 들었고, 가난한 농촌 사람들을 웃음 섞인 입말로 그렸어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_03_t1",
+   "text": "천구백삼십오 년 신춘문예로 이름을 알린 뒤 구인회에 들었고, 가난한 농촌 사람들을 웃음 섞인 입말로 그렸어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_04_t0",
+   "text": "병과 싸우며 단편을 쏟아 내다 스물아홉에 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "writer_04_t1",
+   "text": "병과 싸우며 단편을 쏟아 내다 스물아홉에 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t0",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_00_t1",
+   "text": "그날의 문학. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t0",
+   "text": "칠백오십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_01_t1",
+   "text": "칠백오십삼 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t0",
+   "text": "마스나비의 시인 루미, 콘야에서 눈을 감다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_02_t1",
+   "text": "마스나비의 시인 루미, 콘야에서 눈을 감다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t0",
+   "text": "천이백칠십삼 년 오늘, 페르시아어로 시를 쓴 루미가 지금의 튀르키예 콘야에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_03_t1",
+   "text": "천이백칠십삼 년 오늘, 페르시아어로 시를 쓴 루미가 지금의 튀르키예 콘야에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t0",
+   "text": "따르는 이들은 이날을 슬픔이 아니라 신과 하나 되는 혼인의 밤으로 부르며 기려 왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_04_t1",
+   "text": "따르는 이들은 이날을 슬픔이 아니라 신과 하나 되는 혼인의 밤으로 부르며 기려 왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t0",
+   "text": "육십구 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_05_t1",
+   "text": "육십구 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t0",
+   "text": "탐정 피터 윔지 경을 만든 도로시 세이어스, 세상을 떠나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_06_t1",
+   "text": "탐정 피터 윔지 경을 만든 도로시 세이어스, 세상을 떠나다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t0",
+   "text": "천구백오십칠 년 오늘, 영국 추리 작가 도로시 세이어스가 눈을 감았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_07_t1",
+   "text": "천구백오십칠 년 오늘, 영국 추리 작가 도로시 세이어스가 눈을 감았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t0",
+   "text": "귀족 탐정 윔지 경으로 사랑받았고, 만년에는 단테의 신곡을 영어로 옮기는 일에 매달렸지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_08_t1",
+   "text": "귀족 탐정 윔지 경으로 사랑받았고, 만년에는 단테의 신곡을 영어로 옮기는 일에 매달렸지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_09_t0",
+   "text": "삼십구 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_09_t1",
+   "text": "삼십구 년 전 오늘. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_10_t0",
+   "text": "하드리아누스 황제의 회상록의 유르스나르, 미국의 섬에서 숨지다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_10_t1",
+   "text": "하드리아누스 황제의 회상록의 유르스나르, 미국의 섬에서 숨지다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_11_t0",
+   "text": "천구백팔십칠 년 오늘, 벨기에 태생의 프랑스어 작가 마르그리트 유르스나르가 오래 살던 미국 메인주에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_11_t1",
+   "text": "천구백팔십칠 년 오늘, 벨기에 태생의 프랑스어 작가 마르그리트 유르스나르가 오래 살던 미국 메인주에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_12_t0",
+   "text": "천구백팔십 년 여성으로는 처음 프랑스 학술원 회원에 뽑힌 작가예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "day_12_t1",
+   "text": "천구백팔십 년 여성으로는 처음 프랑스 학술원 회원에 뽑힌 작가예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

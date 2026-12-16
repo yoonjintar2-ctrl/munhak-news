@@ -1,0 +1,16 @@
+// 양귀자 『모순』 대표: 시장 양말 좌판 뒤 어머니(왼쪽, 앞치마)와 꽃다발 든 쌍둥이 이모(오른쪽, 같은 얼굴)
+import { grp, ball, thatch, bare, stream, snowfall, steam, bright, whiten, rice, pine, leaves, oilLamp, bundle, flower, sock, bulb } from './2026-12-17-lib.js';
+export const secs = 3;
+export const opts = { bg: 0xf5f3ee, fog: [0xf1efe9, 30, 95] };
+export default function (K) { const { scene, cam } = K; bright(K, 0.8);
+  K.backdrop(scene, { kind: 'town', seed: 1707 }); K.ground(scene, { color: '#e6e3da', line: '#d6d2c7', tiles: 6, repeat: 8 });
+  [[-4.6, 0], [0.7, 1], [6.2, 2]].forEach(([x, i]) => { K.box(5, 5.4, 2, [0xe2ded4, 0xd2cec4, 0xe6e2d8][i], x, 2.7, -4.2, scene); K.box(3.4, 2.8, 0.1, 0xb5b2a9, x, 1.7, -3.15, scene); for (let j = 0; j < 7; j++) { const a = K.box(0.7, 0.08, 1.5, j % 2 ? 0xfaf8f2 : [0x6e6a62, 0x8a867e, 0x55534e][i], x - 2.1 + j * 0.7, 3.75, -2.5, scene); a.rotation.x = 0.35; } for (let j = 0; j < 3; j++) K.box(0.8, 0.7, 0.6, 0xc6b894, x - 1.1 + j * 1.05, 0.35, -2.6, scene); });
+  K.box(4.4, 1.5, 1.5, 0x8a7357, -2.0, 0.75, 1.2, scene); K.box(4.7, 0.12, 1.8, 0xf6f3ea, -2.0, 1.56, 1.2, scene); const cs = [0xffffff, 0x55534e, 0xb5b2a9, 0x8a867e, 0xe2ded2];
+  for (let i = 0; i < 24; i++) { const s = sock(K, scene, -4.0 + (i % 8) * 0.56, 1.74, 0.75 + Math.floor(i / 8) * 0.45, cs[(i * 3) % 5]); s.rotation.x = -1.35; s.scale.setScalar(0.85); }
+  [-4.2, 0.2].forEach(x => K.cyl(0.05, 0.05, 5.2, 0x45443f, x, 2.6, 0.4, scene, 6)); K.box(4.5, 0.05, 0.05, 0x45443f, -2, 5.1, 0.4, scene); const hs = [-3.8, -3.2, -0.9, -0.3].map((x, i) => { const g = grp(K, scene, x, 5.05, 0.4); K.box(0.04, 0.3, 0.04, 0x45443f, 0, -0.1, 0, g); sock(K, g, 0, -0.5, 0, cs[i % 4]); return g; });
+  const face = { hair: 'curly', eyes: 'oval', mouth: 'smile', seed: 17071 };
+  const M = K.person(scene, { ...face, x: -2.1, z: -0.3, rot: -Math.PI + 0.55 - 1.0, coat: 0x6e6a62, outfit: 'apron', skirt: 'long', brows: 'up', scale: 1.04 }); M.hold('L', sock(K, scene, 0, 0, 0, 0xffffff), { at: [0.05, -0.3, -0.1], rot: [-1.6, 0, 0] });
+  const I = K.person(scene, { ...face, x: 2.2, z: 0.7, rot: Math.PI / 2 + 0.75, coat: 0x3a3835, outfit: 'longcoat', skirt: 'pencil', skirtC: 0xb5b2a9, brows: 'flat', scarf: 0xffffff, scale: 1.04 });
+  const bq = grp(K, scene, 0, 0, 0); const cn = K.inked(new K.THREE.Mesh(new K.THREE.ConeGeometry(0.32, 0.9, 12), K.lam(0xb5b2a9))); cn.rotation.x = Math.PI; bq.add(cn); for (let i = 0; i < 7; i++) { const f = flower(K, bq, Math.cos(i * 2.4) * 0.16, Math.sin(i * 2.4) * 0.16, 0.95, i % 3 ? 0xffffff : 0x8a7f7c); f.position.y = 0.05 + (i % 3) * 0.12; f.rotation.z = -Math.cos(i * 2.4) * 0.45; f.rotation.x = Math.sin(i * 2.4) * 0.3; } I.hold('R', bq, { at: [0, -0.15, -0.15], rot: [-1.5, 0, 0] });
+  const bs = [bulb(K, scene, -2.0, 6.9, 1.0), bulb(K, scene, 1.9, 7.1, 0.2)]; cam.position.set(0.1, 3.3, 8.8); cam.lookAt(0, 2.5, -0.6);
+  return (t, ph) => { M.pose({ headYaw: 0.1 * Math.sin(ph), headPitch: 0.03, armL: { fwd: 0.75 + 0.12 * Math.sin(ph * 2), out: 0.45, elbow: 0.75 }, armR: { fwd: 0.6, out: 0.2, elbow: 0.8 } }); I.pose({ headTilt: 0.06 * Math.sin(ph), headPitch: -0.04, armR: { fwd: 0.75 + 0.06 * Math.sin(ph), out: -0.05, elbow: 1.0 }, armL: { fwd: 0.15, elbow: 0.3 } }); hs.forEach((g, i) => g.rotation.z = 0.14 * Math.sin(ph + i)); bs.forEach((g, i) => g.rotation.z = 0.06 * Math.sin(ph + i * 2)); }; }

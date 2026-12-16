@@ -1,0 +1,648 @@
+{
+ "date": "2026-12-17",
+ "no": 35,
+ "publisher": {
+  "name": "윤진탈",
+  "org": "지구별"
+ },
+ "author": {
+  "name": "금로동",
+  "title": "기자"
+ },
+ "lead": "12월 17일, 목요일 아침입니다. 오늘은 '그래도 다시 돋는 것'을 모았어요. 밑둥이 잘려도 새순은 돋는다는 한 줄, 눈 덮인 고개 앞에서 돌아서지 못하는 김소월의 시가 나란히 실렸지요. 1분 문학은 제가 지은 벼를 제 손으로 훔쳐야 했던 형제 이야기, 김유정의 「만무방」과, 똑같은 얼굴로 태어나 전혀 다르게 산 쌍둥이 자매를 지켜보는 양귀자의 『모순』이에요.",
+ "sentence": {
+  "text": "뿌리 깊으면야 / 밑둥 잘리어도 새 순은 돋거니",
+  "speaker": "시적 화자",
+  "work": "상한 영혼을 위하여",
+  "writer": "고정희",
+  "year": 1983,
+  "origin": "국내",
+  "meaning": "겉으로 보이는 것이 다 꺾여도 뿌리가 살아 있으면 끝이 아니라는 말입니다. 다친 사람에게 '괜찮다'고 서둘러 달래는 대신, 네 안에는 아직 뿌리가 있다고 일러 주지요.",
+  "context": "시집 『이 시대의 아벨』에 실린 시의 첫머리입니다. 화자는 바람에 흔들리는 상한 갈대를 바라보다가, 상처 입은 영혼을 향해 함께 흔들리며 고통 쪽으로 걸어가 보자고 말을 건네요.",
+  "craft": "'깊으면야', '돋거니' 같은 옛 노래 투의 말끝이 다독이는 가락을 만듭니다. 잘림과 돋음을 한 줄에 붙여 놓아, 상처가 난 바로 그 자리에서 새순을 보게 하지요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0071057",
+   "https://brunch.co.kr/@yhchoi90rw/1496",
+   "https://m.cafe.daum.net/newstart9/JSsm/1434"
+  ]
+ },
+ "poem": {
+  "title": "산",
+  "writer": "김소월",
+  "year": 1925,
+  "origin": "국내",
+  "book": "시집 『진달래꽃』에 실린 시. 전문(띄어쓰기와 일부 표기는 오늘날에 맞춤)",
+  "public_domain": true,
+  "translator": null,
+  "lines": [
+   "산새도 오리나무",
+   "위에서 운다",
+   "산새는 왜 우노, 시메산골",
+   "영 넘어가려고 그래서 울지.",
+   "",
+   "눈은 내리네, 와서 덮이네.",
+   "오늘도 하룻길",
+   "칠팔십 리",
+   "돌아서서 육십 리는 가기도 했소.",
+   "",
+   "불귀, 불귀, 다시 불귀",
+   "삼수갑산에 다시 불귀.",
+   "사나이 속이라 잊으련만",
+   "십오 년 정분을 못 잊겠네.",
+   "",
+   "산에는 오는 눈, 들에는 녹는 눈.",
+   "산새도 오리나무",
+   "위에서 운다.",
+   "삼수갑산 가는 길은 고개의 길."
+  ],
+  "img": "img/2026-12-17-poem.jpg",
+  "video": "img/2026-12-17-poem.mp4",
+  "alt": "눈 내리는 산고개, 봇짐을 멘 나그네가 길 한가운데 멈춰 서서 온 길을 돌아본다. 앞쪽 잎 진 오리나무 가지에 산새 한 마리가 앉아 고개를 까닥이고, 뒤로 눈 덮인 산이 겹겹이 이어진다",
+  "ai": "A lone Korean traveler in a long white durumagi coat and black horsehair gat hat, cloth bundle on his back, stops on a snowy mountain pass and looks back. A small bird sits on a bare alder branch in front. Layered snow-covered mountains, falling snow.",
+  "analysis": "'불귀'는 돌아가지 못한다는 뜻이고, 삼수와 갑산은 함경도의 험한 산골입니다. 나그네는 하루에 칠팔십 리를 걸었다가 육십 리를 되돌아설 만큼 발길이 무겁지요. 넘지 못할 고개 앞에서 우는 산새는 곧 그의 마음이에요. '불귀'를 세 번 되뇌는 대목은 새소리 같기도 하고 한숨 같기도 합니다. 들의 눈은 녹아도 산의 눈은 내내 내린다는 끝 연에서, 십오 년 정분은 녹지 않는 쪽에 남습니다.",
+  "oneline": "돌아선 걸음 수만큼이, 못 잊는 마음의 길이인가 봅니다.",
+  "sources": [
+   "https://ko.wikisource.org/wiki/%EC%A7%84%EB%8B%AC%EB%9E%98%EA%BD%83_(%EC%8B%9C%EC%A7%91)/%EC%82%B0",
+   "https://m.cafe.daum.net/seoul63/RAu9/16",
+   "https://encykorea.aks.ac.kr/Article/E0054622"
+  ]
+ },
+ "novel": {
+  "title": "이방인",
+  "title_orig": "L'Étranger",
+  "writer": "알베르 카뮈",
+  "year": 1942,
+  "origin": "국외",
+  "where": "1942년에 나온 프랑스 소설의 첫머리. 알제리의 도시 알제",
+  "quote": "오늘 엄마가 죽었다. 어쩌면 어제였는지도, 나는 잘 모르겠다.",
+  "orig": "Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas.",
+  "translator": "금로동 옮김",
+  "img": "img/2026-12-17-novel.jpg",
+  "video": "img/2026-12-17-novel.mp4",
+  "alt": "1940년대 알제의 방, 흰 소매에 조끼 차림의 젊은 남자가 의자에 앉아 전보 한 장을 들고 무표정하게 들여다본다. 열린 창으로 환한 햇빛과 바다가 보이고 커튼과 천장 선풍기가 움직인다",
+  "ai": "A young man with short dark hair in a vest and white shirt sits on a wooden chair in a sparse 1940s Algiers room, expressionless, holds a telegram in his right hand. Open balcony window with blinding sunlight and the sea, curtain, ceiling fan, iron bed.",
+  "context": "소설의 맨 첫 문장입니다. 사무원 뫼르소는 양로원에서 온 짧은 전보를 받아요. 전보에는 어머니의 사망과 장례 소식만 있을 뿐 언제 돌아가셨는지는 분명하지 않습니다. 그는 휴가를 얻어 버스를 타고 양로원으로 떠나지요.",
+  "analysis": "슬프다는 말 대신 '모르겠다'가 나옵니다. 뫼르소는 거짓으로 슬픈 척하지 않는 사람이고, 세상은 바로 그 점을 낯설어하지요. 짧게 끊어지는 문장이 서로 이어지지 않은 채 나란히 놓여, 읽는 이도 그의 마음을 짐작만 할 뿐입니다. 어머니의 장례에서 울지 않았다는 사실은 뒷날 법정에서 그를 옥죄는 근거가 돼요. 첫 줄이 이미 소설 전체를 품고 있는 셈입니다.",
+  "sources": [
+   "https://pedagogie.ac-orleans-tours.fr/fileadmin/user_upload/lettres/EAF_Doublants/Etranger/Etranger_incipit.pdf",
+   "https://bookshelf.mml.ox.ac.uk/?p=2077",
+   "https://www.nobelprize.org/prizes/literature/1957/camus/facts/"
+  ]
+ },
+ "writer": {
+  "name": "김유정",
+  "life": "1908–1937",
+  "bio": "강원도 춘천 실레마을이 고향입니다. 어려서 부모를 여의었고, 고향에 내려와 야학을 열어 마을 사람들을 가르쳤지요. 1935년 신춘문예로 이름을 알린 뒤 구인회에 들었고, 가난한 농촌 사람들을 웃음 섞인 입말로 그렸어요. 병과 싸우며 단편을 쏟아 내다 스물아홉에 세상을 떠났습니다.",
+  "works": [
+   "봄봄",
+   "동백꽃",
+   "만무방"
+  ],
+  "link": "오늘의 1분 고전 「만무방」을 썼습니다. 「봄봄」의 웃음 뒤에 놓인 농촌의 그늘이 가장 짙게 드러나는 작품이에요.",
+  "img": "img/2026-12-17-writer.png",
+  "alt": "얼굴 세부 없이 그린, 두루마기 차림의 젊은 작가가 동백나무 가지 아래 바위에 걸터앉아 공책에 글을 쓰는 옆모습 실루엣 펜화",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0010093",
+   "https://m.seoul.co.kr/news/2004/08/26/20040826070001",
+   "https://www.ohmynews.com/NWS_Web/Mobile/at_pg.aspx?CNTN_CD=A0003274022"
+  ]
+ },
+ "classic": {
+  "title": "만무방",
+  "writer": "김유정",
+  "year": 1935,
+  "origin": "국내",
+  "where": "1935년 신문에 실린 단편. 1930년대 강원도 산골 마을",
+  "oneline": "떠돌이 형과 성실한 소작인 아우. 아우 논의 벼가 사라지자, 형이 도둑을 잡으러 밤 논으로 나섭니다.",
+  "img": "img/2026-12-17-classic.jpg",
+  "video": "img/2026-12-17-classic.mp4",
+  "alt": "가을 산골, 벼가 누렇게 익은 논둑에서 봇짐을 멘 형이 한 손으로 논을 가리키고, 아우는 낫을 쥔 채 고개를 떨구고 서 있다. 뒤로 초가와 산, 바람에 흔들리는 벼",
+  "ai": "Two people beside a ripe rice field in a 1930s Korean mountain village, autumn: a rough vagabond with a cloth bundle points at the field, and his younger brother, a thin tired farmer in a short jeogori jacket, holds a sickle and hangs his head. Thatched house, hills.",
+  "story": [
+   "산마다 단풍이 든 가을, 응칠이는 남의 산에서 송이를 캐며 어슬렁거립니다. 추수로 다들 바쁜 철에 그만 한가하지요. 배가 고프면 송이를 구워 먹고, 닭이 보이면 남의 닭도 잡아먹습니다. 노름에 도둑질까지, 감옥을 네 번이나 다녀온 사람. 마을에서는 이런 이를 '만무방'이라 불러요. 염치없이 막돼먹은 사람이라는 뜻입니다.",
+   "그도 처음부터 그랬던 것은 아니에요. 다섯 해 전까지는 아내와 아들이 있는 부지런한 농사꾼이었습니다. 하지만 아무리 일해도 빚만 늘었지요. 어느 밤 응칠이는 집 안의 세간을 종이에 낱낱이 적어 두고, 빚쟁이들끼리 나누어 가지라 남긴 채 식구를 데리고 달아납니다. 빌어먹으며 떠돌던 부부는 각자 살길을 찾자며 헤어졌어요.",
+   "혼자가 된 응칠이는 하나뿐인 아우가 보고 싶어 이 마을로 흘러듭니다. 아우 응오는 형과 딴판이었지요. 남의 땅을 빌려 농사짓는, 마을에서 소문난 성실한 일꾼입니다. 그런데 이상하게도 올해는 벼가 다 익었는데 베지를 않아요. 지주가 재촉하고 빚쟁이가 다그쳐도, 아내가 아파 틈이 없다고만 합니다.",
+   "까닭은 따로 있었습니다. 지난해 응오는 새벽부터 밤까지 타작을 했어요. 그런데 지주에게 줄 것과 빚을 떼고 나니 남는 쌀이 한 톨도 없었습니다. 빈 지게를 지고 돌아오며 그는 부끄러움에 눈물을 흘렸지요. 벼를 베어 봐야 모두 남의 것이 될 뿐이니, 차라리 베지 않고 버티는 것입니다.",
+   "그러던 어느 날, 응오네 논에서 벼가 사라집니다. 누군가 밤사이 이삭을 잘라 간 거예요. 소식을 들은 응칠이는 가슴이 철렁합니다. 감옥을 드나든 자신이 맨 먼저 의심받을 게 뻔했으니까요. 그는 제 손으로 도둑을 잡아 누명을 벗고, 그길로 마을을 떠나기로 마음먹습니다.",
+   "아우네 집에 들르니 병든 아내는 뼈만 남았고, 응오는 말없이 약을 달이고 있었습니다. 도둑 이야기를 꺼내도 아우는 시큰둥할 뿐이에요. 그날 밤 응칠이는 산속 노름판을 지나 논 가까이 숨어듭니다. 짙은 어둠 속에서 찬 이슬을 맞으며, 몽둥이를 쥐고 기다리지요.",
+   "새벽이 가까울 무렵, 얼굴을 가린 그림자 하나가 논으로 들어섭니다. 사각사각 이삭 자르는 소리가 들려요. 그림자가 벼를 챙겨 나오는 순간, 응칠이가 뛰어나가 길을 막습니다."
+  ],
+  "ending": "쓰러진 도둑의 복면을 벗긴 응칠이는 그만 굳어 버립니다. 아우 응오였어요. 내 것 내가 먹는데 누가 뭐라느냐며, 응오는 울면서 가 버리지요. 제가 지은 벼를 제가 훔쳐야 먹을 수 있었던 것입니다. 응칠이는 쫓아가 좋은 수가 있다고, 함께 남의 황소를 끌어오자고 꾀지만 아우는 손을 뿌리칩니다. 화가 치민 형은 아우를 때려눕히고는, 이내 한숨을 쉬며 그를 등에 업고 고개를 내려옵니다.",
+  "why": "성실하면 빈손이 되고 막살면 오히려 배를 채우는 세상을 형제의 하룻밤에 담았습니다. 누가 진짜 '만무방'인지, 소설은 웃음기 어린 말투로 우리에게 되물어요.",
+  "sources": [
+   "https://ko.wikisource.org/wiki/%EB%A7%8C%EB%AC%B4%EB%B0%A9",
+   "https://encykorea.aks.ac.kr/Article/E0017589",
+   "http://study.zum.com/book/13577"
+  ],
+  "scenes": [
+   {
+    "after": 0,
+    "img": "img/2026-12-17-classic-s1.jpg",
+    "video": "img/2026-12-17-classic-s1.mp4",
+    "alt": "단풍 든 솔숲, 덥수룩한 머리에 봇짐을 멘 응칠이가 쪼그려 앉듯 몸을 굽혀 소나무 밑 송이를 집어 들고 있다. 곁에 송이가 몇 송이 돋았고 낙엽이 흩날린다",
+    "ai": "A scruffy Korean vagabond in a patched jeogori jacket bends down under a red pine in an autumn forest, picking a thick pale pine mushroom with his right hand. More mushrooms among fallen needles, drifting leaves, 1930s Korea."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-17-classic-s2.jpg",
+    "video": "img/2026-12-17-classic-s2.mp4",
+    "alt": "초가 흙방, 아내가 이불을 덮고 누워 있고 응오가 화로 앞에 앉아 부채질하며 약탕관을 달인다. 김이 오르고 등잔불이 흔들린다",
+    "ai": "A poor 1930s Korean mud-walled room at night: a young farmer in a short jeogori jacket sits fanning a small clay stove with a medicine pot, steam rising, while his sick wife lies under a quilt behind him. Oil lamp, paper door."
+   },
+   {
+    "after": 6,
+    "img": "img/2026-12-17-classic-s3.jpg",
+    "video": "img/2026-12-17-classic-s3.mp4",
+    "alt": "달 뜬 밤의 논, 얼굴을 천으로 가린 사람이 허리를 굽혀 벼 이삭을 자르고, 왼쪽 나무 뒤에서 응칠이가 몸을 숨긴 채 지켜본다. 벼가 바람에 흔들린다",
+    "ai": "Night rice field under a moon in 1930s Korea: a figure with a cloth covering his face bends over cutting rice ears with a sickle, while another man hides behind a tree trunk on the left watching. Swaying rice, dark hills."
+   }
+  ]
+ },
+ "modern": {
+  "title": "모순",
+  "writer": "양귀자",
+  "year": 1998,
+  "origin": "국내",
+  "where": "1998년에 나온 장편소설. 1990년대 서울",
+  "oneline": "같은 얼굴로 태어난 어머니와 이모. 스물다섯 안진진은 두 인생을 지켜보며 자기 앞의 두 남자 사이에서 망설입니다.",
+  "img": "img/2026-12-17-modern.jpg",
+  "video": "img/2026-12-17-modern.mp4",
+  "alt": "1990년대 시장 골목, 앞치마를 두른 어머니가 양말이 가득한 좌판 뒤에 서서 양말을 흔들어 보이고, 똑같은 얼굴에 고운 외투와 치마를 입은 쌍둥이 이모가 꽃다발을 들고 마주 서 있다. 매달린 양말과 전구가 흔들린다",
+  "ai": "Two people, identical middle-aged twin sisters, in a 1990s Korean market alley: one in an apron with a plain cardigan behind a stall piled with socks, holding up a pair of socks; the other in an elegant coat and skirt holds a bouquet. Awning, hanging light bulbs.",
+  "story": [
+   "스물다섯 살 안진진은 어느 날 아침, 이렇게 살아서는 안 된다고 문득 부르짖습니다. 온 생애를 걸고 제 삶을 들여다보기로 마음먹지요. 하지만 둘러보면 집안은 바람 잘 날이 없어요. 술만 마시면 딴사람이 되던 아버지는 집을 나가 소식이 없고, 남동생 진모는 건달 두목 흉내를 내며 거리를 떠돕니다.",
+   "그 집을 떠받치는 사람은 어머니입니다. 시장에서 양말을 팔며 억척스럽게 두 남매를 키웠지요. 그런 어머니에게는 한날에 태어난 쌍둥이 동생이 있어요. 진진의 이모입니다. 나란히 서면 가려내기 어려울 만큼 얼굴이 똑같은 두 사람. 그러나 결혼을 하면서 자매의 인생은 정반대로 갈라집니다.",
+   "이모는 성실하고 돈 잘 버는 건축가를 만나 넓은 집에서 살아요. 아이들은 반듯하게 자라 유학을 떠났고, 걱정거리라고는 없어 보입니다. 비가 오면 창밖을 보고 꽃 한 송이에도 설레는 이모를 진진은 무척 좋아하지요. 어린 시절에는 이모가 내 어머니였으면 하고 바란 적도 있었습니다.",
+   "진진에게는 두 남자가 있습니다. 나영규는 모든 것을 계획표대로 움직이는 사람이에요. 만날 곳과 먹을 것, 앞날까지 빈틈없이 짜 놓지요. 그와 함께 있으면 편하고, 진진은 집안 이야기도 숨김없이 털어놓습니다.",
+   "김장우는 들꽃을 찍는 가난한 사진작가입니다. 계획보다 마음이 앞서고, 고생하며 자신을 키운 형을 끔찍이 아껴요. 진진은 그에게 자꾸 마음이 기웁니다. 그런데 정작 그 앞에서는 집안의 부끄러운 사정을 말하지 못하지요. 사랑하는 사람에게는 솔직해질 수 없다는 것, 그 또한 모순이었습니다.",
+   "그러는 동안 진모가 큰 사고를 치고 감옥에 갇힙니다. 어머니는 주저앉는 대신 오히려 힘이 솟아요. 법률 책을 사다 밑줄을 긋고, 면회를 다니고, 장사를 더 열심히 하지요. 불행이 닥칠 때마다 어머니는 더 펄펄 살아납니다.",
+   "반대로 이모의 얼굴에는 자꾸 그늘이 집니다. 무엇 하나 모자라지 않은 넓고 조용한 집에서, 이모는 무언가를 견디고 있는 듯했어요. 남들은 그저 복에 겨운 투정이라 여겼을지도 모르지요. 그러던 어느 날, 이모가 진진 앞으로 쓴 편지 한 통이 도착합니다."
+  ],
+  "ending": "편지를 남기고 이모는 세상을 떠납니다. 남들 눈에 행복해 보이던 나날이 자신에게는 무덤처럼 고요하고 답답했다고, 늘 바쁘고 힘겹게 사는 언니가 부러웠다고 적혀 있었어요. 얼마 뒤 집 나갔던 아버지가 병든 몸으로 돌아오고, 어머니는 또 하나의 짐을 끌어안습니다. 진진은 마침내 사랑한 김장우가 아니라 나영규와 결혼하기로 해요. 이모가 견디지 못한 그 평온이, 자신에게는 한 번도 없었던 것이었으니까요.",
+  "why": "행복과 불행이 서로의 얼굴을 하고 있다는 것을 쌍둥이로 보여 줍니다. 나온 지 스무 해가 훌쩍 넘도록 새 독자가 찾아와, 저마다 다른 문장에 밑줄을 긋는 소설이에요.",
+  "sources": [
+   "https://sgsg.hankyung.com/article/2025121934101",
+   "https://book.skku.edu/%EB%AA%A8%EC%88%9C-%EC%96%91%EA%B7%80%EC%9E%90-%EC%9E%A5%ED%8E%B8%EC%86%8C%EC%84%A4-16/",
+   "https://brunch.co.kr/@bhhmother/194"
+  ],
+  "scenes": [
+   {
+    "after": 2,
+    "img": "img/2026-12-17-modern-s1.jpg",
+    "video": "img/2026-12-17-modern-s1.mp4",
+    "alt": "넓고 환한 거실, 곱게 차려입은 이모가 커다란 창 앞에 서서 빗줄기를 바라본다. 곁에 꽃병과 피아노, 소파가 놓이고 커튼이 흔들린다",
+    "ai": "An elegant middle-aged Korean woman with a bun, in a sweater and long skirt, stands alone at a huge living room window watching the rain. Upright piano, vase of flowers, sofa, curtains, 1990s wealthy home."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-17-modern-s2.jpg",
+    "video": "img/2026-12-17-modern-s2.mp4",
+    "alt": "봄 산기슭, 베레모를 쓴 김장우가 몸을 굽혀 들꽃에 카메라를 대고, 뒤에서 주름치마에 긴 머리의 진진이 웃으며 바라본다. 들꽃이 바람에 흔들린다",
+    "ai": "Two people on a spring hillside in 1990s Korea: a young man bends down holding a film camera toward small wildflowers, while a young woman with long hair in a sweater and pleated skirt watches him smiling. Swaying wildflowers, hills."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-17-modern-s3.jpg",
+    "video": "img/2026-12-17-modern-s3.mp4",
+    "alt": "밤의 좁은 방, 어머니가 낮은 상 앞에 앉아 두꺼운 법률 책에 연필로 밑줄을 긋는다. 곁에 양말 꾸러미가 쌓였고 천장 전등이 흔들린다",
+    "ai": "A middle-aged Korean mother with short curly hair sits at a low table at night in a small room, underlining a thick law book with a pencil in her right hand. Bundles of socks piled beside her, hanging lamp, 1990s."
+   }
+  ]
+ },
+ "trivia": [
+  {
+   "q": "김유정의 소설 제목 '만무방'은 염치없이 막돼먹은 사람을 이르는 말이다.",
+   "a": "O",
+   "why": "소설에서는 떠돌이 형 응칠이를 가리키는 말 같지요. 그런데 끝까지 읽으면 누가 진짜 만무방인지 다시 묻게 됩니다."
+  },
+  {
+   "q": "『이방인』을 쓴 알베르 카뮈는 프랑스 파리에서 태어났다.",
+   "a": "X",
+   "why": "당시 프랑스가 다스리던 북아프리카 알제리에서 태어났어요. 『이방인』의 눈부신 햇빛과 바다도 알제의 풍경입니다."
+  },
+  {
+   "q": "김소월의 시 「산」에 되풀이되는 '불귀'는 돌아오거나 돌아가지 못한다는 뜻이다.",
+   "a": "O",
+   "why": "아니 불(不)에 돌아갈 귀(歸)예요. 세 번 거듭 읽으면 산새 울음소리처럼도 들리지요."
+  }
+ ],
+ "trivia_sources": [
+  "https://encykorea.aks.ac.kr/Article/E0017589",
+  "https://www.nobelprize.org/prizes/literature/1957/camus/facts/",
+  "https://m.cafe.daum.net/seoul63/RAu9/16"
+ ],
+ "calendar": "1830년 12월 17일 — 형 에드몽과 함께 소설과 『일기』를 쓴 쥘 드 공쿠르, 파리에서 태어나다. 공쿠르상은 이 형제의 이름에서 왔다",
+ "calendar_sources": [
+  "https://en.wikipedia.org/wiki/Jules_de_Goncourt",
+  "https://www.universalis.fr/encyclopedie/goncourt-edmond-et-jules-de/"
+ ],
+ "onthisday": [
+  {
+   "year": "1273",
+   "title": "『마스나비』의 시인 루미, 콘야에서 눈을 감다",
+   "body": "1273년 오늘, 페르시아어로 시를 쓴 루미가 지금의 튀르키예 콘야에서 세상을 떠났습니다. 따르는 이들은 이날을 슬픔이 아니라 신과 하나 되는 '혼인의 밤'으로 부르며 기려 왔어요.",
+   "sources": [
+    "https://blog.oup.com/2011/12/rumi/",
+    "https://www.aa.com.tr/en/culture-and-art/commemorating-rumi-on-his-745th-death-anniversary/1341245"
+   ]
+  },
+  {
+   "year": "1957",
+   "title": "탐정 피터 윔지 경을 만든 도로시 세이어스, 세상을 떠나다",
+   "body": "1957년 오늘, 영국 추리 작가 도로시 세이어스가 눈을 감았습니다. 귀족 탐정 윔지 경으로 사랑받았고, 만년에는 단테의 『신곡』을 영어로 옮기는 일에 매달렸지요.",
+   "sources": [
+    "https://Wikipedia.com/wiki/December_17",
+    "https://wiki.riteme.site/wiki/Portal:Literature/Adil_archive/December/17"
+   ]
+  },
+  {
+   "year": "1987",
+   "title": "『하드리아누스 황제의 회상록』의 유르스나르, 미국의 섬에서 숨지다",
+   "body": "1987년 오늘, 벨기에 태생의 프랑스어 작가 마르그리트 유르스나르가 오래 살던 미국 메인주에서 세상을 떠났습니다. 1980년 여성으로는 처음 프랑스 학술원 회원에 뽑힌 작가예요.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marguerite_Yourcenar",
+    "https://www.ebsco.com/research-starters/womens-studies-and-feminism/marguerite-yourcenar-becomes-first-woman-elected"
+   ]
+  }
+ ],
+ "man": {
+  "kind": "선장",
+  "name": "레너드 라루 (Leonard LaRue)",
+  "sub": "미국 · 1914–2001 · 흥남에서 1만 4천 명을 태운 화물선의 선장",
+  "img": "img/2026-12-17-man.jpg",
+  "video": "img/2026-12-17-man.mp4",
+  "cap": "3D 삽화",
+  "alt": "눈발 날리는 겨울 부두, 선장 모자에 긴 외투와 목도리를 두른 남자가 정면을 보고 서서 한 팔을 벌려 사람들을 배로 안내한다. 뒤로 커다란 화물선과 짐을 이고 진 피란민의 줄이 보이고 바닷물이 일렁인다(실제 인물 아님)",
+  "ai": "A ship captain in a dark long coat, peaked cap and white scarf stands on a snowy winter pier, full body, one arm raised to guide people aboard, seen from a moderate distance with no facial detail. Behind him a big gray cargo ship and a long line of refugees with bundles. No insignia.",
+  "bio": "1950년 겨울, 화물선 메러디스 빅토리호를 이끌고 흥남 앞바다에 있던 선장입니다. 승객은 열두 명밖에 태울 수 없는 배였지만, 부두를 메운 피란민을 보고 태울 수 있는 만큼 태우라고 했지요. 훗날 그는 바다를 떠나 수도사가 되었고, 그 일을 좀처럼 자랑하지 않았습니다.",
+  "feats": [
+   {
+    "when": "1950.12.22",
+    "text": "밤부터 이튿날까지 피란민 약 1만 4천 명을 배에 태웠습니다. 짐을 싣던 칸칸마다 사람이 빼곡히 들어섰어요."
+   },
+   {
+    "when": "12.23~25",
+    "text": "먹을 것도 물도 의사도 모자란 항해 끝에 성탄절, 거제도에 닿았습니다. 배에서는 새 생명이 다섯이나 태어났지요."
+   },
+   {
+    "when": "1954",
+    "text": "뱃사람의 삶을 접고 미국 뉴저지의 베네딕도회 수도원에 들어갔습니다. 수도명은 마리누스였어요."
+   },
+   {
+    "when": "2001.10.14",
+    "text": "수도원에서 조용히 눈을 감았습니다. 지금은 가톨릭교회에서 그를 성인으로 올리려는 절차가 진행되고 있어요."
+   }
+  ],
+  "quote": "하느님의 손이 내 배의 키를 잡고 있었습니다.",
+  "quote_by": "훗날 그 항해를 돌아보며 (금로동 옮김)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Leonard_LaRue",
+   "https://en.wikipedia.org/wiki/SS_Meredith_Victory",
+   "https://nedforney.com/index.php/2018/07/23/leonard-larue-meredith-victory-hungnam-evacuation",
+   "https://www.ucanews.com/news/korean-war-hero-of-christmas-miracle-advances-toward-sainthood/93094",
+   "https://news2day.co.kr/article/20200115146522"
+  ]
+ },
+ "food": {
+  "name": "클램 차우더",
+  "work": "모비 딕",
+  "writer": "허먼 멜빌",
+  "year": "1851",
+  "where": "낸터킷섬의 여관 '트라이 포츠'",
+  "img": "img/2026-12-17-food.jpg",
+  "video": "img/2026-12-17-food.mp4",
+  "alt": "나무 탁자 위 깊은 사기그릇에 뽀얀 조개 수프가 담겨 김이 오르고, 조갯살과 돼지고기 조각, 버터가 떠 있다. 곁에 껍데기째 벌어진 조개와 둥근 건빵, 나무 숟가락, 촛불, 창밖에 돛단배가 흔들린다",
+  "ai": "On a rough wooden tavern table: a deep white bowl of creamy clam chowder with small round clams, bits of salt pork and a melting pat of butter, steam rising. Open clam shells, round hard ship biscuits, wooden spoon, a candle. Window with a sailing ship at sea.",
+  "quote": "개암보다 클까 말까 한, 즙 많은 작은 조개로 끓인 것이었다.",
+  "quote_by": "여관에서 차우더를 맛본 이슈메일 (15장, 금로동 옮김)",
+  "orig": "It was made of small juicy clams, scarcely bigger than hazel nuts",
+  "body": [
+   "고래잡이배를 타러 낸터킷섬에 온 이슈메일과 퀴퀘그는 춥고 배고픈 밤에 여관을 찾아듭니다. 주인아주머니가 던진 말은 딱 한마디, \"조개, 아니면 대구?\" 두 사람은 차가운 조개 하나를 나눠 먹으라는 줄 알고 실망하지요. 그런데 부엌에서 김이 무럭무럭 나는 그릇이 나옵니다.",
+   "작은 조개에 잘게 부순 건빵과 소금에 절인 돼지고기를 넣고, 버터와 후추로 맛을 낸 차우더였습니다. 둘은 순식간에 비우고는 이번엔 \"대구!\"를 외쳐 또 한 그릇을 먹어요. 건빵은 뱃사람들이 배에 싣고 다니던 음식이니, 바다의 살림이 그대로 담긴 수프인 셈입니다.",
+   "차우더라는 이름은 솥을 뜻하는 프랑스 말 '쇼디에르'에서 왔다는 이야기가 널리 알려졌지만 여러 설이 있습니다. 오늘날에는 우유를 넣은 뽀얀 뉴잉글랜드식과 토마토를 넣은 붉은 맨해튼식이 유명하지요. 1939년에는 메인주의 한 의원이 차우더에 토마토를 넣지 못하게 하자는 법안까지 냈다고 해요.",
+   "멜빌은 이 여관을 두고 아침도 점심도 저녁도 차우더라, 옷에서 생선 가시가 나오지 않나 살피게 될 정도라고 너스레를 떱니다. 무섭고 긴 항해가 시작되기 전, 소설에서 가장 따뜻한 한 끼예요. 먼 길을 떠나는 사람에게는 이런 저녁이 하나쯤 필요하지요."
+  ],
+  "try": "크래커를 손으로 잘게 부숴 조개 수프에 넣어 보세요. 낸터킷 뱃사람들의 방식과 닮은 한술이에요.",
+  "sources": [
+   "https://www.gutenberg.org/files/15/old/text/moby-015.txt",
+   "https://theamericanscholar.org/melvilles-chowder/",
+   "https://en.wikipedia.org/wiki/Chowder",
+   "https://newenglandhistoricalsociety.com/maines-great-clam-chowder-war-of-1939/"
+  ],
+  "short": {
+   "hook": "허먼 멜빌의 『모비 딕』, 고래보다 먼저 나오는 건 조개 수프예요.",
+   "lines": [
+    "고래잡이배를 타러 온 이슈메일과 친구는 춥고 배고픈 밤에 섬의 여관을 찾아듭니다.",
+    "주인아주머니의 말은 딱 한마디. 조개, 아니면 대구?",
+    "차가운 조개 하나가 전부인 줄 알고 실망한 순간, 김이 나는 차우더가 나오지요.",
+    "작은 조개에 부순 건빵과 절인 돼지고기, 그리고 버터.",
+    "둘은 순식간에 비우고 대구 차우더까지 시켜 먹습니다.",
+    "무섭고 긴 항해가 시작되기 전, 소설에서 가장 따뜻한 한 끼예요."
+   ],
+   "outro": "눈 덮인 고개를 노래한 김소월의 시는 오늘 문학늬우스에서 만나요.",
+   "thumb": [
+    "모비 딕 속",
+    "조개 수프"
+   ],
+   "title": "허먼 멜빌 『모비 딕』 클램 차우더, 고래를 만나기 전의 따뜻한 한 끼 | 문학 한술 #모비딕 #클램차우더 #허먼멜빌 #shorts"
+  }
+ },
+ "zodiac": [
+  {
+   "key": "rat",
+   "animal": "쥐",
+   "text": "매아미 맵다 울고 / 쓰르라미 쓰다 우니",
+   "writer": "이정신",
+   "work": "매아미 맵다 울고(시조)",
+   "year": "18세기",
+   "note": "저마다 제 목소리로 우는 법이지요. 오늘은 남의 말에 덜 흔들리고 내 입맛을 믿어 보세요.",
+   "sources": [
+    "https://www.imaeil.com/page/view/2013111413362907011",
+    "https://m.cafe.daum.net/musukg/86nQ/2346"
+   ]
+  },
+  {
+   "key": "ox",
+   "animal": "소",
+   "text": "들불이 태워도 다 사라지지 않고 / 봄바람 불면 다시 돋아난다",
+   "orig": "野火燒不盡 春風吹又生",
+   "translator": "금로동 옮김",
+   "writer": "백거이",
+   "work": "부득고원초송별(賦得古原草送別)",
+   "year": "8세기",
+   "note": "다 끝난 것 같은 일에도 뿌리는 남아 있어요. 오늘은 접어 둔 계획을 한 번 꺼내 보세요.",
+   "sources": [
+    "https://tangshi.tuxfamily.org/baijuyi/0006.html",
+    "https://sgsg.hankyung.com/article/2025082995071"
+   ]
+  },
+  {
+   "key": "tiger",
+   "animal": "범",
+   "text": "일어서라는 부름을 받기 전까지 / 우리는 제 키를 알지 못한다",
+   "orig": "We never know how high we are / Till we are called to rise",
+   "translator": "금로동 옮김",
+   "writer": "에밀리 디킨슨",
+   "work": "우리는 제 키를 알지 못한다(1176)",
+   "year": "19세기",
+   "note": "생각보다 큰 사람일지 몰라요. 망설이던 자리에 오늘은 먼저 손을 들어 보세요.",
+   "sources": [
+    "https://poets.org/poem/we-never-know-how-high-we-are-1176/print"
+   ]
+  },
+  {
+   "key": "rabbit",
+   "animal": "토끼",
+   "text": "달은 과일보다 향그럽다",
+   "writer": "장만영",
+   "work": "달·포도·잎사귀",
+   "year": 1936,
+   "note": "고개를 들면 공짜로 누리는 것이 많아요. 오늘 밤엔 잠깐 하늘을 올려다보세요.",
+   "sources": [
+    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0000097444",
+    "https://weekly.khan.co.kr/article/201709261543391"
+   ]
+  },
+  {
+   "key": "dragon",
+   "animal": "용",
+   "text": "외로이 흘러간 한 송이 구름 / 이 밤을 어디메서 쉬리라던고",
+   "writer": "조지훈",
+   "work": "파초우(芭蕉雨)",
+   "year": 1946,
+   "note": "바쁘게 흘러온 하루에도 쉴 곳은 필요하지요. 오늘은 마음 놓을 자리를 하나 정해 두세요.",
+   "sources": [
+    "https://m.cafe.daum.net/krcho45/7O8C/108",
+    "https://www.dg1news.com/news/articleView.html?idxno=684"
+   ]
+  },
+  {
+   "key": "snake",
+   "animal": "뱀",
+   "text": "연륜이 자라듯이 / 달이 자라는 고요한 밤에",
+   "writer": "윤동주",
+   "work": "달같이",
+   "year": 1939,
+   "note": "눈에 띄지 않아도 안에서는 나이테가 늘고 있어요. 오늘은 조용히 자라는 쪽을 믿어 보세요.",
+   "sources": [
+    "https://ko.wikisource.org/wiki/%ED%95%98%EB%8A%98%EA%B3%BC_%EB%B0%94%EB%9E%8C%EA%B3%BC_%EB%B3%84%EA%B3%BC_%EC%8B%9C_(1955%EB%85%84)/%EB%8B%AC%EA%B0%99%EC%9D%B4"
+   ]
+  },
+  {
+   "key": "horse",
+   "animal": "말",
+   "text": "푸른 산이 흰 구름을 지니고 살듯 / 내 머리 위에는 항상 푸른 하늘이 있다",
+   "writer": "신석정",
+   "work": "들길에 서서",
+   "year": 1939,
+   "note": "무엇을 이루지 않아도 이미 지닌 것이 있지요. 오늘은 어깨를 펴고 걸어 보세요.",
+   "sources": [
+    "https://m.korea.kr/news/cultureColumnView.do?newsId=148875166",
+    "https://m.seoul.co.kr/news/2004/09/09/20040909066001"
+   ]
+  },
+  {
+   "key": "sheep",
+   "animal": "양",
+   "text": "당신을 어떻게 사랑하느냐고요? / 그 방법을 헤아려 볼게요",
+   "orig": "How do I love thee? Let me count the ways.",
+   "translator": "금로동 옮김",
+   "writer": "엘리자베스 배럿 브라우닝",
+   "work": "포르투갈 소네트 43번",
+   "year": 1850,
+   "note": "마음은 하나하나 세어 볼수록 또렷해져요. 고마운 까닭 세 가지를 적어 건네 보세요.",
+   "sources": [
+    "https://poets.org/poem/how-do-i-love-thee-sonnet-43"
+   ]
+  },
+  {
+   "key": "monkey",
+   "animal": "원숭이",
+   "text": "저녁을 먹고 나면 허물없이 찾아가 / 차 한 잔을 마시고 싶다고 말할 수 있는 친구",
+   "writer": "유안진",
+   "work": "지란지교를 꿈꾸며",
+   "year": "20세기",
+   "note": "그런 친구가 떠오르면 먼저 연락해도 좋지요. 오늘은 안부 한 줄로 문을 두드려 보세요.",
+   "sources": [
+    "https://m.cafe.daum.net/yesarts/EOWv/4182"
+   ]
+  },
+  {
+   "key": "rooster",
+   "animal": "닭",
+   "text": "당신이 맑은 새벽에 나무 그늘 사이에서 산보할 때에",
+   "writer": "한용운",
+   "work": "나의 꿈",
+   "year": 1926,
+   "note": "하루에서 가장 맑은 시간이 새벽이지요. 조금 일찍 나서서 나무 있는 길로 걸어 보세요.",
+   "sources": [
+    "https://poets.org/poem/my-dream"
+   ]
+  },
+  {
+   "key": "dog",
+   "animal": "개",
+   "text": "벗이여, 그대를 생각하는 동안만은 / 잃은 것 모두 돌아오고 슬픔도 끝나네",
+   "orig": "But if the while I think on thee, dear friend, / All losses are restored and sorrows end.",
+   "translator": "금로동 옮김",
+   "writer": "윌리엄 셰익스피어",
+   "work": "소네트 30",
+   "year": 1609,
+   "note": "떠올리기만 해도 기운 나는 얼굴이 있어요. 오늘은 그 사람과의 좋은 기억을 꺼내 보세요.",
+   "sources": [
+    "https://www.folger.edu/explore/shakespeares-works/shakespeares-sonnets/read/30"
+   ]
+  },
+  {
+   "key": "pig",
+   "animal": "돼지",
+   "text": "사랑은 들장미 같고 / 우정은 호랑가시나무 같다",
+   "orig": "Love is like the wild rose-briar, / Friendship like the holly-tree",
+   "translator": "금로동 옮김",
+   "writer": "에밀리 브론테",
+   "work": "사랑과 우정(Love and Friendship)",
+   "year": "19세기",
+   "note": "겨울에도 푸른 것은 오래된 사이지요. 늘 곁에 있던 사람에게 따뜻한 말을 건네 보세요.",
+   "sources": [
+    "https://www.poetryfoundation.org/poems-and-poets/poems/detail/50537",
+    "https://etc.usf.edu/lit2go/75/poems-of-emily-bronte/5156/love-and-friendship/"
+   ]
+  }
+ ],
+ "puzzle": {
+  "size": [
+   5,
+   11
+  ],
+  "words": [
+   {
+    "n": 2,
+    "dir": "across",
+    "r": 1,
+    "c": 2,
+    "a": "화물선",
+    "clue": "짐을 나르는 배"
+   },
+   {
+    "n": 4,
+    "dir": "across",
+    "r": 1,
+    "c": 6,
+    "a": "김유정",
+    "clue": "「만무방」과 「봄봄」의 작가"
+   },
+   {
+    "n": 6,
+    "dir": "across",
+    "r": 2,
+    "c": 1,
+    "a": "모자",
+    "clue": "선장이 머리에 쓴 것"
+   },
+   {
+    "n": 7,
+    "dir": "across",
+    "r": 2,
+    "c": 4,
+    "a": "장사",
+    "clue": "어머니가 시장에서 하는 일"
+   },
+   {
+    "n": 9,
+    "dir": "across",
+    "r": 2,
+    "c": 8,
+    "a": "거제도",
+    "clue": "메러디스 빅토리호가 성탄절에 닿은 섬"
+   },
+   {
+    "n": 11,
+    "dir": "across",
+    "r": 3,
+    "c": 0,
+    "a": "새순",
+    "clue": "잘린 밑둥에서 다시 돋는 것"
+   },
+   {
+    "n": 12,
+    "dir": "across",
+    "r": 3,
+    "c": 7,
+    "a": "시장",
+    "clue": "물건을 사고파는 곳"
+   },
+   {
+    "n": 13,
+    "dir": "across",
+    "r": 4,
+    "c": 5,
+    "a": "이방인",
+    "clue": "카뮈 소설, 낯선 곳에서 온 사람"
+   },
+   {
+    "n": 1,
+    "dir": "down",
+    "r": 0,
+    "c": 3,
+    "a": "선물",
+    "clue": "성탄절에 주고받는 것"
+   },
+   {
+    "n": 2,
+    "dir": "down",
+    "r": 1,
+    "c": 2,
+    "a": "화자",
+    "clue": "시나 소설에서 말하는 이"
+   },
+   {
+    "n": 3,
+    "dir": "down",
+    "r": 1,
+    "c": 4,
+    "a": "선장",
+    "clue": "레너드 라루의 직업"
+   },
+   {
+    "n": 5,
+    "dir": "down",
+    "r": 1,
+    "c": 8,
+    "a": "정거장",
+    "clue": "기차가 머무는 곳"
+   },
+   {
+    "n": 6,
+    "dir": "down",
+    "r": 2,
+    "c": 1,
+    "a": "모순",
+    "clue": "창과 방패에서 나온 말, 앞뒤가 맞지 않음"
+   },
+   {
+    "n": 8,
+    "dir": "down",
+    "r": 2,
+    "c": 5,
+    "a": "사나이",
+    "clue": "'속이라 잊으련만' 앞에 오는, 남자를 이르는 말"
+   },
+   {
+    "n": 10,
+    "dir": "down",
+    "r": 2,
+    "c": 10,
+    "a": "도둑",
+    "clue": "응칠이가 밤 논에서 기다린 사람"
+   },
+   {
+    "n": 12,
+    "dir": "down",
+    "r": 3,
+    "c": 7,
+    "a": "시인",
+    "clue": "시를 짓는 사람"
+   }
+  ]
+ }
+}

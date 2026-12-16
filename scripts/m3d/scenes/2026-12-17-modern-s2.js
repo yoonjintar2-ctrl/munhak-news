@@ -1,0 +1,14 @@
+// 『모순』 장면2: 봄 산기슭. 김장우(왼쪽, 베레모, 오른쪽 들꽃을 찍음), 진진(오른쪽, 긴 머리, 왼쪽을 보며 웃음)
+import { grp, ball, thatch, bare, stream, snowfall, steam, bright, whiten, rice, pine, leaves, oilLamp, bundle, flower, sock, bulb } from './2026-12-17-lib.js';
+export const secs = 3;
+export const opts = { bg: 0xf7f6f0, fog: [0xf3f1ea, 30, 95] };
+export default function (K) { const { THREE, scene, cam } = K; bright(K, 0.8);
+  K.backdrop(scene, { kind: 'country', seed: 1709, near: false }); K.ground(scene, { color: '#e4e5d8', line: '#d8d9cb', tiles: 3, repeat: 4 }); const tr = [[-5.6, -3, 1.0], [5.8, -3.4, 1.1], [-2, -7, 1.1], [3, -8, 1]].map(([x, z, s], i) => pine(K, scene, x, z, s, 0xa5aa96));
+  const fs = []; for (let i = 0; i < 34; i++) fs.push(flower(K, scene, -5.5 + ((i * 0.618) % 1) * 11, -3 + ((i * 0.4142) % 1) * 3.2, 0.7 + (i % 3) * 0.12, i % 4 ? 0xffffff : 0xb9aab4)); [[0.0, 1.8, 1.5], [0.45, 1.5, 1.35], [-0.2, 1.3, 1.2], [0.75, 2.0, 1.15]].forEach(([x, z, s], i) => fs.push(flower(K, scene, x, z, s, i % 2 ? 0xd8c6d0 : 0xffffff)));
+  [[4.9, 1.2, 0.7], [-4.8, 0.9, 0.8], [0.4, 0.5, 0.45]].forEach(([x, z, r]) => ball(K, scene, r, 0xb5b2a9, x, 0.1, z, 1.4, 0.8, 1));
+  const G = K.person(scene, { x: -2.1, z: 0.7, rot: -Math.PI / 2 - 0.5, coat: 0x55534e, outfit: 'vest', sleeve: 0xd8d4c8, pants: 0x2e2e2c, hair: 'beret', eyes: 'dot', brows: 'flat', mouth: 'smile', backpack: true, seed: 17091 });
+  const ca = grp(K, G.headG, 0, 0.2, -0.75); K.box(0.6, 0.38, 0.26, 0x1e1e1e, 0, 0, 0, ca); K.box(0.22, 0.12, 0.2, 0x2e2e2c, 0, 0.24, 0, ca); const ln = K.cyl(0.15, 0.17, 0.32, 0x45443f, 0, 0, -0.28, ca, 16); ln.rotation.x = Math.PI / 2; const fl = K.flat(0xffffff); const ls = new THREE.Mesh(new THREE.CircleGeometry(0.1, 14), fl); ls.rotation.y = Math.PI; ls.position.z = -0.45; ca.add(ls);
+  const J = K.person(scene, { x: 2.6, z: 0.3, rot: Math.PI / 2 + 0.7, coat: 0x6e6a62, outfit: 'sweater', skirt: 'pleat', skirtC: 0xd2cec4, hair: 'long', eyes: 'smile', brows: 'up', mouth: 'smile', seed: 17092 });
+  const bf = [0, 1].map(i => { const g = grp(K, scene, 0, 0, 0); return [g, [1, -1].map(s => { const p = grp(K, g, 0, 0, 0); K.box(0.2, 0.02, 0.26, 0xfaf7f2, s * 0.11, 0, 0, p); return p; })]; });
+  cam.position.set(0.2, 2.7, 8.5); cam.lookAt(0.2, 2.0, -0.6);
+  return (t, ph) => { fs.forEach((f, i) => f.rotation.z = 0.1 * Math.sin(ph + f.position.x * 0.7 + i * 0.1)); G.pose({ lean: -0.55 - 0.05 * Math.sin(ph), headPitch: 0.05, armL: { fwd: 1.95, out: -0.2, elbow: 1.2 }, armR: { fwd: 1.95, out: -0.2, elbow: 1.2 } }); J.pose({ headTilt: 0.1 * Math.sin(ph), headPitch: -0.12, armL: { fwd: 0.7, out: -0.25, elbow: 1.3 }, armR: { fwd: 0.7, out: -0.25, elbow: 1.3 } }); bf.forEach(([g, w], i) => { g.position.set(0.4 + i * 1.3 + 0.5 * Math.sin(ph + i * 2), 2.9 + i * 0.7 + 0.25 * Math.sin(ph * 2 + i), 1.2); w.forEach((m, j) => m.rotation.z = (j ? -1 : 1) * 0.8 * Math.sin(ph * 6)); }); tr.forEach((g, i) => g.rotation.z = 0.01 * Math.sin(ph + i)); }; }
