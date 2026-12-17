@@ -1,0 +1,140 @@
+{
+ "name": "food-2026-12-18",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "이육사의 시 청포도에는, 아직 오지 않은 손님의 자리가 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "이육사의 시 청포도에는, 아직 오지 않은 손님의 자리가 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "칠월의 고향 마을, 시인은 알알이 맺힌 포도를 보며 누군가를 기다립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "칠월의 고향 마을, 시인은 알알이 맺힌 포도를 보며 누군가를 기다립니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "푸른 옷을 입고, 고달픈 몸으로 찾아온다고 한 사람이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "푸른 옷을 입고, 고달픈 몸으로 찾아온다고 한 사람이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "그가 오면 함께 포도를 따 먹으며 두 손을 흠뻑 적셔도 좋겠다고 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "그가 오면 함께 포도를 따 먹으며 두 손을 흠뻑 적셔도 좋겠다고 하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "은쟁반에 하얀 모시 수건까지 미리 꺼내 둡니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "은쟁반에 하얀 모시 수건까지 미리 꺼내 둡니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "시 속 포도가 아직 덜 익은 풋포도라고 보는 이도 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "시 속 포도가 아직 덜 익은 풋포도라고 보는 이도 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "이 시가 나온 천구백삼십구 년은 나라를 빼앗긴 때였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "이 시가 나온 천구백삼십구 년은 나라를 빼앗긴 때였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t0",
+   "text": "시인은 끝내 광복을 보지 못하고 베이징의 감옥에서 눈을 감았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t1",
+   "text": "시인은 끝내 광복을 보지 못하고 베이징의 감옥에서 눈을 감았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_08_t0",
+   "text": "작품 속 한 그릇 이야기, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_08_t1",
+   "text": "작품 속 한 그릇 이야기, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

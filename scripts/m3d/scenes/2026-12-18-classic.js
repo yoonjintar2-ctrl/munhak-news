@@ -1,0 +1,17 @@
+// 「이반 일리치의 죽음」 대표: 침실. 이반(왼쪽 베개, 누움)의 두 다리를 게라심(오른쪽, 왼쪽을 봄)이 어깨에 받침
+import { grp, ball, steam, bright, whiten, bulb, lying, bed, curtain, candle, chair, space, planet, panel } from './2026-12-18-lib.js';
+export const secs = 3;
+export const opts = { bg: 0xf5f3ec, fog: [0xf1efe7, 30, 95] };
+export default function (K) { const { THREE, scene, cam } = K; bright(K, 0.95); K.ground(scene, { color: '#e8dfca', line: '#d8cdb4', tiles: 4, repeat: 6 });
+  K.box(24, 11, 0.2, 0xeee8da, 0, 5.5, -3.4, scene); for (let i = 0; i < 13; i++) K.box(0.05, 8, 0.03, 0xd6cdb9, -9 + i * 1.5, 5.6, -3.27, scene); K.box(24, 1.5, 0.12, 0xcbbfa5, 0, 0.75, -3.25, scene);
+  K.box(3.2, 4.4, 0.08, 0xfdfdfb, 3.6, 4.6, -3.26, scene); [2.0, 3.6, 5.2].forEach(x => K.box(0.14, 4.5, 0.16, 0x6e5f4b, x, 4.6, -3.18, scene)); [2.4, 4.6, 6.8].forEach(y => K.box(3.3, 0.14, 0.16, 0x6e5f4b, 3.6, y, -3.18, scene)); const cu = [curtain(K, scene, 1.5, 7.1, -2.95, 5.6, 4, -1, 0xc9c3b4), curtain(K, scene, 5.7, 7.1, -2.95, 5.6, 4, 1, 0xc9c3b4)]; K.cyl(0.08, 0.08, 7.2, 0x45403a, 3.6, 7.2, -2.95, scene, 8).rotation.z = Math.PI / 2;
+  K.box(2.0, 1.5, 0.14, 0x6e5f4b, -1.6, 5.4, -3.2, scene); K.box(1.6, 1.1, 0.16, 0xd9dcd9, -1.6, 5.4, -3.18, scene); ball(K, scene, 0.35, 0x9aa08f, -1.9, 5.15, -3.08, 1.4, 0.8, 0.15); ball(K, scene, 0.3, 0x7d836f, -1.25, 5.1, -3.08, 1.4, 0.9, 0.15);
+  bed(K, scene, -0.25, -0.5, 7.0); [[-2.45, 1.75, 0.7], [-3.0, 2.15, 0.5]].forEach(([x, y, r]) => { const m = ball(K, scene, 0.9, 0xffffff, x, y, -0.5, 0.45, 0.75, 1.15); m.rotation.z = r; });
+  const I = lying(K, scene, -0.85, 1.8, -0.5, 1.08, { coat: 0x8f8b80, outfit: 'sweater', hair: 'short', beard: 'beard', eyes: 'narrow', brows: 'worried', mouth: 'small', seed: 18011 }); whiten(K, I, 0xf6f4ec);
+  const lg = [-0.28, 0.28].map(s => { const g = grp(K, scene, -0.1, 1.75, -0.5 + s * 1.3); const a = K.cyl(0.21, 0.26, 2.9, 0xf2efe4, 1.4, 0.55, 0, g, 12); a.rotation.z = -Math.PI / 2 + 0.37; ball(K, g, 0.24, 0xdcd6ce, 2.85, 1.08, 0, 1.5, 0.75, 0.8); return g; });
+  const bl = ball(K, scene, 1, 0xd2cdbf, -0.35, 1.75, -0.5, 1.35, 0.95, 1.3);
+  const G = K.person(scene, { x: 2.75, z: -0.5, rot: Math.PI / 2 + 0.3, coat: 0x55493a, outfit: 'vest', sleeve: 0xefece2, hair: 'bob', hairC: 0x4a3c2c, eyes: 'smile', brows: 'up', mouth: 'smile', seed: 18012 });
+  K.box(1.7, 0.1, 1.5, 0x7d6448, -3.0, 1.75, 2.05, scene); [[-3.7, 1.45], [-2.3, 1.45], [-3.7, 2.65], [-2.3, 2.65]].forEach(([x, z]) => K.box(0.12, 1.7, 0.12, 0x6e5f4b, x, 0.85, z, scene)); const cd = candle(K, scene, -3.35, 1.8, 1.9); [[-2.85, 0.5, 0.15, 0x6e5f4b], [-2.5, 0.38, 0.13, 0x8f9a94]].forEach(([x, h, r, c]) => { K.cyl(r, r, h, c, x, 1.8 + h / 2, 2.0, scene, 12); K.cyl(r * 0.4, r * 0.45, 0.16, 0xf6f4ec, x, 1.88 + h, 2.0, scene, 8); K.box(r * 1.3, 0.16, 0.02, 0xffffff, x, 1.98, 2.0 + r, scene); }); K.cyl(0.14, 0.11, 0.26, 0xffffff, -2.85, 1.93, 2.45, scene, 12);
+  cam.position.set(0.2, 4.3, 8.0); cam.lookAt(-0.25, 2.35, -0.6);
+  return (t, ph) => { const s = Math.sin(ph); cd(ph); cu.forEach((g, i) => g.rotation.z = 0.025 * Math.sin(ph + i * 2)); bl.scale.y = 0.95 + 0.02 * s; lg.forEach((g, i) => g.rotation.z = 0.025 * s); I.pose({ headPitch: -0.35 + 0.05 * s, headYaw: -0.35 + 0.08 * s, armL: { fwd: 0.25, out: 0.1, elbow: 0.4 }, armR: { fwd: 0.35 + 0.1 * s, out: 0.05, elbow: 0.5 } });
+    G.pose({ bob: -0.25 + 0.02 * s, headYaw: -0.15 + 0.08 * Math.sin(ph + 1), headPitch: -0.12 + 0.07 * s, armL: { fwd: 1.25, out: 0.0, elbow: 0.75 }, armR: { fwd: 1.25, out: 0.0, elbow: 0.75 } }); }; }
