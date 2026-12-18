@@ -1,0 +1,15 @@
+// 장면2: 꽃 핀 아몬드나무 아래 청년이 바이올린을 켜고(위 발코니 쪽, rot -0.4+π 아님 → 오른쪽 위를 봄), 발코니의 땋은 머리 소녀가 편지를 들고 내려다봄
+import { grp, ball, steam, bright, whiten, oilLamp, bundle, thatch, bare, pine, candle, curtain, chair, scroll, pole, jige, rafter, stone, tuft, soban, flag, parrot, ladder, violin, corn } from './2026-12-19-lib.js';
+export const secs = 3;
+export const opts = { bg: 0xf5f3ec, fog: [0xf1efe7, 30, 95] };
+export default function (K) { const { THREE, scene, cam } = K; bright(K, 0.95); K.ground(scene, { color: '#e8e2cc', line: '#d6cdb0', tiles: 5, repeat: 6 });
+  K.box(14, 11, 0.4, 0xf1ece0, 3.0, 5.5, -4, scene); [[1.0, 2.0], [5.2, 2.0]].forEach(([x, y]) => { K.box(1.6, 2.6, 0.1, 0x8a7357, x, y + 0.3, -3.75, scene); }); K.box(2.4, 3.0, 0.1, 0xd6cdb9, 3.0, 7.6, -3.75, scene);
+  const bl = grp(K, scene, 3.0, 5.6, -2.8); K.box(4.6, 0.3, 2.2, 0xd8cdb4, 0, 0, 0, bl); K.box(4.6, 0.1, 0.1, 0x55493a, 0, 1.3, 1.05, bl); for (let i = 0; i < 12; i++) K.box(0.06, 1.3, 0.06, 0x55493a, -2.2 + i * 0.4, 0.65, 1.05, bl); [-1.6, 1.6].forEach(x => K.box(0.25, 5.6, 0.25, 0x8a7357, x, -2.8, 1.0, bl));
+  const G = K.person(bl, { x: 0.2, z: 0.1, rot: Math.PI - 0.5, coat: 0xeae6da, outfit: 'sweater', skirt: 'long', skirtC: 0xd8d2c4, hair: 'braid', eyes: 'oval', brows: 'up', mouth: 'smile', seed: 19071 }); G.root.scale.setScalar(0.85); const lt = K.box(0.55, 0.75, 0.02, 0xffffff, 0, 0, 0, scene); G.hold('R', lt, { at: [0, -0.35, -0.1], rot: [0.3, 0, 0] });
+  const tr = grp(K, scene, -4.2, 0, -2.0); K.cyl(0.3, 0.45, 5, 0x6e5f4b, 0, 2.5, 0, tr, 8); const bl2 = []; [[0, 6.0, 2.6], [-1.8, 5.2, 1.8], [1.6, 5.4, 1.9]].forEach(([x, y, r]) => bl2.push(ball(K, tr, r, 0xf1efe6, x, y, 0, 1.1, 0.8, 1))); const pet = [...Array(14)].map((_, i) => K.box(0.12, 0.02, 0.1, 0xffffff, 0, 0, 0, scene));
+  const Y = K.person(scene, { x: -1.4, z: 0.4, rot: Math.PI + 0.75, coat: 0x2e2e30, outfit: 'suit', hair: 'short', eyes: 'closed', brows: 'up', mouth: 'small', seed: 19072 }); const vn = violin(K); Y.hold('L', vn, { at: [0, -0.2, 0.1], rot: [0, 0, 1.4] }); const bw = K.cyl(0.02, 0.02, 1.6, 0x45403a, 0, 0, 0, scene, 4); Y.hold('R', bw, { at: [0, -0.15, 0], rot: [0, 0, 1.3] });
+  [[-6, 1.4], [5.6, 1.8], [-2.8, 2.6]].forEach(([x, z], i) => { const g = grp(K, scene, x, 0, z); K.cyl(0.5, 0.38, 0.8, 0xb59a74, 0, 0.4, 0, g, 12); for (let j = 0; j < 5; j++) ball(K, g, 0.25, 0xffffff, Math.cos(j * 1.3) * 0.3, 1.0 + (j % 2) * 0.2, Math.sin(j * 1.3) * 0.3); });
+  cam.position.set(0.0, 4.6, 8.6); cam.lookAt(0.4, 4.2, -1.5);
+  return (t, ph) => { const s = Math.sin(ph); pet.forEach((m, i) => { const q = ((ph / 6.283) + i / 14) % 1; m.position.set(-4.2 + 3 * Math.sin(i * 2.1) + q * 2.5, 7 - q * 7, -1.5 + Math.cos(i) * 1.5); m.rotation.set(ph * 2 + i, i, ph); });
+    Y.pose({ headTilt: -0.3, headPitch: 0.3, headYaw: 0.1, armL: { fwd: 1.6, out: 0.6, elbow: 1.4 }, armR: { fwd: 1.1 + 0.25 * Math.sin(ph * 3), out: 0.3, elbow: 1.0 + 0.3 * Math.sin(ph * 3) } });
+    G.pose({ headPitch: -0.35, headYaw: -0.1 + 0.08 * s, lean: 0.1, armR: { fwd: 1.1, out: 0.1, elbow: 0.8 }, armL: { fwd: 0.9, out: 0.0, elbow: 1.5 } }); }; }

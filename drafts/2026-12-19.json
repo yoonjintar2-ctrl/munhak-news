@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-19",
+ "no": 37,
+ "video_only": true,
+ "classic": {
+  "title": "고향",
+  "writer": "현진건",
+  "year": 1926,
+  "origin": "국내",
+  "where": "1926년 소설집 『조선의 얼굴』에 실린 단편. 1920년대 대구에서 서울로 가는 기차 안",
+  "oneline": "서울 가는 기차에서 마주 앉은 이상한 차림의 사내. 그가 털어놓은 고향 이야기가 곧 조선의 얼굴이었습니다.",
+  "img": "img/2026-12-19-classic.jpg",
+  "video": "img/2026-12-19-classic.mp4",
+  "alt": "1920년대 기차 삼등 칸, 두루마기 같은 겉옷에 낡은 모자를 쓴 사내가 손짓하며 이야기하고, 맞은편 양복 차림의 '나'가 몸을 기울여 듣는다. 창밖으로 논과 전봇대가 지나간다",
+  "ai": "Two men face each other on wooden seats in a crowded 1920s Korean third-class train car: a weathered man in a mismatched long coat over a Chinese-style jacket gestures as he talks, and a young man in a Western suit leans in, listening. Window with passing rice fields.",
+  "story": [
+   "대구에서 서울로 가는 기차, 삼등 칸은 사람들로 북적입니다. '나'의 맞은편에는 차림새가 기묘한 사내가 앉아 있어요. 일본식 겉옷을 걸치고 안에는 중국식 저고리, 아래에는 조선 바지를 입었지요. 동양 세 나라의 옷을 한 몸에 두른 셈입니다. 그는 옆자리의 일본 사람에게도, 중국 사람에게도 말을 붙여 보지만 둘 다 시큰둥하기만 해요.",
+   "'나'도 처음에는 귀찮아서 창밖만 바라봅니다. 그런데 사내의 얼굴을 자세히 들여다보자 마음이 달라져요. 누렇게 뜬 얼굴에 깊게 팬 주름, 고생이 고스란히 새겨진 얼굴이었습니다. '나'가 말을 받아 주자 사내는 반가운 듯 제 이야기를 천천히 풀어놓기 시작합니다.",
+   "그의 고향은 대구에서 멀지 않은 농촌이었어요. 마을 사람들은 나라 땅을 부치며, 넉넉하지는 않아도 굶지는 않고 살았지요. 그런데 그 땅이 동양척식회사로 넘어가면서 모든 것이 달라집니다. 회사와 중간 소작인에게 바치고 나면 손에 남는 것이 없었어요. 사람들은 하나둘 고향을 떠났고, 그의 식구도 살길을 찾아 서간도로 떠납니다.",
+   "낯선 땅에서도 사정은 나아지지 않았습니다. 몇 해 지나지 않아 아버지가 세상을 떠나고, 어머니마저 굶주림 끝에 눈을 감았지요. 홀로 남은 그는 신의주로, 다시 바다 건너 일본으로 가서 탄광과 공장을 떠돌며 막일을 했습니다. 돈은 모이지 않고 몸만 상해 갔어요.",
+   "그러다 고향이 사무치게 그리워 돌아와 보니, 마을은 온데간데없었습니다. 집들이 있던 자리에는 썩은 서까래와 주춧돌만 나뒹굴었지요. 반겨 줄 사람 하나 없는 빈터에서 그는 한참을 우두커니 서 있었다고 합니다.",
+   "읍내에서 그는 뜻밖의 사람과 마주칩니다. 어릴 적 혼삿말이 오가던 이웃 처녀였어요. 그녀는 열일곱 살 때 아버지 손에 이십 원에 팔려 유곽으로 갔다고 했습니다. 오랜 세월 고생하다 병든 몸으로 겨우 나와, 지금은 남의 집 일을 하며 산다고 했지요.",
+   "두 사람은 술집에 마주 앉았지만 무슨 말을 해야 할지 몰랐습니다. 그저 술잔을 기울이며 울기만 했대요. 이야기를 마친 사내의 눈시울이 붉어집니다. '나'도 아무 말 없이 그의 얼굴만 바라보아요."
+  ],
+  "ending": "어느새 두 사람 앞의 술병이 비어 갑니다. 취기가 오른 사내가 나지막이 노래를 부르기 시작하지요. 볏섬이나 나던 논밭은 신작로가 되고, 말마디나 하던 친구는 감옥으로 가고, 인물 좋은 처녀는 유곽으로 간다는 노래였어요. '나'는 그 노래를 들으며 깨닫습니다. 이 사내의 얼굴이 바로 고향을 잃은 조선 사람 모두의 얼굴이라는 것을요.",
+  "why": "한 사내의 기구한 고향 이야기로 1920년대 무너져 가는 식민지 농촌을 보여 줍니다. 귀찮아하던 '나'가 낯선 이의 얼굴에서 우리 모두의 얼굴을 읽어 내는 순간이 뭉클해요.",
+  "sources": [
+   "https://encykorea.aks.ac.kr/Article/E0004037",
+   "https://kbmaeil.com/article/202001130268812",
+   "https://m.cafe.daum.net/hahaca/Qfge/10"
+  ],
+  "scenes": [
+   {
+    "after": 2,
+    "img": "img/2026-12-19-classic-s1.jpg",
+    "video": "img/2026-12-19-classic-s1.mp4",
+    "alt": "추수가 끝난 시골길, 봇짐을 진 아버지와 머릿수건을 쓴 어머니, 보따리를 든 아들이 초가 마을을 뒤로하고 떠난다. 길가 장승과 마른 논",
+    "ai": "A poor Korean farming family leaves their thatched village on a dirt road in the 1920s: a father carries a wooden A-frame pack, a mother in a white jeogori and long chima skirt with a headscarf, and a young son holds a cloth bundle. Bare fields, distant hills."
+   },
+   {
+    "after": 4,
+    "img": "img/2026-12-19-classic-s2.jpg",
+    "video": "img/2026-12-19-classic-s2.mp4",
+    "alt": "집들이 사라진 마을 빈터, 썩은 서까래와 주춧돌이 흩어져 있고 낡은 모자를 쓴 사내가 홀로 서서 고개를 떨군다. 마른 풀이 바람에 흔들리고 까마귀가 난다",
+    "ai": "A lonely man in a worn coat and old hat stands with bowed head in an empty ruined village site: scattered rotten wooden rafters and round foundation stones, dry grass blowing, a crow flying, bare hills of 1920s Korea."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-19-classic-s3.jpg",
+    "video": "img/2026-12-19-classic-s3.mp4",
+    "alt": "주막 작은 방, 술상을 사이에 두고 사내와 저고리 차림의 여인이 마주 앉아 고개를 숙이고 운다. 등잔불이 흔들리고 벽에 낡은 달력이 걸려 있다",
+    "ai": "Two people sit across a small low liquor table in a dim Korean tavern room: a tired man in a worn coat and a thin young woman in a faded jeogori and long chima skirt, both looking down sadly. Oil lamp, small cups, paper door."
+   }
+  ]
+ },
+ "modern": {
+  "title": "콜레라 시대의 사랑",
+  "writer": "가브리엘 가르시아 마르케스",
+  "year": 1985,
+  "origin": "국외",
+  "where": "1985년에 나온 장편소설. 19세기 말에서 20세기 초, 카리브해의 항구 도시와 막달레나강",
+  "oneline": "첫사랑에게 거절당한 남자가 반세기를 기다립니다. 그녀의 남편이 세상을 떠난 날 밤, 그가 다시 찾아와요.",
+  "img": "img/2026-12-19-modern.jpg",
+  "video": "img/2026-12-19-modern.mp4",
+  "alt": "강을 오르는 하얀 증기선 갑판, 노란 깃발이 펄럭이는 아래 흰 양복의 노신사와 머리를 틀어 올린 노부인이 난간에 나란히 기대 강가 숲을 바라본다",
+  "ai": "Two elderly people stand side by side at the rail of an old white paddle steamer on a wide tropical river: a thin old gentleman in a white suit and hat, and an old lady with a silver bun in a light dress. A yellow flag flies above. Jungle riverbank.",
+  "story": [
+   "카리브해의 한 항구 도시, 존경받던 의사 후베날 우르비노가 여든을 넘긴 나이에 세상을 떠납니다. 달아난 앵무새를 잡으려고 망고나무에 사다리를 놓고 올라갔다가 떨어진 것이었어요. 장례식 날 밤, 손님들이 모두 돌아간 뒤 한 노인이 미망인 페르미나 다사 앞에 섭니다. 그리고 반세기 넘게 품어 온 말을 꺼내지요. 단 한 번도 당신을 향한 사랑을 멈춘 적이 없다고요. 페르미나는 노여워하며 그를 내쫓습니다.",
+   "노인의 이름은 플로렌티노 아리사. 이야기는 오십여 년 전으로 거슬러 올라갑니다. 전신국에서 일하던 가난한 청년 플로렌티노는 전보를 전하러 간 집에서 책을 읽는 소녀 페르미나를 보고 첫눈에 반해요. 그는 밤을 새워 편지를 쓰고, 바이올린을 들고 그녀를 위해 연주합니다. 소녀도 답장을 보내기 시작하고, 둘은 몰래 결혼을 약속하지요.",
+   "이 사실을 안 페르미나의 아버지는 크게 화를 내며 딸을 먼 친척 집으로 보내 버립니다. 멀리 떨어져서도 둘은 전보로 사랑을 이어 가요. 그런데 오랜만에 돌아온 페르미나는 시장에서 플로렌티노와 마주친 순간 깨닫습니다. 자신이 사랑한 것은 이 사람이 아니라 마음속에 그린 환상이었다는 것을요. 그녀는 짧은 편지 한 장으로 모든 것을 끝냅니다.",
+   "얼마 뒤 페르미나는 콜레라와 싸우며 이름을 날린 젊은 의사 우르비노와 결혼합니다. 부유하고 품위 있는 남편과 유럽으로 신혼여행을 떠나고, 도시에서 가장 우러러보는 부인이 되지요. 다투는 날도, 지루한 날도 있었지만 두 사람은 반세기를 함께 늙어 갑니다.",
+   "플로렌티노는 그녀를 기다리기로 합니다. 우르비노가 세상을 떠나는 날까지요. 그는 삼촌의 강 운송 회사에 들어가 밑바닥부터 일해, 마침내 회사를 이끄는 사람이 됩니다. 수많은 사람을 만나고 헤어졌지만 마음 한가운데 자리는 늘 비워 두었어요. 그렇게 쉰한 해하고도 아홉 달, 나흘을 기다린 끝에 장례식 날 밤의 고백이 나온 것입니다.",
+   "내쫓긴 플로렌티노는 물러서지 않습니다. 이번에는 사랑을 조르는 편지가 아니라, 삶과 나이 듦과 죽음에 대한 차분한 글을 써 보내요. 남편을 잃고 쓸쓸하던 페르미나는 그 편지를 읽으며 조금씩 위로를 받습니다. 두 사람은 다시 만나 차를 마시고, 긴 오후를 함께 보내기 시작하지요.",
+   "어느 날 플로렌티노는 자기 회사의 증기선을 타고 강을 거슬러 오르는 여행을 권합니다. 일흔을 넘긴 두 사람은 배에 오르고, 강가의 숲을 지나며 젊은 날 하지 못한 이야기를 나눠요. 그런데 돌아갈 항구가 가까워질수록 페르미나는 사람들의 눈길이 두려워집니다."
+  ],
+  "ending": "플로렌티노는 선장에게 묘안을 내놓습니다. 배에 콜레라 환자가 있다는 노란 깃발을 달자는 거예요. 그러면 어느 항구에도 내리지 않고 강을 오르내릴 수 있지요. 언제까지 그렇게 다닐 셈이냐는 선장의 물음에, 플로렌티노는 오랜 세월 준비해 둔 대답을 합니다. 평생이라고요. 노란 깃발을 단 배는 그렇게 강 위를 끝없이 오갑니다.",
+  "why": "기다림이 집착인지 사랑인지, 늙음이 끝인지 시작인지 묻는 소설입니다. 병을 알리는 노란 깃발이 사랑의 깃발로 바뀌는 마지막 장면이 오래 남아요.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Love_in_the_Time_of_Cholera",
+   "https://www.sparknotes.com/lit/cholera/section16",
+   "https://www.gradesaver.com/love-in-the-time-of-cholera/study-guide/summary",
+   "https://brunch.co.kr/@concord26/2208"
+  ],
+  "scenes": [
+   {
+    "after": 0,
+    "img": "img/2026-12-19-modern-s1.jpg",
+    "video": "img/2026-12-19-modern-s1.mp4",
+    "alt": "망고나무에 기댄 사다리 위, 흰 수염의 노의사가 한 팔을 뻗어 가지 끝의 앵무새를 잡으려 한다. 아래 마당에 하녀가 놀라 손을 든다",
+    "ai": "An old doctor with a white beard in a white shirt and vest stands high on a wooden ladder against a mango tree, stretching one arm toward a parrot on a branch. Below in a tropical courtyard a maid in an apron raises her hands in alarm."
+   },
+   {
+    "after": 1,
+    "img": "img/2026-12-19-modern-s2.jpg",
+    "video": "img/2026-12-19-modern-s2.mp4",
+    "alt": "꽃이 핀 정원 아몬드나무 아래, 마른 청년이 바이올린을 켜고 위층 발코니에서 땋은 머리의 소녀가 편지를 든 채 내려다본다",
+    "ai": "Two people: a thin shy young man in a dark suit plays a violin under an almond tree in a flowering courtyard garden, and a teenage girl with a long braid leans on a balcony above holding a letter, looking down. Colonial Caribbean house."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-19-modern-s3.jpg",
+    "video": "img/2026-12-19-modern-s3.mp4",
+    "alt": "창이 열린 거실, 검은 옷을 입은 노부인이 흔들의자에 앉아 편지를 읽는다. 곁 탁자에 찻잔과 편지 묶음, 새장이 비어 있고 커튼이 흔들린다",
+    "ai": "An elderly widow with a silver bun in a black dress sits in a rocking chair by an open window, reading a letter with a soft expression. Side table with a teacup and a stack of letters, an empty birdcage, curtains moving."
+   }
+  ]
+ },
+ "food": {
+  "name": "옥수수",
+  "work": "여승",
+  "writer": "백석",
+  "year": "1936",
+  "where": "평안도의 깊은 산속 금광 마을",
+  "img": "img/2026-12-19-food.jpg",
+  "video": "img/2026-12-19-food.mp4",
+  "alt": "나무 소반 위 대바구니에 껍질을 반쯤 벗긴 삶은 옥수수 몇 자루가 김을 올린다. 곁에 물 사발, 창밖으로 겹겹 산과 산비탈의 금광 움막이 보인다",
+  "ai": "Several boiled corn cobs with pale yellow kernels, husks half peeled back, steaming in a woven bamboo basket on a small wooden Korean table. A bowl of water beside it. Window showing layered mountains and a small mining hut on the slope.",
+  "quote": "나는 파리한 여인에게서 옥수수를 샀다",
+  "quote_by": "'나'가 금덤판(금광)에서 여인을 처음 만나던 날을 떠올리며 (둘째 연)",
+  "body": [
+   "백석의 시 「여승」은 절에서 합장하는 한 여승을 만나는 장면으로 시작합니다. '나'는 그 얼굴에서 오래전 일을 떠올려요. 평안도 깊은 산속 금광 마을에서 파리한 여인에게 옥수수를 샀던 날입니다. 여인은 어린 딸을 때리며 가을밤처럼 차게 울었지요. 돌아오지 않는 남편을 기다리다 딸마저 잃은 여인은 끝내 머리를 깎습니다.",
+   "옥수수는 아메리카에서 온 곡식으로, 우리나라에는 16세기 무렵 중국을 거쳐 들어온 것으로 알려져 있어요. 기르기 쉽고 메마른 산밭에서도 잘 자라, 논이 적은 평안도·강원도 같은 산골에서는 밥 대신 먹는 귀한 끼니였습니다. 삶거나 쪄서 먹고, 알을 말려 갈아 죽이나 밥을 지어 먹었지요.",
+   "이름에도 이야기가 있습니다. '옥수수'는 한자 이름 '옥촉서(玉蜀黍)'에서 왔다는 풀이가 널리 알려져 있어요. 중국 촉 땅에서 온 수수인데 알이 옥처럼 빛난다는 뜻이라는 것이지요. 북쪽에서 흔히 쓰는 '강냉이'라는 이름의 유래에도 여러 설이 있습니다.",
+   "시 속 여인이 옥수수를 팔던 곳은 금을 캐는 사람들이 모여든 산골 금광이었습니다. 1930년대에는 너도나도 금을 좇아 산으로 들어갔지만, 여인의 손에 남은 것은 옥수수 몇 자루뿐이었어요. 시인이 그날 산 옥수수는 아마 아직 따뜻했을 겁니다. 그 온기가 한 여인의 슬픈 생애를 오래 기억하게 하지요."
+  ],
+  "try": "삶은 옥수수 한 자루를 천천히 한 줄씩 떼어 먹어 보세요. 산골 장터의 김 오르는 바구니가 떠오를지도 몰라요.",
+  "sources": [
+   "https://thewiki.kr/w/여승",
+   "https://brunch.co.kr/@yk1377/94",
+   "https://encykorea.aks.ac.kr/Article/E0038745",
+   "https://koreascience.kr/article/JAKO199830360541885.page",
+   "https://www.nongsaro.go.kr/portal/ps/psb/psbk/kidofcomdtyDtl.ps?kidofcomdtyNo=29510"
+  ],
+  "short": {
+   "hook": "백석의 시 「여승」에는, 따뜻한 옥수수 한 자루가 나와요.",
+   "lines": [
+    "평안도 깊은 산속 금광 마을, 시인은 파리한 여인에게서 옥수수를 삽니다.",
+    "여인은 어린 딸을 때리며, 가을밤처럼 차게 울었지요.",
+    "돌아오지 않는 남편을 기다리다, 딸마저 잃은 여인이었어요.",
+    "옥수수는 논이 적은 산골에서 밥 대신 먹던 귀한 끼니였습니다.",
+    "촉 땅에서 온 수수인데 알이 옥처럼 빛난다 해서, 옥수수라는 풀이도 있어요.",
+    "세월이 흘러 시인은 절에서, 머리를 깎은 그 여인을 다시 만납니다.",
+    "그날의 옥수수 한 자루가 한 사람의 슬픈 생애를 기억하게 하지요."
+   ],
+   "outro": "작품 속 한 그릇 이야기, 문학늬우스 채널에서 매일 만나요.",
+   "thumb": [
+    "옥수수를",
+    "팔던 여인"
+   ],
+   "title": "백석 「여승」, 금광 마을에서 옥수수를 팔던 여인 | 문학 한술 #여승 #백석 #한국시 #shorts"
+  }
+ }
+}
