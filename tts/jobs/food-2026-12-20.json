@@ -1,0 +1,126 @@
+{
+ "name": "food-2026-12-20",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "찰스 디킨스의 크리스마스 캐럴에는, 불꽃이 타오르는 푸딩이 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "찰스 디킨스의 크리스마스 캐럴에는, 불꽃이 타오르는 푸딩이 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "구두쇠 스크루지는 유령을 따라, 가난한 서기 크래칫의 집을 엿봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "구두쇠 스크루지는 유령을 따라, 가난한 서기 크래칫의 집을 엿봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "크래칫 부인은 푸딩이 부서질까 봐, 마음을 졸이다가 김이 오르는 푸딩을 들고 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "크래칫 부인은 푸딩이 부서질까 봐, 마음을 졸이다가 김이 오르는 푸딩을 들고 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "얼룩덜룩한 대포알처럼 단단한 푸딩, 대식구에게는 작았지만 아무도 작다고 말하지 않았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "얼룩덜룩한 대포알처럼 단단한 푸딩, 대식구에게는 작았지만 아무도 작다고 말하지 않았지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "크리스마스 푸딩은 건과일과 향신료를 섞어 천에 싸서 오래 쪄 내는 영국 음식입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "크리스마스 푸딩은 건과일과 향신료를 섞어 천에 싸서 오래 쪄 내는 영국 음식입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "브랜디를 끼얹어 불을 붙이고, 꼭대기에 호랑가시나무를 꽂았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "브랜디를 끼얹어 불을 붙이고, 꼭대기에 호랑가시나무를 꽂았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "가장 가난한 식탁에 켜진 그 불꽃이, 차가운 스크루지의 마음에도 불을 붙입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "가장 가난한 식탁에 켜진 그 불꽃이, 차가운 스크루지의 마음에도 불을 붙입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t0",
+   "text": "작품 속 한 그릇 이야기, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t1",
+   "text": "작품 속 한 그릇 이야기, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
