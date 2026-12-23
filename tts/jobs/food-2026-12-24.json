@@ -1,0 +1,126 @@
+{
+ "name": "food-2026-12-24",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "천팔백삼십이 년 고골의 소설 크리스마스 이브에는, 혼자 날아다니는 바레니키가 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "천팔백삼십이 년 고골의 소설 크리스마스 이브에는, 혼자 날아다니는 바레니키가 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "대장장이 바쿨라는 사랑하는 옥사나에게 황후의 구두를 구해 와야 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "대장장이 바쿨라는 사랑하는 옥사나에게 황후의 구두를 구해 와야 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "도움을 청하러 간 배불뚝이 파추크는 입만 벌리고 앉아 있지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "도움을 청하러 간 배불뚝이 파추크는 입만 벌리고 앉아 있지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "그러자 바레니키가 그릇에서 튀어나와 사워크림을 묻히고, 입속으로 쏙 들어갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "그러자 바레니키가 그릇에서 튀어나와 사워크림을 묻히고, 입속으로 쏙 들어갑니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "바레니키는 반달 모양으로 빚어 삶는 우크라이나 만두예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "바레니키는 반달 모양으로 빚어 삶는 우크라이나 만두예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "우크라이나에서는 크리스마스이브의 고기 없는 열두 가지 음식 상에 자주 오르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "우크라이나에서는 크리스마스이브의 고기 없는 열두 가지 음식 상에 자주 오르지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "고골의 크리스마스는 우스꽝스럽고, 배부르고, 따뜻합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "고골의 크리스마스는 우스꽝스럽고, 배부르고, 따뜻합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t0",
+   "text": "크리스마스이브의 한 그릇, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t1",
+   "text": "크리스마스이브의 한 그릇, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

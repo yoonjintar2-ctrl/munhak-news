@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-24",
+  "no": 42,
+  "video_only": true,
+  "classic": {
+    "title": "아네모네의 마담",
+    "writer": "주요섭",
+    "year": 1936,
+    "origin": "국내",
+    "where": "1936년 『조광』에 발표한 단편. 1930년대 경성의 다방 '아네모네', 축음기에서 서양 음악이 흐르는 곳",
+    "oneline": "날마다 찾아와 자기 쪽을 뚫어지게 바라보는 대학생. 다방 마담 영숙의 가슴은 「미완성 교향곡」과 함께 두근거리기 시작합니다.",
+    "img": "img/2026-12-24-classic.jpg",
+    "video": "img/2026-12-24-classic.mp4",
+    "alt": "1930년대 다방 안, 카운터 뒤에 단정한 양장 차림의 마담이 서 있고, 구석 탁자의 학생복 청년이 그쪽을 바라본다. 마담 뒤 벽에 걸린 액자, 축음기와 화분",
+    "ai": "Two people in a 1930s Seoul cafe: a young woman cafe owner in a neat Western dress stands behind a wooden counter, and a young male student in a dark school uniform sits at a corner table gazing toward her; a framed portrait painting hangs on the wall behind her, a gramophone and potted plant.",
+    "story": [
+      "1930년대 경성에 '아네모네'라는 이름의 다방이 있습니다. 축음기에서는 날마다 서양 음악이 흘러나오고, 손님들은 커피 한 잔을 앞에 두고 오래 머물다 가지요. 이 다방을 꾸려 가는 마담 영숙은 손님들 사이에서 '아네모네의 마담'으로 불렸어요.",
+      "언제부터인가 이 다방에 날마다 찾아오는 손님이 하나 생겼습니다. 대학생 차림의 앳된 청년이었어요. 그는 늘 같은 구석 자리에 앉아 레코드 한 장을 청했습니다. 슈베르트의 「미완성 교향곡」이었지요. 음악이 흐르는 동안 청년은 말없이 한곳만 바라보았어요.",
+      "청년의 눈길이 머무는 곳은 카운터 쪽, 영숙이 앉아 있는 자리였습니다. 처음에 영숙은 대수롭지 않게 여겼어요. 다방 마담을 흘끔거리는 손님이야 흔했으니까요. 그런데 이 청년은 달랐습니다. 하루도 빠짐없이 와서, 음악이 끝날 때까지 뚫어지게 그쪽을 바라보았지요.",
+      "영숙의 마음이 조금씩 흔들리기 시작합니다. 저 청년이 나를 좋아하는 걸까. 다방 일을 하며 온갖 사람을 만나 온 영숙이지만, 저렇게 간절한 눈빛은 처음이었어요. 영숙은 청년이 올 무렵이 되면 괜히 거울을 들여다보며 머리를 매만졌습니다.",
+      "「미완성 교향곡」이 흐를 때마다 영숙의 가슴도 덩달아 두근거렸어요. 청년이 한 번도 말을 걸지 않았기에 상상은 더 커져 갔지요. 혹시 그가 먼저 말을 걸어오면 무어라 대답할지, 영숙은 혼자 궁리하기도 했습니다. 그 눈빛을 떠올리면 하루의 피로가 스르르 풀리는 것만 같았지요. 고되고 쓸쓸한 나날 속에서, 그 눈빛은 오랜만에 찾아온 설렘이었어요.",
+      "그러던 어느 날, 청년의 모습이 여느 때와 달랐습니다. 얼굴은 몹시 창백했고, 눈빛은 이상하게 들떠 있었어요. 그래도 그는 어김없이 구석 자리에 앉아 「미완성 교향곡」을 청했지요. 음악이 흐르기 시작하자, 청년은 또다시 영숙 쪽을 뚫어지게 바라보았습니다.",
+      "음악이 높아지던 순간, 청년이 갑자기 벌떡 일어섭니다. 그리고 영숙이 있는 쪽으로 성큼성큼 다가오기 시작했어요. 영숙은 숨이 멎는 것만 같았지요. 드디어 그가 마음을 털어놓으려는 걸까. 영숙은 두 손을 꼭 쥔 채 그 자리에 얼어붙었습니다."
+    ],
+    "ending": "그러나 청년의 눈은 영숙을 지나쳐, 그녀 뒤 벽에 걸린 「모나리자」 그림에 꽂혀 있었습니다. 청년은 그림을 향해 무언가를 외치다가 끝내 사람들에게 붙들려 나갔어요. 알고 보니 그는 모나리자를 닮은 어느 교수의 부인을 남몰래 사랑하다 마음의 병을 얻은 것이었지요. 영숙은 한동안 그 자리에 멍하니 서 있었습니다.",
+    "why": "한 사람의 착각과 또 한 사람의 짝사랑이 엇갈리는 순간. 주요섭은 1930년대 다방 풍경 속 쓸쓸한 마음들을 단 하나의 반전으로 선명하게 그려 내요.",
+    "sources": [
+      "https://encykorea.aks.ac.kr/Article/E0025495",
+      "https://www.accesson.kr/ksq/assets/pdf/40693/journal-32-2-165.pdf"
+    ],
+    "scenes": [
+      {
+        "after": 1,
+        "img": "img/2026-12-24-classic-s1.jpg",
+        "video": "img/2026-12-24-classic-s1.mp4",
+        "alt": "다방 구석 탁자에 학생복 청년이 앉아 커피잔을 앞에 두고 한곳을 바라보고, 옆 탁자 위 축음기의 나팔과 돌아가는 레코드. 창가 화분과 모자걸이",
+        "ai": "A young Korean male student in a dark school uniform and cap sits alone at a small corner table in a 1930s cafe with a coffee cup, staring ahead; a gramophone with a large horn plays a record on a side table, a potted plant by the window, a hat stand."
+      },
+      {
+        "after": 3,
+        "img": "img/2026-12-24-classic-s2.jpg",
+        "video": "img/2026-12-24-classic-s2.mp4",
+        "alt": "다방 안쪽 작은 거울 앞에서 단발머리 마담이 머리를 매만지며 살짝 미소 짓는다. 거울 옆 선반에 꽃병, 뒤로 빈 탁자들",
+        "ai": "A young Korean woman with bobbed hair in a 1930s Western dress stands before a small wall mirror in a cafe, touching her hair with a faint shy smile; a vase of flowers on a shelf beside the mirror, empty cafe tables behind her."
+      },
+      {
+        "after": 6,
+        "img": "img/2026-12-24-classic-s3.jpg",
+        "video": "img/2026-12-24-classic-s3.mp4",
+        "alt": "다방 안, 학생복 청년이 의자에서 벌떡 일어나 카운터 쪽으로 다가서고, 카운터 뒤 마담은 두 손을 모아 쥔 채 놀란 얼굴로 서 있다. 그녀 뒤 벽에 액자",
+        "ai": "Two people in a 1930s cafe: a pale young male student in a dark uniform rises abruptly from his chair and steps toward the counter, while a young woman cafe owner behind the counter clasps her hands in surprise; a framed portrait painting on the wall behind her."
+      }
+    ]
+  },
+  "modern": {
+    "title": "완장",
+    "writer": "윤흥길",
+    "year": 1983,
+    "origin": "국내",
+    "where": "1983년에 나온 장편소설. 전라도의 한 농촌 마을, 땅 투기꾼이 양어장 사업권을 따낸 마을 앞 저수지",
+    "oneline": "저수지 감시원이 되어 팔에 완장을 찬 동네 건달 임종술. 완장 하나에 세상을 다 얻은 듯하던 그의 기세는 어디까지 갈까요.",
+    "img": "img/2026-12-24-modern.jpg",
+    "video": "img/2026-12-24-modern.mp4",
+    "alt": "저수지 둑 위, 왼팔에 완장을 찬 긴 외투 차림의 사내가 손가락으로 낚시꾼을 가리키며 쫓고, 오른쪽 낚시꾼이 허둥지둥 낚싯대를 걷는다. 물가 갈대와 소나무, 먼 산",
+    "ai": "Two men at a Korean country reservoir in the early 1980s: a swaggering man in a long coat with a cloth armband on his left arm points sharply at a fisherman, who hurriedly packs up his fishing rod; reeds, a pine tree, distant hills.",
+    "story": [
+      "1980년대 초, 전라도의 한 농촌 마을 앞에는 커다란 저수지가 있습니다. 땅 투기로 큰돈을 번 최 사장이 이 저수지의 양어장 사업권을 따냈어요. 물고기를 길러 돈을 벌 셈이었지요. 그러려면 저수지를 지킬 감시원이 필요했습니다.",
+      "최 사장의 눈에 들어온 사람은 마을의 건달 임종술이었어요. 일정한 일 없이 떠돌던 종술은 처음엔 시큰둥했습니다. 그런데 감시원은 팔에 완장을 찬다는 말에 귀가 번쩍 뜨이지요. 종술은 월급보다도 그 완장이 탐났어요. 결국 그는 완장을 받아 들고 저수지 감시원이 됩니다.",
+      "완장을 찬 종술은 딴사람이 되었습니다. 저수지 둑을 오가며 낚시하러 온 사람들을 쫓아내고, 몰래 고기를 잡던 동네 사람들도 가차 없이 혼쭐을 냈어요. 도시에서 놀러 온 낚시꾼 부자에게도 호되게 기합을 주었지요. 사람들이 자기 앞에서 쩔쩔매자 종술의 어깨는 절로 으쓱해졌습니다.",
+      "종술의 완장 사랑은 저수지를 넘어섭니다. 읍내에 나갈 때도 완장을 찼고, 마음에 두고 있던 술집 작부 부월과 나들이를 할 때도 완장을 빼지 않았어요. 종술의 어머니 운암댁은 그런 아들이 못내 불안했습니다. 지난날 완장을 찼던 남편이 끝내 불행을 겪은 일을 잊을 수 없었기 때문이지요.",
+      "그러던 어느 날, 최 사장이 일행을 데리고 저수지에 고기를 잡으러 옵니다. 종술은 사장 일행마저 막아섰어요. 완장을 찬 이상 누구도 예외일 수 없다는 것이었지요. 체면을 구긴 최 사장은 크게 화를 냈고, 종술은 결국 감시원 자리에서 쫓겨나고 맙니다.",
+      "그러나 종술은 완장을 내놓지 않았습니다. 쫓겨난 뒤에도 완장을 찬 채 저수지 둑을 지켰어요. 그 무렵 마을에는 오랜 가뭄이 들었습니다. 논바닥이 쩍쩍 갈라지자, 저수지 물을 빼서 논에 대기로 결정이 내려지지요. 물이 빠지면 양어장도 끝이었습니다.",
+      "종술은 저수지 물을 빼려는 사람들을 막아서려 합니다. 하지만 혼자서는 어쩔 도리가 없었어요. 그때 부월이 종술을 붙잡고 타이릅니다. 눈에 보이는 완장은 별것 아니고, 진짜 완장은 눈에 보이지 않는 곳에 있다고요. 종술은 그제야 자기가 붙들고 있던 것이 무엇이었는지 깨닫기 시작합니다."
+    ],
+    "ending": "결국 종술은 부월과 함께 새벽에 몰래 마을을 떠납니다. 떠나기 전, 그토록 아끼던 완장은 저수지 물에 던져졌어요. 이튿날 아침, 운암댁은 물이 빠져 가는 저수지 위에 둥둥 떠 있는 완장을 바라봅니다. 그렇게 완장의 주인은 떠나고, 저수지에는 빈 완장 하나만 남았습니다.",
+    "why": "완장 하나에 들떴다가 무너지는 한 사내로 작은 권력에 취하는 사람의 모습을 꼬집은 소설. 윤흥길 특유의 걸쭉한 전라도 말맛이 웃음과 씁쓸함을 함께 전해요.",
+    "sources": [
+      "https://www.kpinews.kr/newsView/179547796003428",
+      "https://www.imaeil.com/page/view/2007112913370306756",
+      "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003042599"
+    ],
+    "scenes": [
+      {
+        "after": 1,
+        "img": "img/2026-12-24-modern-s1.jpg",
+        "video": "img/2026-12-24-modern-s1.mp4",
+        "alt": "저수지 둑길, 양복 차림의 사장이 점퍼 차림의 사내에게 천 완장을 내밀고, 사내는 두 손으로 받아 들며 눈을 반짝인다. 뒤로 넓은 물과 버드나무, 검은 승용차",
+        "ai": "Two men on a Korean reservoir embankment in the early 1980s: a plump businessman in a suit holds out a cloth armband, and a younger man in a work jacket receives it with both hands, eyes shining; wide water, a willow tree, a black sedan behind."
+      },
+      {
+        "after": 3,
+        "img": "img/2026-12-24-modern-s2.jpg",
+        "video": "img/2026-12-24-modern-s2.mp4",
+        "alt": "시골 읍내 거리, 왼팔에 완장을 찬 사내가 어깨를 펴고 걷고, 옆에 치마 차림의 젊은 여자가 웃으며 함께 걷는다. 상점 차양과 자전거, 전봇대",
+        "ai": "Two people walk down a small Korean market-town street in the early 1980s: a proud man in a jacket with a cloth armband on his left arm, chest out, and a young woman in a simple dress laughing beside him; shop awnings, a bicycle, a utility pole."
+      },
+      {
+        "after": 6,
+        "img": "img/2026-12-24-modern-s3.jpg",
+        "video": "img/2026-12-24-modern-s3.mp4",
+        "alt": "가뭄으로 물이 줄어 바닥이 드러난 저수지 둑, 완장 찬 사내가 고개를 떨군 채 서 있고, 옆에서 젊은 여자가 그의 팔을 붙잡고 무언가 타이른다. 갈라진 진흙과 마른 갈대",
+        "ai": "Two people on a Korean reservoir embankment during a drought, cracked mud and dry reeds below: a man with a cloth armband stands with his head bowed while a young woman gently holds his arm and speaks to him."
+      }
+    ]
+  },
+  "food": {
+    "name": "바레니키",
+    "work": "크리스마스 이브",
+    "writer": "니콜라이 고골",
+    "year": "1832",
+    "where": "우크라이나 디칸카 마을, 크리스마스 전날 밤",
+    "img": "img/2026-12-24-food.jpg",
+    "video": "img/2026-12-24-food.mp4",
+    "alt": "우크라이나 농가의 나무 탁자 위, 반달 모양 만두가 수북한 나무 그릇과 하얀 사워크림 그릇이 놓이고, 만두 하나가 그릇 위로 튀어 오른다. 촛불과 수놓은 천, 창밖에 눈 내리는 밤",
+    "ai": "A wooden bowl piled with half-moon shaped boiled Ukrainian dumplings (varenyky) beside a bowl of thick white sour cream on a rustic wooden table in a 19th-century Ukrainian village hut; an embroidered cloth, a candle, a window showing a snowy night.",
+    "quote": "바레니크 하나가 그릇에서 튀어나와 스메타나에 철벅 빠지더니, 몸을 뒤집고 위로 튀어 올라 그의 입속으로 쏙 들어갔다.",
+    "quote_by": "크리스마스이브, 대장장이 바쿨라가 찾아간 배불뚝이 파추크의 오두막(원문 러시아어 Вареник выплеснул из миски, шлепнулся в сметану…, 금로동 옮김)",
+    "body": [
+      "1832년 『디칸카 근교 야화』 2부에 실린 고골의 「크리스마스 이브」는 우크라이나 시골 마을의 성탄 전야 이야기예요. 대장장이 바쿨라는 콧대 높은 처녀 옥사나에게서 황후의 구두를 구해 오면 결혼하겠다는 말을 듣지요. 궁리 끝에 악마와 통한다는 소문이 도는 배불뚝이 파추크를 찾아가는데, 파추크는 입만 벌리고 앉아 있고 바레니키가 스스로 스메타나를 묻혀 입속으로 날아듭니다.",
+      "바레니키는 얇게 민 밀가루 반죽에 감자·코티지치즈·양배추·체리 같은 소를 넣고 반달 모양으로 빚어 삶는 우크라이나 만두입니다. 이름은 '삶다'라는 뜻의 말에서 왔다고 알려져 있어요. 보통 녹인 버터나 볶은 양파, 새콤한 스메타나(사워크림)를 곁들여 먹지요.",
+      "우크라이나에는 크리스마스이브 저녁 '스뱌티 베치르'에 고기 없는 열두 가지 음식을 차리는 풍습이 있고, 바레니키도 그 상에 자주 오릅니다. 2023년부터는 우크라이나에서 성탄절을 12월 25일에 지내면서, 많은 가정이 오늘 같은 12월 24일 저녁에 이 상을 차려요. 중부 도시 체르카시에는 바레니키를 기리는 조형물까지 서 있답니다.",
+      "비법을 얻으러 갔던 바쿨라는 날아다니는 바레니키 앞에서 기가 막힐 뿐이었어요. 결국 그는 꾀를 내어 악마를 붙잡아 등에 타고 페테르부르크까지 날아가지요. 고골의 크리스마스는 이렇게 우스꽝스럽고 배부르고, 끝내 따뜻합니다."
+    ],
+    "try": "삶은 바레니키를 버터에 살짝 굴리고 사워크림을 곁들이면, 파추크처럼 입이 절로 벌어져요.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Christmas_Eve_(Gogol)",
+      "https://udel.edu/~lneff/Literature/Gogol%20--%20Christmas%20Eve%20--%20RusEng%20parallel%20columns.html",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F45D181CE7D382E6DF9184A53645D62E/S0037677900140860a.pdf/gastronomy_gogol_and_his_fiction.pdf",
+      "https://ukrainian-recipes.com/?p=19542",
+      "https://kyivindependent.com/the-12-dishes-of-ukrainian-christmas-eve",
+      "https://euromaidanpress.com/2025/12/24/sviat-vechir-ukraines-ancient-christmas-eve-and-its-twelve-sacred-dishes/",
+      "https://www.turpravda.org/places/ua/cherkassy/Pamjatnik_vareniku-s5723/"
+    ],
+    "short": {
+      "hook": "1832년 고골의 소설 「크리스마스 이브」에는, 혼자 날아다니는 바레니키가 나와요.",
+      "lines": [
+        "대장장이 바쿨라는 사랑하는 옥사나에게 황후의 구두를 구해 와야 합니다.",
+        "도움을 청하러 간 배불뚝이 파추크는 입만 벌리고 앉아 있지요.",
+        "그러자 바레니키가 그릇에서 튀어나와 사워크림을 묻히고, 입속으로 쏙 들어갑니다.",
+        "바레니키는 반달 모양으로 빚어 삶는 우크라이나 만두예요.",
+        "우크라이나에서는 크리스마스이브의 고기 없는 열두 가지 음식 상에 자주 오르지요.",
+        "고골의 크리스마스는 우스꽝스럽고, 배부르고, 따뜻합니다."
+      ],
+      "outro": "크리스마스이브의 한 그릇, 문학늬우스 채널에서 매일 만나요.",
+      "thumb": [
+        "날아다니는",
+        "바레니키"
+      ],
+      "title": "고골 「크리스마스 이브」, 입속으로 날아드는 바레니키 | 문학 한술 #크리스마스이브 #바레니키 #고골 #shorts"
+    }
+  }
+}
