@@ -1,0 +1,126 @@
+{
+ "name": "food-2026-12-25",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "천팔백이십 년 워싱턴 어빙의 크리스마스 만찬에는, 구운 사과가 동동 뜬 술 한 그릇이 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "천팔백이십 년 워싱턴 어빙의 크리스마스 만찬에는, 구운 사과가 동동 뜬 술 한 그릇이 나와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "영국 시골 저택의 크리스마스 저녁, 집사가 커다란 은그릇을 들고 들어옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "영국 시골 저택의 크리스마스 저녁, 집사가 커다란 은그릇을 들고 들어옵니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "그 안에는 향신료와 단맛을 듬뿍 넣은 따뜻한 술, 워세일이 담겨 있지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "그 안에는 향신료와 단맛을 듬뿍 넣은 따뜻한 술, 워세일이 담겨 있지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "이름은 건강하시오라는 옛 영어 인사에서 왔다고 알려져 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "이름은 건강하시오라는 옛 영어 인사에서 왔다고 알려져 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "구운 사과가 부풀어 떠오른 모습 때문에 양털이라는 별명도 있답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "구운 사과가 부풀어 떠오른 모습 때문에 양털이라는 별명도 있답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "지주는 모두의 즐거운 성탄을 빌며 그릇을 옆 사람에게 건네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "지주는 모두의 즐거운 성탄을 빌며 그릇을 옆 사람에게 건네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "한 그릇이 식탁을 돌며, 모두의 마음이 한자리에 모입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "한 그릇이 식탁을 돌며, 모두의 마음이 한자리에 모입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t0",
+   "text": "크리스마스의 따뜻한 한 그릇, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_07_t1",
+   "text": "크리스마스의 따뜻한 한 그릇, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
