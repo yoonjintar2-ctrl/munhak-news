@@ -1,0 +1,13 @@
+// 12/27 장면 소품(12/25 lib 재사용 + 저포 막대·은그릇·꽈배기 솥·꽈배기·대바구니·버드나무·돌다리·작은 배·흰죽 사발)
+export * from './2026-12-25-lib.js';
+import { grp, ball } from './2026-12-24-lib.js';
+export function sticks(K, p, x, y, z, n = 5) { const g = grp(K, p, x, y, z); const a = []; for (let i = 0; i < n; i++) { const s = K.box(0.12, 0.06, 0.8, 0x8a6a40, 0, 0, 0, g); a.push(s); } return a; }
+export function silverBowl(K, p, x, y, z, r = 0.22) { const g = grp(K, p, x, y, z); K.cyl(r, r * 0.6, r * 0.7, 0xdfe2e4, 0, r * 0.35, 0, g, 16); K.cyl(r * 0.5, r * 0.5, 0.05, 0xc8ccd0, 0, 0.02, 0, g, 12); return g; }
+export function wok(K, p, x, y, z, r = 0.9) { const g = grp(K, p, x, y, z); K.box(2.2, 1.3, 1.6, 0xb0a898, 0, 0.65, 0, g); K.cyl(r, r * 0.5, 0.4, 0x4a4844, 0, 1.45, 0, g, 18); K.cyl(r * 0.92, r * 0.92, 0.02, 0xc89a50, 0, 1.6, 0, g, 18); return g; }
+export function twist(K, p, x, y, z, ry = 0) { const g = grp(K, p, x, y, z, ry); [-1, 1].forEach(s => { const c = K.cyl(0.06, 0.06, 0.7, 0xc89048, s * 0.04, 0, 0, g, 6); c.rotation.z = Math.PI / 2 + s * 0.12; }); return g; }
+export function basket(K, p, x, y, z, r = 0.5) { const g = grp(K, p, x, y, z); K.cyl(r, r * 0.8, 0.35, 0xc8b07a, 0, 0.18, 0, g, 14); return g; }
+export function willow(K, p, x, z, s = 1) { const g = grp(K, p, x, 0, z); g.scale.setScalar(s); K.cyl(0.2, 0.32, 4.2, 0x6e6052, 0, 2.1, 0, g, 8); ball(K, g, 1.5, 0x9aa48a, 0, 4.6, 0, 1.4, 0.7, 1.2); const br = []; for (let i = 0; i < 9; i++) { const a = i / 9 * 6.283; const b = grp(K, g, Math.cos(a) * 1.4, 4.4, Math.sin(a) * 1.1); K.cyl(0.03, 0.02, 2.4, 0x8a9a78, 0, -1.2, 0, b, 4); br.push(b); } return { g, br }; }
+export function bridge(K, p, x, z, w = 6, ry = 0) { const g = grp(K, p, x, 0, z, ry); K.box(w, 0.4, 1.6, 0xc8c2b4, 0, 1.6, 0, g); [-1, 1].forEach(s => K.box(1.0, 1.6, 1.6, 0xbcb6a8, s * (w / 2 - 0.5), 0.8, 0, g)); K.box(w, 0.4, 0.15, 0xb0aa9c, 0, 2.0, 0.75, g); return g; }
+export function boat(K, p, x, z, ry = 0) { const g = grp(K, p, x, 0.05, z, ry); K.box(3.2, 0.35, 1.0, 0x7d6448, 0, 0.18, 0, g); K.box(1.2, 0.6, 0.9, 0xc8bca0, 0.3, 0.6, 0, g); return g; }
+export function porridge(K, p, x, y, z, r = 0.55) { const g = grp(K, p, x, y, z); K.cyl(r, r * 0.55, r * 0.75, 0xfbfaf6, 0, r * 0.38, 0, g, 22); K.cyl(r * 0.93, r * 0.93, 0.03, 0xf2eedc, 0, r * 0.74, 0, g, 22); const lv = []; for (let i = 0; i < 7; i++) { const a = i * 0.9; lv.push(ball(K, g, 0.07, 0x9ab88a, Math.cos(a) * r * 0.5 * ((i % 3) + 1) / 3, r * 0.76, Math.sin(a) * r * 0.5 * ((i % 3) + 1) / 3, 1.6, 0.3, 0.8)); } return { g, lv }; }
+export function spoon(K, p, x, y, z, ry = 0) { const g = grp(K, p, x, y, z, ry); K.box(0.9, 0.03, 0.06, 0xd8dcdc, 0, 0, 0, g); ball(K, g, 0.1, 0xd8dcdc, 0.5, 0, 0, 1.3, 0.3, 1); return g; }
