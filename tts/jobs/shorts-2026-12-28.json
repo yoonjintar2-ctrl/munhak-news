@@ -1,0 +1,1092 @@
+{
+ "name": "shorts-2026-12-28",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "open_00_t0",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "open_00_t1",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t0",
+   "text": "조선 중기, 작자를 알 수 없는 한문 애정 소설. 궁녀에게 반한 선비 김생의 담장을 넘는 사랑, 영영전이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t1",
+   "text": "조선 중기, 작자를 알 수 없는 한문 애정 소설. 궁녀에게 반한 선비 김생의 담장을 넘는 사랑, 영영전이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t0",
+   "text": "조선 성종 때, 서울에 김생이라는 젊은 선비가 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t1",
+   "text": "조선 성종 때, 서울에 김생이라는 젊은 선비가 살았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t0",
+   "text": "얼굴이 곱고 글재주가 뛰어나 다들 아끼는 사람이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t1",
+   "text": "얼굴이 곱고 글재주가 뛰어나 다들 아끼는 사람이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t0",
+   "text": "어느 봄날, 친구들과 어울려 술을 마시고 돌아오던 길에 그는 한 아가씨와 마주칩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t1",
+   "text": "어느 봄날, 친구들과 어울려 술을 마시고 돌아오던 길에 그는 한 아가씨와 마주칩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t0",
+   "text": "그 아름다움에 넋을 잃은 김생은 정신없이 그 뒤를 따라갔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t1",
+   "text": "그 아름다움에 넋을 잃은 김생은 정신없이 그 뒤를 따라갔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t0",
+   "text": "그런데 아가씨가 들어간 곳은 회산군의 궁이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t1",
+   "text": "그런데 아가씨가 들어간 곳은 회산군의 궁이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t0",
+   "text": "그녀는 그 궁에 매인 궁녀, 영영이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t1",
+   "text": "그녀는 그 궁에 매인 궁녀, 영영이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t0",
+   "text": "그날부터 김생은 상사병을 앓았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t1",
+   "text": "그날부터 김생은 상사병을 앓았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t0",
+   "text": "궁녀는 궁 밖 사람과 함부로 만날 수 없었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t1",
+   "text": "궁녀는 궁 밖 사람과 함부로 만날 수 없었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t0",
+   "text": "애를 태우던 김생은 영영과 인연이 닿는 한 노파를 찾아가 마음을 털어놓습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t1",
+   "text": "애를 태우던 김생은 영영과 인연이 닿는 한 노파를 찾아가 마음을 털어놓습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t0",
+   "text": "노파의 꾀 덕분에 두 사람은 잠깐이나마 얼굴을 마주할 수 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t1",
+   "text": "노파의 꾀 덕분에 두 사람은 잠깐이나마 얼굴을 마주할 수 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t0",
+   "text": "알고 보니 영영도 김생을 마음에 두고 있었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t1",
+   "text": "알고 보니 영영도 김생을 마음에 두고 있었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t0",
+   "text": "영영은 궁에 몰래 들어올 수 있는 날을 일러 주었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t1",
+   "text": "영영은 궁에 몰래 들어올 수 있는 날을 일러 주었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t0",
+   "text": "약속한 날 밤, 김생은 궁의 높은 담을 넘었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t1",
+   "text": "약속한 날 밤, 김생은 궁의 높은 담을 넘었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t0",
+   "text": "들키면 목숨이 위태로운 일이었지만 그리움이 두려움을 이겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t1",
+   "text": "들키면 목숨이 위태로운 일이었지만 그리움이 두려움을 이겼지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t0",
+   "text": "두 사람은 그 밤 사랑을 나누었지만, 날이 밝기 전에 헤어져야 했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t1",
+   "text": "두 사람은 그 밤 사랑을 나누었지만, 날이 밝기 전에 헤어져야 했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t0",
+   "text": "그 뒤로는 소식조차 전할 길이 막혀 버렸습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t1",
+   "text": "그 뒤로는 소식조차 전할 길이 막혀 버렸습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t0",
+   "text": "담 하나를 사이에 두고도 만날 수 없는 날들이 이어졌지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t1",
+   "text": "담 하나를 사이에 두고도 만날 수 없는 날들이 이어졌지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t0",
+   "text": "김생은 그리움 끝에 병이 들어, 몇 해를 시름 속에 보냈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t1",
+   "text": "김생은 그리움 끝에 병이 들어, 몇 해를 시름 속에 보냈습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t0",
+   "text": "그사이 회산군이 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t1",
+   "text": "그사이 회산군이 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t0",
+   "text": "김생은 이대로 쓰러질 수는 없다며 마음을 다잡고 공부에 매달렸어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t1",
+   "text": "김생은 이대로 쓰러질 수는 없다며 마음을 다잡고 공부에 매달렸어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t0",
+   "text": "그리고 마침내 과거에 장원으로 급제하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t1",
+   "text": "그리고 마침내 과거에 장원으로 급제하지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t0",
+   "text": "그 시절 급제한 사람은 사흘 동안 풍악을 울리며 서울 거리를 도는 풍습이 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t1",
+   "text": "그 시절 급제한 사람은 사흘 동안 풍악을 울리며 서울 거리를 도는 풍습이 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t0",
+   "text": "김생은 일부러 행렬을 회산군 궁 앞으로 이끌었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t1",
+   "text": "김생은 일부러 행렬을 회산군 궁 앞으로 이끌었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t0",
+   "text": "그러고는 술에 취한 척, 궁 문 앞에서 말에서 떨어지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t1",
+   "text": "그러고는 술에 취한 척, 궁 문 앞에서 말에서 떨어지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t0",
+   "text": "궁 사람들이 쓰러진 김생을 안으로 들였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t1",
+   "text": "궁 사람들이 쓰러진 김생을 안으로 들였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t0",
+   "text": "회산군 부인이 그를 돌보는 사이, 김생은 꿈에도 그리던 영영을 다시 보게 되지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t1",
+   "text": "회산군 부인이 그를 돌보는 사이, 김생은 꿈에도 그리던 영영을 다시 보게 되지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t0",
+   "text": "하지만 부인 앞이라 두 사람은 말 한마디 나누지 못했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t1",
+   "text": "하지만 부인 앞이라 두 사람은 말 한마디 나누지 못했습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t0",
+   "text": "영영은 몰래 편지 한 통을 떨어뜨리고 물러났어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t1",
+   "text": "영영은 몰래 편지 한 통을 떨어뜨리고 물러났어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t0",
+   "text": "집에 돌아온 김생은 그 편지를 읽고 다시 몸져누웠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t1",
+   "text": "집에 돌아온 김생은 그 편지를 읽고 다시 몸져누웠습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t0",
+   "text": "친구 이정자가 문병을 와 까닭을 물었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t1",
+   "text": "친구 이정자가 문병을 와 까닭을 물었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_31_t0",
+   "text": "김생은 그동안의 일을 모두 털어놓았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_31_t1",
+   "text": "김생은 그동안의 일을 모두 털어놓았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_32_t0",
+   "text": "그런데 마침 이정자는 회산군 부인의 조카였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_32_t1",
+   "text": "그런데 마침 이정자는 회산군 부인의 조카였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_33_t0",
+   "text": "이정자는 부인을 찾아가 김생과 영영의 사연을 전했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_33_t1",
+   "text": "이정자는 부인을 찾아가 김생과 영영의 사연을 전했어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_34_t0",
+   "text": "이야기를 들은 부인은 두 사람의 마음을 가엾게 여겨, 영영을 김생에게 보내 주었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_34_t1",
+   "text": "이야기를 들은 부인은 두 사람의 마음을 가엾게 여겨, 영영을 김생에게 보내 주었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_35_t0",
+   "text": "마침내 함께하게 된 두 사람은 벼슬과 세상의 이름을 멀리하고, 평생 서로를 아끼며 살았다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_35_t1",
+   "text": "마침내 함께하게 된 두 사람은 벼슬과 세상의 이름을 멀리하고, 평생 서로를 아끼며 살았다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_36_t0",
+   "text": "담장 안의 사랑이 끝내 웃음으로 끝나는 이야기, 마음이 한결 따뜻해지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_36_t1",
+   "text": "담장 안의 사랑이 끝내 웃음으로 끝나는 이야기, 마음이 한결 따뜻해지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_37_t0",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_37_t1",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_38_t0",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_38_t1",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t0",
+   "text": "이천십이 년, 히가시노 게이고의 장편소설. 폐가에 숨어든 세 청년에게 삼십여 년 전의 고민 편지가 날아듭니다. 나미야 잡화점의 기적이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t1",
+   "text": "이천십이 년, 히가시노 게이고의 장편소설. 폐가에 숨어든 세 청년에게 삼십여 년 전의 고민 편지가 날아듭니다. 나미야 잡화점의 기적이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t0",
+   "text": "어느 밤, 좀도둑질을 하고 달아나던 세 청년 쇼타와 아쓰야, 고헤이가 몸을 숨길 곳을 찾습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t1",
+   "text": "어느 밤, 좀도둑질을 하고 달아나던 세 청년 쇼타와 아쓰야, 고헤이가 몸을 숨길 곳을 찾습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t0",
+   "text": "훔쳐 탄 차가 하필 고장 나 버렸거든요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t1",
+   "text": "훔쳐 탄 차가 하필 고장 나 버렸거든요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t0",
+   "text": "날이 밝을 때까지만 버티자며 그들이 숨어든 곳은, 오래전에 문을 닫은 낡은 가게였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t1",
+   "text": "날이 밝을 때까지만 버티자며 그들이 숨어든 곳은, 오래전에 문을 닫은 낡은 가게였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t0",
+   "text": "녹슨 간판에는 나미야 잡화점이라는 이름이 희미하게 남아 있었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t1",
+   "text": "녹슨 간판에는 나미야 잡화점이라는 이름이 희미하게 남아 있었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t0",
+   "text": "그런데 한밤중, 닫힌 셔터의 우편 투입구로 편지 한 통이 툭 떨어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t1",
+   "text": "그런데 한밤중, 닫힌 셔터의 우편 투입구로 편지 한 통이 툭 떨어집니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t0",
+   "text": "보낸 이는 달토끼라는 이름의 여자. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t1",
+   "text": "보낸 이는 달토끼라는 이름의 여자. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t0",
+   "text": "올림픽을 꿈꾸는 운동선수인데, 사랑하는 사람이 큰 병에 걸렸다는 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t1",
+   "text": "올림픽을 꿈꾸는 운동선수인데, 사랑하는 사람이 큰 병에 걸렸다는 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t0",
+   "text": "훈련을 그만두고 곁을 지켜야 할지, 꿈을 좇아야 할지 묻는 고민 상담이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t1",
+   "text": "훈련을 그만두고 곁을 지켜야 할지, 꿈을 좇아야 할지 묻는 고민 상담이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t0",
+   "text": "알고 보니 이 가게의 옛 주인 나미야 할아버지는, 동네 사람들이 보낸 고민 편지에 정성껏 답장을 써 주던 사람이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t1",
+   "text": "알고 보니 이 가게의 옛 주인 나미야 할아버지는, 동네 사람들이 보낸 고민 편지에 정성껏 답장을 써 주던 사람이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t0",
+   "text": "세 사람이 반신반의하며 답장을 써서 가게 뒤 우유 상자에 넣자, 곧바로 다음 편지가 날아들었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t1",
+   "text": "세 사람이 반신반의하며 답장을 써서 가게 뒤 우유 상자에 넣자, 곧바로 다음 편지가 날아들었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t0",
+   "text": "편지 속 세상은 삼십여 년 전이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t1",
+   "text": "편지 속 세상은 삼십여 년 전이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t0",
+   "text": "이 가게 안에서는 과거와 현재가 편지로 이어져 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t1",
+   "text": "이 가게 안에서는 과거와 현재가 편지로 이어져 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t0",
+   "text": "다음 편지는 생선가게 뮤지션에게서 왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t1",
+   "text": "다음 편지는 생선가게 뮤지션에게서 왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t0",
+   "text": "집안의 생선 가게를 이을지, 음악의 꿈을 계속 좇을지 고민하는 청년이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t1",
+   "text": "집안의 생선 가게를 이을지, 음악의 꿈을 계속 좇을지 고민하는 청년이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t0",
+   "text": "꿈을 좇은 지 몇 해가 지났지만, 그의 노래를 알아주는 사람은 아직 많지 않았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t1",
+   "text": "꿈을 좇은 지 몇 해가 지났지만, 그의 노래를 알아주는 사람은 아직 많지 않았어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t0",
+   "text": "세 사람은 투덜대면서도 어느새 진지하게 답장을 씁니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t1",
+   "text": "세 사람은 투덜대면서도 어느새 진지하게 답장을 씁니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t0",
+   "text": "그 청년과 그가 만든 노래 한 곡이 훗날 한 보육원 아이의 삶을 바꾸어 놓으리라는 걸, 그때는 아무도 몰랐어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t1",
+   "text": "그 청년과 그가 만든 노래 한 곡이 훗날 한 보육원 아이의 삶을 바꾸어 놓으리라는 걸, 그때는 아무도 몰랐어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t0",
+   "text": "또 한 통은 길 잃은 강아지라는 아가씨에게서 왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t1",
+   "text": "또 한 통은 길 잃은 강아지라는 아가씨에게서 왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t0",
+   "text": "은혜를 갚을 돈을 벌려고, 낮에는 회사에 다니고 밤에는 술집에서 일하겠다는 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t1",
+   "text": "은혜를 갚을 돈을 벌려고, 낮에는 회사에 다니고 밤에는 술집에서 일하겠다는 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t0",
+   "text": "세 사람은 처음엔 그 길을 말려야 하나 망설였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t1",
+   "text": "세 사람은 처음엔 그 길을 말려야 하나 망설였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t0",
+   "text": "하지만 미래에서 온 세 사람은 앞으로 세상이 어떻게 바뀔지 알고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t1",
+   "text": "하지만 미래에서 온 세 사람은 앞으로 세상이 어떻게 바뀔지 알고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t0",
+   "text": "그들은 어느 때 무엇을 배우고, 무엇을 사고팔아야 하는지까지 꼼꼼히 적어 보내요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t1",
+   "text": "그들은 어느 때 무엇을 배우고, 무엇을 사고팔아야 하는지까지 꼼꼼히 적어 보내요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t0",
+   "text": "편지가 오갈수록 세 사람은 놀라운 사실을 하나씩 알게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t1",
+   "text": "편지가 오갈수록 세 사람은 놀라운 사실을 하나씩 알게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t0",
+   "text": "고민을 보낸 이들이 모두 근처의 보육원 환광원과 이어져 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t1",
+   "text": "고민을 보낸 이들이 모두 근처의 보육원 환광원과 이어져 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t0",
+   "text": "그곳은 세 사람이 자란 곳이기도 했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t1",
+   "text": "그곳은 세 사람이 자란 곳이기도 했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t0",
+   "text": "그리고 오늘 밤 그들이 물건을 훔친 집의 주인이, 바로 그 길 잃은 강아지였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t1",
+   "text": "그리고 오늘 밤 그들이 물건을 훔친 집의 주인이, 바로 그 길 잃은 강아지였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t0",
+   "text": "날이 밝기 전, 세 사람은 아무것도 쓰지 않은 백지 한 장을 편지 상자에 넣습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t1",
+   "text": "날이 밝기 전, 세 사람은 아무것도 쓰지 않은 백지 한 장을 편지 상자에 넣습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t0",
+   "text": "그러자 나미야 할아버지의 답장이 돌아왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t1",
+   "text": "그러자 나미야 할아버지의 답장이 돌아왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t0",
+   "text": "백지는 아직 아무것도 그려지지 않은 지도와 같아서, 어떤 길이든 마음대로 그려 나갈 수 있다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t1",
+   "text": "백지는 아직 아무것도 그려지지 않은 지도와 같아서, 어떤 길이든 마음대로 그려 나갈 수 있다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_30_t0",
+   "text": "그러니 자신을 믿고 앞으로 나아가라는 것이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_30_t1",
+   "text": "그러니 자신을 믿고 앞으로 나아가라는 것이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_31_t0",
+   "text": "답장을 읽은 세 사람은, 처음으로 자기 지도를 그려 보기로 마음먹습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_31_t1",
+   "text": "답장을 읽은 세 사람은, 처음으로 자기 지도를 그려 보기로 마음먹습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_32_t0",
+   "text": "누군가의 고민에 진심으로 답하는 일이 이렇게 멀리까지 닿는군요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_32_t1",
+   "text": "누군가의 고민에 진심으로 답하는 일이 이렇게 멀리까지 닿는군요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_33_t0",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_33_t1",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_34_t0",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_34_t1",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}

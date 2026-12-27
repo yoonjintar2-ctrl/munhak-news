@@ -1,0 +1,112 @@
+{
+ "name": "food-2026-12-28",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "food_00_t0",
+   "text": "십팔세기 실학자 이덕무는 떡국에 아주 재미있는 이름을 붙였어요. 나이를 더하는 떡이요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_00_t1",
+   "text": "십팔세기 실학자 이덕무는 떡국에 아주 재미있는 이름을 붙였어요. 나이를 더하는 떡이요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t0",
+   "text": "시의 제목은 첨세병, 한 그릇 먹으면 한 살 먹는다는 바로 그 떡국이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_01_t1",
+   "text": "시의 제목은 첨세병, 한 그릇 먹으면 한 살 먹는다는 바로 그 떡국이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t0",
+   "text": "조선 사람들은 설날 아침, 흰 가래떡을 엽전처럼 얇게 썰어 장국에 끓였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_02_t1",
+   "text": "조선 사람들은 설날 아침, 흰 가래떡을 엽전처럼 얇게 썰어 장국에 끓였지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t0",
+   "text": "국물은 꿩으로 냈는데, 꿩이 귀하면 닭을 써서 꿩 대신 닭이란 말이 나왔다는 이야기도 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_03_t1",
+   "text": "국물은 꿩으로 냈는데, 꿩이 귀하면 닭을 써서 꿩 대신 닭이란 말이 나왔다는 이야기도 있어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t0",
+   "text": "긴 가래떡엔 오래 살라는 바람, 동그란 떡엔 재물이 들라는 바람이 담겼대요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_04_t1",
+   "text": "긴 가래떡엔 오래 살라는 바람, 동그란 떡엔 재물이 들라는 바람이 담겼대요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t0",
+   "text": "나이 먹는 게 서운했던 선비의 투정, 지금 들어도 웃음이 나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_05_t1",
+   "text": "나이 먹는 게 서운했던 선비의 투정, 지금 들어도 웃음이 나지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t0",
+   "text": "작품 속 한 그릇, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "food_06_t1",
+   "text": "작품 속 한 그릇, 문학늬우스 채널에서 매일 만나요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
