@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-29",
+ "no": 47,
+ "video_only": true,
+ "classic": {
+  "title": "눈길",
+  "writer": "이청준",
+  "year": 1977,
+  "origin": "국내",
+  "where": "1977년에 발표한 단편소설. 남도의 한 시골 마을, 늙은 어머니가 혼자 사는 오두막과 오래전 새벽의 눈 덮인 산길",
+  "oneline": "어머니에게 갚을 빚은 없다고 믿는 아들. 하룻밤 묵고 서둘러 떠나려던 그는, 자는 척 누운 채 어머니가 들려주는 오래전 새벽 눈길 이야기를 듣게 됩니다.",
+  "img": "img/2026-12-29-classic.jpg",
+  "video": "img/2026-12-29-classic.mp4",
+  "alt": "눈 덮인 새벽 산길, 머릿수건을 쓴 어머니와 외투 차림의 학생 아들이 나란히 걷는다. 눈 쌓인 소나무와 멀리 초가 마을, 내리는 눈",
+  "ai": "Two people walk side by side on a snowy mountain path at dawn in rural 1960s Korea: an old Korean mother in a padded jacket, long skirt and white head kerchief, and her teenage son in a dark school uniform coat and cap; snowy pine trees, distant thatched village, falling snow.",
+  "story": [
+   "서울에 사는 '나'는 아내와 함께 남쪽 시골에 홀로 사는 늙은 어머니를 찾아왔습니다. 그런데 도착하자마자 '나'는 내일 아침 바로 올라가겠다고 말해요. 바쁜 일이 있다는 핑계를 댔지만, 사실은 이 낡은 집에 오래 머무는 게 불편했던 거지요. 어머니는 서운한 기색 하나 없이, 그래야지, 하고 고개만 끄덕입니다.",
+   "'나'에게는 마음속으로 늘 되뇌는 말이 있었습니다. 어머니에게 갚아야 할 빚은 없다는 것. 고등학생 시절, 형의 술버릇으로 집안이 기울고 살던 집마저 남의 손에 넘어갔지요. 그 뒤로 '나'는 누구의 도움도 없이 혼자 힘으로 학교를 마치고 지금까지 살아왔습니다. 받은 것이 없으니 해 드릴 것도 없다고, 그는 애써 그렇게 믿어 왔어요.",
+   "그날 밤, 어머니가 지나가는 말처럼 집 이야기를 꺼냅니다. 비좁고 낡은 이 오두막을 조금 손볼 수는 없을까 하고요. '나'는 못 들은 척 입을 꾹 다뭅니다. 집을 고쳐 달라는 부탁으로 들렸으니까요. 어색한 침묵이 흐르자, 아내가 대신 어머니의 말을 다정하게 받아 주었지요.",
+   "아내는 내친김에 오래전 일을 묻습니다. 옛집이 팔리던 무렵의 이야기였어요. 그 일은 '나'도 기억하고 있었습니다. 집이 팔렸다는 소식을 듣고 고등학생이던 '나'가 집에 왔을 때, 어머니는 이미 남의 것이 된 그 집에서 따뜻한 저녁을 지어 놓고 기다리고 있었지요. 방 한쪽에는 손때 묻은 옷궤 하나가 그대로 놓여 있었어요. 아들이 하룻밤이라도 제 집에서 자고 가게 하려고, 새 주인에게 부탁해 집을 잠시 지키고 있었던 거예요.",
+   "다음 날 새벽, 어머니는 아들을 배웅하러 함께 집을 나섰습니다. 밤새 내린 눈이 산길을 하얗게 덮고 있었어요. 두 사람은 미끄러운 눈길을 한참 걸어 읍내 차부에 닿았고, '나'는 그렇게 차에 올라 떠났지요. '나'가 아는 이야기는 거기까지였습니다. 그런데 자는 척 돌아누운 '나'의 귀에, 어머니가 아내에게 들려주는 그다음 이야기가 들려오기 시작합니다.",
+   "아들을 태운 차가 떠나고, 어머니는 혼자 그 눈길을 되짚어 돌아왔다고 해요. 눈 위에 찍힌 아들의 발자국을 하나하나 밟으면서요. 발자국마다 아직 아들의 온기가 남아 있는 것만 같았답니다. 그 길이 어찌나 멀던지, 걷는 내내 눈물이 그치지 않았다지요. 가만히 듣던 아내가 조용히 묻습니다. 그래서 그날 어머님은 어떻게 하셨느냐고요."
+  ],
+  "ending": "어머니는 마을 어귀에 닿았을 때 이미 날이 환히 밝아 있었다고 말합니다. 갈 곳 없는 늙은이가 남의 집이 된 그 집으로 되돌아 들어가는 모습을 보이기가 부끄러워, 한참을 마을 밖에서 서성였다고요. 그저 그 아이 앞길이 잘되기만을 빌었다고. 돌아누운 '나'는 끝내 눈을 뜨지 못합니다. 감은 눈 속이 뜨겁게 젖어 들고 있었으니까요.",
+  "why": "어머니에게 '빚이 없다'고 버티던 아들이, 새벽 눈길 이야기 하나에 무너집니다. 말로 다 하지 못한 모정을 담담하게 그려 낸 이청준의 대표 단편이에요.",
+  "sources": [
+   "https://namu.wiki/w/%EB%88%88%EA%B8%B8(%EC%86%8C%EC%84%A4)",
+   "https://tip.daum.net/openknow/39185232",
+   "https://m.cafe.daum.net/hahaca/O4Lv/46",
+   "https://pedia.watcha.com/ko/contents/bvop8bo"
+  ],
+  "scenes": [
+   {
+    "after": 2,
+    "img": "img/2026-12-29-classic-s1.jpg",
+    "video": "img/2026-12-29-classic-s1.mp4",
+    "alt": "밤, 호롱불이 켜진 좁은 시골 방. 머릿수건을 쓴 어머니가 무언가 말을 꺼내고, 스웨터 차림의 아들은 고개를 돌리고, 아내가 어머니 쪽으로 몸을 기울인다. 낡은 벽과 이불 더미",
+    "ai": "Three people in a small, old Korean country room at night lit by an oil lamp: an old mother in a head kerchief talks softly, her grown son in a sweater turns his face away, and his wife in a cardigan and pleated skirt leans toward the mother; folded quilts, worn walls."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-29-classic-s2.jpg",
+    "video": "img/2026-12-29-classic-s2.mp4",
+    "alt": "해 질 녘 옛집 방, 어머니가 소반에 저녁상을 차려 놓고 교복 차림의 아들을 맞는다. 방 한쪽의 오래된 옷궤와 창호지 문",
+    "ai": "In an old Korean thatched house at dusk, an old mother in a head kerchief and apron welcomes her teenage son in a dark school uniform with a small dinner table of rice and soup; an old wooden clothes chest in the corner, a paper sliding door."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-29-classic-s3.jpg",
+    "video": "img/2026-12-29-classic-s3.mp4",
+    "alt": "동틀 무렵 눈 덮인 산길, 머릿수건을 쓴 어머니가 홀로 눈 위의 발자국을 따라 고개를 숙인 채 걸어온다. 눈 쌓인 소나무와 멀리 마을",
+    "ai": "An old Korean mother in a padded jacket, long skirt and white head kerchief walks alone with her head bowed along a snowy mountain path at dawn, following a line of footprints in the snow; snowy pine trees, a distant village."
+   }
+  ]
+ },
+ "modern": {
+  "title": "우리들의 행복한 시간",
+  "writer": "공지영",
+  "year": 2005,
+  "origin": "국내",
+  "where": "2005년에 나온 장편소설. 서울, 사형수들이 갇힌 구치소의 면회실과 목요일 오전의 한 시간",
+  "oneline": "살고 싶은 마음을 잃은 여자와 죽음을 기다리는 사형수. 목요일마다 면회실에서 마주 앉은 두 사람은, 서로의 가장 깊은 상처를 꺼내 놓기 시작합니다.",
+  "img": "img/2026-12-29-modern.jpg",
+  "video": "img/2026-12-29-modern.mp4",
+  "alt": "구치소 면회실, 탁자를 사이에 두고 코트 차림의 여자와 수의를 입은 청년이 마주 서 있고, 곁에 수녀복 차림의 나이 든 여인이 서 있다. 철창 창문과 벽시계",
+  "ai": "Three people in a plain prison visiting room in Seoul: a young Korean woman in a long coat faces a young man in a pale gray prison uniform across a small table, while an elderly Catholic nun in a dark habit and veil stands beside her; a barred window, a wall clock.",
+  "story": [
+   "대학에서 미술을 가르치는 문유정은 부유한 집안의 막내딸입니다. 한때는 노래를 불러 이름을 알리기도 했지요. 남부러울 것 없어 보이는 그녀는, 그러나 벌써 세 번째로 스스로 생을 놓으려 했다가 병원에서 눈을 뜹니다. 세상 누구도, 특히 어머니를 용서할 수 없다는 마음이 오래도록 그녀를 갉아먹고 있었어요.",
+   "그런 유정에게 고모가 손을 내밉니다. 수녀인 모니카 고모는 오랫동안 교도소를 드나들며 사형수들을 만나 온 사람이었지요. 고모는 병원 치료를 받는 대신, 한 달만 자기와 함께 면회를 다니자고 합니다. 유정은 마지못해 고모를 따라나서요.",
+   "면회실에서 마주한 사람은 정윤수. 세 사람의 목숨을 앗아 간 죄로 사형 선고를 받은 청년이었습니다. 첫 만남에서 두 사람은 서로를 차갑게 밀어내요. 윤수는 아무것도 바라지 않는다는 얼굴이었고, 유정 역시 살고 싶은 마음이 없는 사람이었으니까요. 그런데 이상하게도 유정은, 그 텅 빈 눈빛에서 자기 얼굴을 봅니다.",
+   "그 뒤로 두 사람은 목요일마다 만납니다. 처음엔 몇 마디 오가지 않던 대화가 조금씩 깊어지지요. 소설 사이사이에는 윤수가 남긴 기록, '블루노트'가 끼어듭니다. 술에 취하면 손찌검을 하던 아버지, 집을 떠난 어머니, 그리고 앞을 보지 못하는 어린 동생 은수. 거리를 떠돌던 형제의 겨울은 너무나 혹독했고, 은수는 끝내 그 추위 속에서 세상을 떠났습니다.",
+   "유정도 그동안 누구에게도 하지 못한 이야기를 꺼냅니다. 열다섯 살 때 겪은 끔찍한 일, 그리고 그 일을 덮어 버린 채 딸을 다그치기만 했던 어머니. 서로의 가장 깊은 상처를 털어놓은 뒤, 두 사람의 얼굴에 조금씩 빛이 돌기 시작해요. 윤수는 자신이 앗아 간 목숨들 앞에 진심으로 용서를 빌고, 유정은 어머니와 다시 마주 앉을 용기를 냅니다.",
+   "그러다 유정은 그 사건의 숨은 진실을 알게 됩니다. 그날 일을 주도한 것은 함께 있던 다른 사람이었고, 윤수는 살아야 할 이유가 없다며 모든 죄를 떠안았다는 것. 그리고 그제야 깨닫지요. 이 사람을 잃고 싶지 않다는 걸요. 목요일 오전의 한 시간. 그 짧은 면회 시간이, 두 사람에게는 어느새 '행복한 시간'이 되어 있었습니다."
+  ],
+  "ending": "하지만 그 시간은 오래가지 않았습니다. 어느 날 아침, 예고도 없이 사형 집행 소식이 날아들어요. 처음으로 살고 싶어졌던 윤수는, 그렇게 세상을 떠납니다. 유정은 무너지는 대신 다시 살아 보기로 해요. 텅 빈 눈빛의 두 사람이 서로를 살려 냈던, 그 목요일들을 기억하면서요.",
+  "why": "사형수와 상처 입은 여자의 만남을 통해 용서와 생명의 무게를 깊이 묻는 소설이에요. 2006년 같은 제목의 영화로도 만들어져 많은 사랑을 받았지요.",
+  "sources": [
+   "https://namu.wiki/w/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98%20%ED%96%89%EB%B3%B5%ED%95%9C%20%EC%8B%9C%EA%B0%84",
+   "https://product.kyobobook.co.kr/detail/S000001025973",
+   "https://brunch.co.kr/@yhro95/1064",
+   "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98_%ED%96%89%EB%B3%B5%ED%95%9C_%EC%8B%9C%EA%B0%84_(%EC%98%81%ED%99%94)"
+  ],
+  "scenes": [
+   {
+    "after": 1,
+    "img": "img/2026-12-29-modern-s1.jpg",
+    "video": "img/2026-12-29-modern-s1.mp4",
+    "alt": "밝은 병실, 침대에 누운 젊은 여자 곁에 수녀복 차림의 나이 든 여인이 서서 손을 내민다. 커튼이 흔들리는 창과 꽃병, 링거대",
+    "ai": "Two people in a bright hospital room in Seoul: a pale young Korean woman lies in a hospital bed, and an elderly Catholic nun in a dark habit and veil stands beside her, gently holding out her hand; a window with a moving curtain, a vase of flowers, an IV stand."
+   },
+   {
+    "after": 3,
+    "img": "img/2026-12-29-modern-s2.jpg",
+    "video": "img/2026-12-29-modern-s2.mp4",
+    "alt": "눈 내리는 겨울 골목, 낡은 점퍼 차림의 소년이 더 어린 동생의 손을 꼭 잡고 걸어간다. 전신주와 낮은 담, 문 닫힌 가게",
+    "ai": "Two boys walk hand in hand down a snowy alley in 1980s Seoul: an older boy in a worn padded jacket firmly holds the hand of his small younger brother in a knit hat; utility poles, low walls, a closed shop, falling snow."
+   },
+   {
+    "after": 5,
+    "img": "img/2026-12-29-modern-s3.jpg",
+    "video": "img/2026-12-29-modern-s3.mp4",
+    "alt": "맑은 아침, 높은 회색 담장과 철문 앞 길을 코트 차림의 젊은 여자와 수녀가 나란히 걸어간다. 앙상한 가로수와 날아가는 새",
+    "ai": "Two women walk side by side along a road toward the tall gray wall and steel gate of a prison on a clear winter morning: a young Korean woman in a long coat and an elderly nun in a dark habit; bare roadside trees, birds flying."
+   }
+  ]
+ },
+ "food": {
+  "name": "인동차",
+  "hanja": "忍冬茶",
+  "work": "인동차(忍冬茶)",
+  "writer": "정지용",
+  "year": "1941",
+  "where": "1941년 시집 『백록담』에 실린 시. 눈보라 치는 깊은 산중의 겨울, 늙은 주인의 방",
+  "img": "img/2026-12-29-food.jpg",
+  "video": "img/2026-12-29-food.mp4",
+  "alt": "깊은 산중의 작은 방, 화로 위 주전자 곁에 흰 찻잔에 담긴 인동차가 김을 낸다. 말린 인동 덩굴 한 줌과 구석의 무 싹 화분, 창밖에 휘날리는 눈",
+  "ai": "A small white porcelain cup of pale golden honeysuckle tea with steam rising, beside a small iron kettle on a charcoal brazier in a humble Korean mountain hut room in winter; a bundle of dried honeysuckle vines with tiny pale flowers, a little pot of radish sprouts in the corner, snow blowing outside a paper window.",
+  "quote": "노주인(老主人)의 장벽(腸壁)에 / 무시(無時)로 인동(忍冬) 삼긴 물이 나린다.",
+  "quote_by": "「인동차」 첫 연 — 산중의 늙은 주인이 인동 달인 물을 마시는 장면",
+  "body": [
+   "정지용의 「인동차」는 눈보라 치는 깊은 산중의 겨울 방을 그린 짧은 시예요. 늙은 주인의 뱃속으로 인동 달인 물이 수시로 내려가고, 자작나무 불이 다시 붉게 피어나지요. 바깥에서는 눈바람 소리가 그치지 않는데, 시는 '책력도 없이 삼동이 하이얗다'로 끝납니다. 날짜조차 잊은 채 긴 겨울을 묵묵히 견디는 사람의 모습이지요.",
+   "인동은 인동덩굴을 말해요. 추운 겨울에도 잎을 다 떨구지 않고 버틴다고 해서 '겨울을 참는다'는 뜻의 이름을 얻었지요. 꽃은 흰색으로 피었다가 노랗게 바뀌어서, 한 덩굴에 두 빛깔 꽃이 함께 달립니다. 그래서 '금은화(金銀花)'라고도 불러요. 옛사람들은 꽃과 줄기를 말려 두었다가 물에 달여 차처럼 마셨답니다.",
+   "겨울을 견디는 덩굴이라는 이름 때문에, 인동은 오래전부터 끈기와 인내를 상징해 왔어요. 지금도 모진 시련을 이겨 낸 사람을 '인동초'에 빗대곤 하지요. 이 시가 실린 『백록담』이 나온 1941년은 일제 말기, 우리말로 글을 쓰기조차 어려워지던 때였어요. 그래서 이 시의 겨울을 시대의 겨울로, 인동차를 그 시절을 견디는 마음으로 읽는 해설도 많습니다.",
+   "화로 곁에서 따뜻한 차 한 잔을 홀짝이며 바깥 눈보라를 듣는 늙은 주인. 방 한구석에서는 무 순이 파릇하게 돋고 있지요. 한 해의 끝자락, 우리에게도 저마다 견뎌 온 겨울이 있었을 거예요. 그 겨울을 지나온 몸에 따뜻한 차 한 잔을 내려 주고 싶은 밤입니다."
+  ],
+  "try": "추운 저녁, 따뜻한 물에 차 한 잔을 우려 천천히 마셔 보세요. 시 속 노주인처럼 바깥 바람 소리에 잠시 귀 기울이면서요.",
+  "sources": [
+   "https://ko.wikisource.org/wiki/%ED%96%A5%EC%88%98/%EC%9D%B8%EB%8F%99%EC%B0%A8",
+   "https://www.oc.go.kr/jiyong/viewTnJiyongPrdctU.do?no=73&sc1=%EC%8B%9C&key=2766",
+   "https://namu.wiki/w/%EC%9D%B8%EB%8F%99%EC%B0%A8?uuid=6909c934-14e0-4686-a86e-f4668c68b5fd",
+   "https://www.wikitree.co.kr/articles/1054331",
+   "https://www.mfds.go.kr/files/upload/herbmed/photo_data/KP_28.pdf"
+  ],
+  "short": {
+   "hook": "정지용의 시 「인동차」에는 눈보라 치는 산중에서 차 한 잔으로 겨울을 견디는 노인이 나와요.",
+   "lines": [
+    "늙은 주인의 뱃속으로 인동 달인 물이 수시로 내려가고, 자작나무 불이 다시 붉게 피어나지요.",
+    "인동은 추운 겨울에도 잎을 다 떨구지 않고 버틴다고 해서, 겨울을 참는다는 이름을 얻었어요.",
+    "꽃이 희게 피었다 노랗게 바뀌어, 금은화라고도 불러요. 옛사람들은 꽃과 줄기를 말려 차로 달여 마셨지요.",
+    "이 시가 실린 『백록담』이 나온 해는 1941년, 일제 말기였어요.",
+    "그래서 이 시의 겨울을 시대의 겨울로, 인동차를 그 시절을 견디는 마음으로 읽기도 한답니다."
+   ],
+   "outro": "작품 속 한 잔, 문학늬우스 채널에서 매일 만나요.",
+   "thumb": [
+    "겨울을",
+    "참는 차"
+   ],
+   "title": "정지용 「인동차」, 눈보라 속 겨울을 견디는 차 한 잔 | 문학 한술 #인동차 #정지용 #백록담 #shorts"
+  }
+ }
+}

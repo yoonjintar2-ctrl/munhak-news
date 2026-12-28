@@ -1,0 +1,1134 @@
+{
+ "name": "shorts-2026-12-29",
+ "mode": "clone",
+ "ref_audio": "out/casual1/E_think.wav",
+ "ref_text": "음… 그럼 데이터센터는 이제 못 짓는 건가?",
+ "gen": {
+  "temperature": 0.75,
+  "top_p": 0.9
+ },
+ "reload_every": 4,
+ "retries": 4,
+ "items": [
+  {
+   "id": "open_00_t0",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "open_00_t1",
+   "text": "일 분 만에 떠먹여 주는, 일 분 문학! 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t0",
+   "text": "천구백칠십칠 년, 이청준의 단편소설. 어머니에게 빚이 없다고 믿는 아들이 새벽 눈길의 이야기를 듣게 됩니다. 눈길이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_00_t1",
+   "text": "천구백칠십칠 년, 이청준의 단편소설. 어머니에게 빚이 없다고 믿는 아들이 새벽 눈길의 이야기를 듣게 됩니다. 눈길이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t0",
+   "text": "서울에 사는 나는 아내와 함께 남쪽 시골에 홀로 사는 늙은 어머니를 찾아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_01_t1",
+   "text": "서울에 사는 나는 아내와 함께 남쪽 시골에 홀로 사는 늙은 어머니를 찾아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t0",
+   "text": "그런데 도착하자마자 나는 내일 아침 바로 올라가겠다고 말해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_02_t1",
+   "text": "그런데 도착하자마자 나는 내일 아침 바로 올라가겠다고 말해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t0",
+   "text": "바쁜 일이 있다는 핑계를 댔지만, 사실은 이 낡은 집에 오래 머무는 게 불편했던 거지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_03_t1",
+   "text": "바쁜 일이 있다는 핑계를 댔지만, 사실은 이 낡은 집에 오래 머무는 게 불편했던 거지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t0",
+   "text": "어머니는 서운한 기색 하나 없이, 그래야지, 하고 고개만 끄덕입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_04_t1",
+   "text": "어머니는 서운한 기색 하나 없이, 그래야지, 하고 고개만 끄덕입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t0",
+   "text": "나에게는 마음속으로 늘 되뇌는 말이 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_05_t1",
+   "text": "나에게는 마음속으로 늘 되뇌는 말이 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t0",
+   "text": "어머니에게 갚아야 할 빚은 없다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_06_t1",
+   "text": "어머니에게 갚아야 할 빚은 없다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t0",
+   "text": "고등학생 시절, 형의 술버릇으로 집안이 기울고 살던 집마저 남의 손에 넘어갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_07_t1",
+   "text": "고등학생 시절, 형의 술버릇으로 집안이 기울고 살던 집마저 남의 손에 넘어갔지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t0",
+   "text": "그 뒤로 나는 누구의 도움도 없이 혼자 힘으로 학교를 마치고 지금까지 살아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_08_t1",
+   "text": "그 뒤로 나는 누구의 도움도 없이 혼자 힘으로 학교를 마치고 지금까지 살아왔습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t0",
+   "text": "받은 것이 없으니 해 드릴 것도 없다고, 그는 애써 그렇게 믿어 왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_09_t1",
+   "text": "받은 것이 없으니 해 드릴 것도 없다고, 그는 애써 그렇게 믿어 왔어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t0",
+   "text": "그날 밤, 어머니가 지나가는 말처럼 집 이야기를 꺼냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_10_t1",
+   "text": "그날 밤, 어머니가 지나가는 말처럼 집 이야기를 꺼냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t0",
+   "text": "비좁고 낡은 이 오두막을 조금 손볼 수는 없을까 하고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_11_t1",
+   "text": "비좁고 낡은 이 오두막을 조금 손볼 수는 없을까 하고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t0",
+   "text": "나는 못 들은 척 입을 꾹 다뭅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_12_t1",
+   "text": "나는 못 들은 척 입을 꾹 다뭅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t0",
+   "text": "집을 고쳐 달라는 부탁으로 들렸으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_13_t1",
+   "text": "집을 고쳐 달라는 부탁으로 들렸으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t0",
+   "text": "어색한 침묵이 흐르자, 아내가 대신 어머니의 말을 다정하게 받아 주었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_14_t1",
+   "text": "어색한 침묵이 흐르자, 아내가 대신 어머니의 말을 다정하게 받아 주었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t0",
+   "text": "아내는 내친김에 오래전 일을 묻습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_15_t1",
+   "text": "아내는 내친김에 오래전 일을 묻습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t0",
+   "text": "옛집이 팔리던 무렵의 이야기였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_16_t1",
+   "text": "옛집이 팔리던 무렵의 이야기였어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t0",
+   "text": "그 일은 나도 기억하고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_17_t1",
+   "text": "그 일은 나도 기억하고 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t0",
+   "text": "집이 팔렸다는 소식을 듣고 고등학생이던 나가 집에 왔을 때, 어머니는 이미 남의 것이 된 그 집에서 따뜻한 저녁을 지어 놓고 기다리고 있었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_18_t1",
+   "text": "집이 팔렸다는 소식을 듣고 고등학생이던 나가 집에 왔을 때, 어머니는 이미 남의 것이 된 그 집에서 따뜻한 저녁을 지어 놓고 기다리고 있었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t0",
+   "text": "방 한쪽에는 손때 묻은 옷궤 하나가 그대로 놓여 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_19_t1",
+   "text": "방 한쪽에는 손때 묻은 옷궤 하나가 그대로 놓여 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t0",
+   "text": "아들이 하룻밤이라도 제 집에서 자고 가게 하려고, 새 주인에게 부탁해 집을 잠시 지키고 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_20_t1",
+   "text": "아들이 하룻밤이라도 제 집에서 자고 가게 하려고, 새 주인에게 부탁해 집을 잠시 지키고 있었던 거예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t0",
+   "text": "다음 날 새벽, 어머니는 아들을 배웅하러 함께 집을 나섰습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_21_t1",
+   "text": "다음 날 새벽, 어머니는 아들을 배웅하러 함께 집을 나섰습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t0",
+   "text": "밤새 내린 눈이 산길을 하얗게 덮고 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_22_t1",
+   "text": "밤새 내린 눈이 산길을 하얗게 덮고 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t0",
+   "text": "두 사람은 미끄러운 눈길을 한참 걸어 읍내 차부에 닿았고, 나는 그렇게 차에 올라 떠났지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_23_t1",
+   "text": "두 사람은 미끄러운 눈길을 한참 걸어 읍내 차부에 닿았고, 나는 그렇게 차에 올라 떠났지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t0",
+   "text": "나가 아는 이야기는 거기까지였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_24_t1",
+   "text": "나가 아는 이야기는 거기까지였습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t0",
+   "text": "그런데 자는 척 돌아누운 나의 귀에, 어머니가 아내에게 들려주는 그다음 이야기가 들려오기 시작합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_25_t1",
+   "text": "그런데 자는 척 돌아누운 나의 귀에, 어머니가 아내에게 들려주는 그다음 이야기가 들려오기 시작합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t0",
+   "text": "아들을 태운 차가 떠나고, 어머니는 혼자 그 눈길을 되짚어 돌아왔다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_26_t1",
+   "text": "아들을 태운 차가 떠나고, 어머니는 혼자 그 눈길을 되짚어 돌아왔다고 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t0",
+   "text": "눈 위에 찍힌 아들의 발자국을 하나하나 밟으면서요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_27_t1",
+   "text": "눈 위에 찍힌 아들의 발자국을 하나하나 밟으면서요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t0",
+   "text": "발자국마다 아직 아들의 온기가 남아 있는 것만 같았답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_28_t1",
+   "text": "발자국마다 아직 아들의 온기가 남아 있는 것만 같았답니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t0",
+   "text": "그 길이 어찌나 멀던지, 걷는 내내 눈물이 그치지 않았다지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_29_t1",
+   "text": "그 길이 어찌나 멀던지, 걷는 내내 눈물이 그치지 않았다지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t0",
+   "text": "가만히 듣던 아내가 조용히 묻습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_30_t1",
+   "text": "가만히 듣던 아내가 조용히 묻습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_31_t0",
+   "text": "그래서 그날 어머님은 어떻게 하셨느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_31_t1",
+   "text": "그래서 그날 어머님은 어떻게 하셨느냐고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_32_t0",
+   "text": "어머니는 마을 어귀에 닿았을 때 이미 날이 환히 밝아 있었다고 말합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_32_t1",
+   "text": "어머니는 마을 어귀에 닿았을 때 이미 날이 환히 밝아 있었다고 말합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_33_t0",
+   "text": "갈 곳 없는 늙은이가 남의 집이 된 그 집으로 되돌아 들어가는 모습을 보이기가 부끄러워, 한참을 마을 밖에서 서성였다고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_33_t1",
+   "text": "갈 곳 없는 늙은이가 남의 집이 된 그 집으로 되돌아 들어가는 모습을 보이기가 부끄러워, 한참을 마을 밖에서 서성였다고요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_34_t0",
+   "text": "그저 그 아이 앞길이 잘되기만을 빌었다고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_34_t1",
+   "text": "그저 그 아이 앞길이 잘되기만을 빌었다고. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_35_t0",
+   "text": "돌아누운 나는 끝내 눈을 뜨지 못합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_35_t1",
+   "text": "돌아누운 나는 끝내 눈을 뜨지 못합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_36_t0",
+   "text": "감은 눈 속이 뜨겁게 젖어 들고 있었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_36_t1",
+   "text": "감은 눈 속이 뜨겁게 젖어 들고 있었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_37_t0",
+   "text": "말로 다 하지 못한 마음이 눈 위의 발자국처럼 오래 남는 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_37_t1",
+   "text": "말로 다 하지 못한 마음이 눈 위의 발자국처럼 오래 남는 이야기예요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_38_t0",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_38_t1",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_39_t0",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_39_t1",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "classic_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t0",
+   "text": "이천오 년, 공지영의 장편소설. 살고 싶지 않은 여자와 사형수가 목요일마다 면회실에서 마주 앉습니다. 우리들의 행복한 시간이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_00_t1",
+   "text": "이천오 년, 공지영의 장편소설. 살고 싶지 않은 여자와 사형수가 목요일마다 면회실에서 마주 앉습니다. 우리들의 행복한 시간이에요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t0",
+   "text": "대학에서 미술을 가르치는 문유정은 부유한 집안의 막내딸입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_01_t1",
+   "text": "대학에서 미술을 가르치는 문유정은 부유한 집안의 막내딸입니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t0",
+   "text": "한때는 노래를 불러 이름을 알리기도 했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_02_t1",
+   "text": "한때는 노래를 불러 이름을 알리기도 했지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t0",
+   "text": "남부러울 것 없어 보이는 그녀는, 그러나 벌써 세 번째로 스스로 생을 놓으려 했다가 병원에서 눈을 뜹니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_03_t1",
+   "text": "남부러울 것 없어 보이는 그녀는, 그러나 벌써 세 번째로 스스로 생을 놓으려 했다가 병원에서 눈을 뜹니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t0",
+   "text": "세상 누구도, 특히 어머니를 용서할 수 없다는 마음이 오래도록 그녀를 갉아먹고 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_04_t1",
+   "text": "세상 누구도, 특히 어머니를 용서할 수 없다는 마음이 오래도록 그녀를 갉아먹고 있었어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t0",
+   "text": "그런 유정에게 고모가 손을 내밉니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_05_t1",
+   "text": "그런 유정에게 고모가 손을 내밉니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t0",
+   "text": "수녀인 모니카 고모는 오랫동안 교도소를 드나들며 사형수들을 만나 온 사람이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_06_t1",
+   "text": "수녀인 모니카 고모는 오랫동안 교도소를 드나들며 사형수들을 만나 온 사람이었지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t0",
+   "text": "고모는 병원 치료를 받는 대신, 한 달만 자기와 함께 면회를 다니자고 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_07_t1",
+   "text": "고모는 병원 치료를 받는 대신, 한 달만 자기와 함께 면회를 다니자고 합니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t0",
+   "text": "유정은 마지못해 고모를 따라나서요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_08_t1",
+   "text": "유정은 마지못해 고모를 따라나서요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t0",
+   "text": "면회실에서 마주한 사람은 정윤수. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_09_t1",
+   "text": "면회실에서 마주한 사람은 정윤수. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t0",
+   "text": "세 사람의 목숨을 앗아 간 죄로 사형 선고를 받은 청년이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_10_t1",
+   "text": "세 사람의 목숨을 앗아 간 죄로 사형 선고를 받은 청년이었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t0",
+   "text": "첫 만남에서 두 사람은 서로를 차갑게 밀어내요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_11_t1",
+   "text": "첫 만남에서 두 사람은 서로를 차갑게 밀어내요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t0",
+   "text": "윤수는 아무것도 바라지 않는다는 얼굴이었고, 유정 역시 살고 싶은 마음이 없는 사람이었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_12_t1",
+   "text": "윤수는 아무것도 바라지 않는다는 얼굴이었고, 유정 역시 살고 싶은 마음이 없는 사람이었으니까요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t0",
+   "text": "그런데 이상하게도 유정은, 그 텅 빈 눈빛에서 자기 얼굴을 봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_13_t1",
+   "text": "그런데 이상하게도 유정은, 그 텅 빈 눈빛에서 자기 얼굴을 봅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t0",
+   "text": "그 뒤로 두 사람은 목요일마다 만납니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_14_t1",
+   "text": "그 뒤로 두 사람은 목요일마다 만납니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t0",
+   "text": "처음엔 몇 마디 오가지 않던 대화가 조금씩 깊어지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_15_t1",
+   "text": "처음엔 몇 마디 오가지 않던 대화가 조금씩 깊어지지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t0",
+   "text": "소설 사이사이에는 윤수가 남긴 기록, 블루노트가 끼어듭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_16_t1",
+   "text": "소설 사이사이에는 윤수가 남긴 기록, 블루노트가 끼어듭니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t0",
+   "text": "술에 취하면 손찌검을 하던 아버지, 집을 떠난 어머니, 그리고 앞을 보지 못하는 어린 동생 은수. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_17_t1",
+   "text": "술에 취하면 손찌검을 하던 아버지, 집을 떠난 어머니, 그리고 앞을 보지 못하는 어린 동생 은수. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t0",
+   "text": "거리를 떠돌던 형제의 겨울은 너무나 혹독했고, 은수는 끝내 그 추위 속에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_18_t1",
+   "text": "거리를 떠돌던 형제의 겨울은 너무나 혹독했고, 은수는 끝내 그 추위 속에서 세상을 떠났습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t0",
+   "text": "유정도 그동안 누구에게도 하지 못한 이야기를 꺼냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_19_t1",
+   "text": "유정도 그동안 누구에게도 하지 못한 이야기를 꺼냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t0",
+   "text": "열다섯 살 때 겪은 끔찍한 일, 그리고 그 일을 덮어 버린 채 딸을 다그치기만 했던 어머니. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_20_t1",
+   "text": "열다섯 살 때 겪은 끔찍한 일, 그리고 그 일을 덮어 버린 채 딸을 다그치기만 했던 어머니. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t0",
+   "text": "서로의 가장 깊은 상처를 털어놓은 뒤, 두 사람의 얼굴에 조금씩 빛이 돌기 시작해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_21_t1",
+   "text": "서로의 가장 깊은 상처를 털어놓은 뒤, 두 사람의 얼굴에 조금씩 빛이 돌기 시작해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t0",
+   "text": "윤수는 자신이 앗아 간 목숨들 앞에 진심으로 용서를 빌고, 유정은 어머니와 다시 마주 앉을 용기를 냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_22_t1",
+   "text": "윤수는 자신이 앗아 간 목숨들 앞에 진심으로 용서를 빌고, 유정은 어머니와 다시 마주 앉을 용기를 냅니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t0",
+   "text": "그러다 유정은 그 사건의 숨은 진실을 알게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_23_t1",
+   "text": "그러다 유정은 그 사건의 숨은 진실을 알게 됩니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t0",
+   "text": "그날 일을 주도한 것은 함께 있던 다른 사람이었고, 윤수는 살아야 할 이유가 없다며 모든 죄를 떠안았다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_24_t1",
+   "text": "그날 일을 주도한 것은 함께 있던 다른 사람이었고, 윤수는 살아야 할 이유가 없다며 모든 죄를 떠안았다는 것. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t0",
+   "text": "그리고 그제야 깨닫지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_25_t1",
+   "text": "그리고 그제야 깨닫지요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t0",
+   "text": "이 사람을 잃고 싶지 않다는 걸요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_26_t1",
+   "text": "이 사람을 잃고 싶지 않다는 걸요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t0",
+   "text": "목요일 오전의 한 시간. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_27_t1",
+   "text": "목요일 오전의 한 시간. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t0",
+   "text": "그 짧은 면회 시간이, 두 사람에게는 어느새 행복한 시간이 되어 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_28_t1",
+   "text": "그 짧은 면회 시간이, 두 사람에게는 어느새 행복한 시간이 되어 있었습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t0",
+   "text": "하지만 그 시간은 오래가지 않았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_29_t1",
+   "text": "하지만 그 시간은 오래가지 않았습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_30_t0",
+   "text": "어느 날 아침, 예고도 없이 사형 집행 소식이 날아들어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_30_t1",
+   "text": "어느 날 아침, 예고도 없이 사형 집행 소식이 날아들어요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_31_t0",
+   "text": "처음으로 살고 싶어졌던 윤수는, 그렇게 세상을 떠납니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_31_t1",
+   "text": "처음으로 살고 싶어졌던 윤수는, 그렇게 세상을 떠납니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_32_t0",
+   "text": "유정은 무너지는 대신 다시 살아 보기로 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_32_t1",
+   "text": "유정은 무너지는 대신 다시 살아 보기로 해요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_33_t0",
+   "text": "텅 빈 눈빛의 두 사람이 서로를 살려 냈던, 그 목요일들을 기억하면서요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_33_t1",
+   "text": "텅 빈 눈빛의 두 사람이 서로를 살려 냈던, 그 목요일들을 기억하면서요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_34_t0",
+   "text": "서로의 상처를 꺼내 놓은 한 시간이 두 사람을 끝내 살게 했네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_34_t1",
+   "text": "서로의 상처를 꺼내 놓은 한 시간이 두 사람을 끝내 살게 했네요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_35_t0",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_35_t1",
+   "text": "문학늬우스 채널에서 매일 아침 일 분 문학이 올라와요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_36_t0",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_36_t1",
+   "text": "영상 아래 링크로도 놀러 오세요. 고맙습니다. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t0",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  },
+  {
+   "id": "modern_tz_t1",
+   "text": "뒷이야기와 결말까지, 전체 영상에서 이어서 들어 보세요. 음.",
+   "gen": {
+    "non_streaming_mode": true
+   }
+  }
+ ]
+}
