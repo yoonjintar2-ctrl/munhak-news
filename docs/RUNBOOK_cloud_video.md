@@ -1,4 +1,6 @@
 # RUNBOOK — 04:52 음성 수집 + 영상 5편 렌더 + 유튜브 API 업로드 (클라우드만, Sonnet) — 2026-11-27~
+
+> **⏸ 2026-12-29 04:49 발행인 지시로 제작 무기한 보류.** 04:52 영상 작업·20:37 초안 작업 예약은 꺼 두었고, munhak-stats 워크플로도 꺼 두었다. 다시 시작할 때: ① 발행인이 YT_CLIENT_SECRET 정리 → yt-upload --check 로 토큰 확인 ② 두 예약 작업 켜기 ③ `gh workflow enable munhak-stats.yml`.
 D = 오늘(Asia/Seoul). 무인 실행: 묻지 않는다, 승인 요청 금지. **맥·브라우저·컴퓨터 사용 도구는 쓰지 않는다.**
 흐름: 전날 20:37 초안이 tts/typecast/*-D.json 을 push → Actions typecast-tts 가 tts-out 브랜치에 zip → 이 작업이 받아서 사이트 mp3 + 영상 → yt-queue → Actions yt-upload.
 
