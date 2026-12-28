@@ -14,7 +14,7 @@
 3. 사실 확인·저작권: 연도·장면·인용·줄거리·날짜를 WebSearch 로 확인하고 sources 에 URL. 저작권 살아 있는 작품은 15단어 미만 인용, 줄거리는 내 말로. 국외는 "금로동 옮김".
 4. 원고: DATA-FORMAT.md 형식, 분량은 짧게(문장 meaning·context·craft 각 80~130자, 시·소설 analysis 150~250자, 문인 bio 120~180자, classic·modern story 1,000~1,600자+ending 150~200자+why 80~120자). 1분 문학 대본(shorts/scripts/D.json → fill_body.py)과 문학 한술 쇼츠(food_short.py)는 PROMPT.md 대로.
 5. 퍼즐: data/words-D.json(60~90개) → scripts/build_puzzle.py.
-6. 삽화(3초 3D): scripts/m3d/scenes/D-*.js 새로 — 인물은 K.person outfit·skirt·hair·표정 옵션으로 매번 다르게, 밝게, 폭력 없이. 정지 컷 1장씩 Read 검수 → 본 렌더(mp4)+포스터(jpg). 문인은 실루엣 SVG → img/D-writer.png.
+6. 삽화(3초 3D): scripts/m3d/scenes/D-*.js 새로 — 인물은 K.person outfit·skirt·hair·표정 옵션으로 매번 다르게, 밝게, 폭력 없이. **12/29~ 인물 동작은 손으로 sin 을 짜지 말고 동작 사전 `P.act('walk', ph)` / `P.pose(K.seq(ph, [['walk',0,.45],['wave',.5,1]]))` 로 — 장면마다 동작 2개 이상, 같은 날 장면끼리·전날과 겹치지 않게(README '동작 사전').** 정지 컷 1장씩 Read 검수 → 본 렌더(mp4)+포스터(jpg). 문인은 실루엣 SVG → img/D-writer.png.
 7. 작업 파일: `python3 scripts/tts/tts_jobs.py drafts/D.json tts/jobs 2`, shorts_job.py(shorts/scripts/D.json tts/jobs 2), food_short.py 의 food 작업.
    그다음 **`python3 scripts/tts/to_typecast.py D`** → tts/typecast/{shorts,food,mnews}-D.json (11/27~ 맥 없음: push 되면 Actions typecast-tts 가 음성을 만든다). 합계가 하루 4,500자를 크게 넘으면(6,000자↑) 대본을 줄인다.
 8. 확인: /tmp/preview 복사본(today.json 자리에 초안)으로 Playwright 390px 1장만 Read.

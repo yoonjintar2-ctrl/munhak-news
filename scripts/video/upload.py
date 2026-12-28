@@ -107,10 +107,10 @@ def check():
             out.update(token_status=r.status_code, token_error=r.json().get('error', '') + ' ' + r.json().get('error_description', ''),
                        secrets_set={k: bool(os.environ.get(k)) for k in ('YT_CLIENT_ID', 'YT_CLIENT_SECRET', 'YT_REFRESH_TOKEN')})
             print(json.dumps(out, ensure_ascii=False))
-            json.dump(out, open(os.path.join(os.path.dirname(LOG), 'yt_check.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); return
+            json.dump(out, open(os.path.join(os.path.dirname(LOG), 'yt_check.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); return 2
         at = r.json()['access_token']
     except Exception as e:
-        out.update(error=type(e).__name__); json.dump(out, open(os.path.join(os.path.dirname(LOG), 'yt_check.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); return
+        out.update(error=type(e).__name__); json.dump(out, open(os.path.join(os.path.dirname(LOG), 'yt_check.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); return 2
     ti = requests.get('https://oauth2.googleapis.com/tokeninfo', params={'access_token': at}, timeout=30)
     out['scopes'] = ti.json().get('scope', '') if ti.ok else ti.status_code
     H = {'Authorization': f'Bearer {at}'}
@@ -125,7 +125,7 @@ def check():
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['--check']:
-        check(); sys.exit(0)
+        sys.exit(check() or 0)   # 12/29: 토큰이 안 되면 2 → 워크플로가 실패로 표시하고 대기열을 지우지 않는다(12/12~12/28 무효 시크릿으로 조용히 실패했던 사고)
     a = sys.argv[1:]; pa = None
     if '--publish-at' in a:
         i = a.index('--publish-at'); pa = a[i + 1]; del a[i:i + 2]

@@ -1,0 +1,24 @@
+name: munhak-stats
+# 문학늬우스 채널 성적 기록(읽기만, 영상은 건드리지 않는다) — 소곤수첩 palja-stats 방식(12/29).
+# 세 시간마다(깃허브 예약은 몇 시간 늦기도 해서 자주 돌리고 어림한다) → data/munhak_stats.json
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 */3 * * *'
+permissions: {contents: write}
+concurrency: {group: munhak-stats}
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          pip install -q requests; python3 scripts/video/stats.py
+          git config user.name "stats-bot"; git config user.email "stats-bot@users.noreply.github.com"
+          git add data/munhak_stats.json; git diff --cached --quiet || (git commit -qm "문학늬우스 성적 기록" && for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 5; done)

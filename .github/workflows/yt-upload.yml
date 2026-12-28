@@ -23,15 +23,17 @@ jobs:
       - name: 올리기
         run: |
           pip install -q requests
-          python3 scripts/video/upload.py --check || true   # 어느 채널 토큰인지 기록(video/yt_check.json)
+          set -o pipefail
+          OK=1; python3 scripts/video/upload.py --check || OK=0   # 어느 채널 토큰인지 기록(video/yt_check.json). 토큰이 안 되면 올리지도 지우지도 않고 실패로 끝낸다(12/29)
+          git config user.name "yt-bot"; git config user.email "yt-bot@users.noreply.github.com"
+          if [ $OK = 0 ]; then git add video/yt_check.json && git commit -qm "유튜브 토큰 실패 기록" && for i in 1 2 3 4; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done; echo "::error::유튜브 토큰 실패 — video/yt_check.json 확인(시크릿 YT_CLIENT_SECRET 등). 대기열은 그대로 둠"; exit 1; fi
           git fetch -q origin yt-queue && git worktree add -q /tmp/q origin/yt-queue || { git worktree add -q --detach /tmp/q && (cd /tmp/q && git checkout -q --orphan yt-queue && git rm -rqf . 2>/dev/null; mkdir -p q); }
           git config user.name "yt-bot"; git config user.email "yt-bot@users.noreply.github.com"
           for d in /tmp/q/q/*/; do
             [ -f "$d/job.json" ] || continue
             K=$(python3 -c "import json;print(json.load(open('$d/job.json'))['key'])")
             PA=$(python3 -c "import json;print(json.load(open('$d/job.json')).get('publish_at') or '')")
-            python3 scripts/video/upload.py "$d/video.mp4" "$d/thumb.jpg" "$d/spec.json" --key "$K" ${PA:+--publish-at $PA} 2>&1 | tee -a /tmp/log.txt
-            rm -rf "$d"
+            if python3 scripts/video/upload.py "$d/video.mp4" "$d/thumb.jpg" "$d/spec.json" --key "$K" ${PA:+--publish-at $PA} 2>&1 | tee -a /tmp/log.txt; then rm -rf "$d"; else FAIL=1; echo "::error::$K 업로드 실패 — 대기열에 남겨 둠"; fi
           done
           if [ -n "$(git status --porcelain video/uploaded.json video/yt_check.json)" ]; then
             git add video/uploaded.json video/yt_check.json && git commit -qm "유튜브 업로드 기록(API)" && for i in 1 2 3 4; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
@@ -39,3 +41,4 @@ jobs:
           # 대기열 비우기: 남은 것만 담은 고아 커밋으로 덮어써서 올린 영상이 저장소 기록에 쌓이지 않게(그 사이 새로 들어온 게 있으면 lease 로 실패 → 다음 실행 때 처리)
           SHA=$(git rev-parse -q --verify origin/yt-queue || echo '')
           cd /tmp/q && git checkout -q --orphan fresh && git add -A && git commit -qm "대기열(남은 것만)" --allow-empty && git push -q --force-with-lease=yt-queue:$SHA origin HEAD:yt-queue 2>/dev/null || true
+          [ -z "$FAIL" ] || exit 1

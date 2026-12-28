@@ -11,20 +11,26 @@ export function makePencil(K, { x = 0, y = 0, z = 0, s = 1, line = 0.028 } = {})
   const hip = new THREE.Group(); hip.position.y = 1.5; root.add(hip);          // 다리 위(몸 전체 회전·통통 튀기 기준)
   const body = new THREE.Group(); hip.add(body);
   // 몸통: 지우개(아래) → 쇠 띠 → 육각 몸통 → 깎인 나무 → 심(위)
-  hull(K.cyl(0.62, 0.62, 0.55, 0xf29aa6, 0, 0.27, 0, body, 24));               // 지우개(분홍)
-  hull(K.cyl(0.66, 0.66, 0.42, 0xc9ccd1, 0, 0.75, 0, body, 24));               // 쇠 띠
+  // 12/29 발행인 "캐릭터 퀄리티 개선 — 질감": 지우개는 고무 알갱이, 쇠 띠는 반짝이는 금속, 몸통은 칠 아래 나무결, 깎인 부분은 나뭇결 무늬
+  const er = hull(K.cyl(0.62, 0.62, 0.55, 0xf29aa6, 0, 0.27, 0, body, 24)); er.material = new THREE.MeshLambertMaterial({ color: 0xf29aa6, bumpMap: K.grainTex('skin'), bumpScale: 3 });   // 지우개(분홍)
+  const fe = hull(K.cyl(0.66, 0.66, 0.42, 0xc9ccd1, 0, 0.75, 0, body, 24)); fe.material = new THREE.MeshPhongMaterial({ color: 0xb8bcc4, specular: 0xffffff, shininess: 70 });   // 쇠 띠
+  for (let i = 0; i < 5; i++) K.cyl(0.668, 0.668, 0.018, 0x9a9ea6, 0, 0.6 + i * 0.075, 0, body, 24);   // 쇠 띠 주름
   [0.62, 0.88].forEach(y2 => K.cyl(0.675, 0.675, 0.05, 0x6f6f6b, 0, y2, 0, body, 24));
   const hex = hull(K.cyl(0.68, 0.68, 3.4, 0xf7c325, 0, 2.66, 0, body, 6)); hex.rotation.y = Math.PI / 6;
-  const wood = new THREE.Mesh(new THREE.ConeGeometry(0.68, 1.2, 6, 1, true), K.lam(0xe8c9a0, { side: THREE.DoubleSide })); wood.position.y = 4.96; wood.rotation.y = Math.PI / 6; body.add(hull(K.inked(wood)));
+  hex.material = new THREE.MeshPhongMaterial({ color: 0xf7c325, specular: 0x554422, shininess: 18, bumpMap: K.grainTex('wood'), bumpScale: 0.8 });   // 반광 칠
+  const woodTex = K.canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#e8c9a0'; g.fillRect(0, 0, w, h); for (let i = 0; i < 26; i++) { g.strokeStyle = `rgba(150,105,60,${0.12 + (i % 3) * 0.06})`; g.lineWidth = 1 + (i % 4); g.beginPath(); const x0 = i * 10 + (i % 5) * 2; g.moveTo(x0, 0); g.bezierCurveTo(x0 + 6, h * 0.3, x0 - 6, h * 0.7, x0 + 3, h); g.stroke(); } });
+  const wood = new THREE.Mesh(new THREE.ConeGeometry(0.68, 1.2, 6, 1, true), new THREE.MeshLambertMaterial({ map: woodTex, side: THREE.DoubleSide, bumpMap: K.grainTex('wood'), bumpScale: 1.5 })); wood.position.y = 4.96; wood.rotation.y = Math.PI / 6; body.add(hull(K.inked(wood)));
   const lead = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.42, 12), K.lam(0x2a2a2a)); lead.position.y = 5.42; body.add(lead);
   // 눈(무광, 작은 흰 반사점 하나)
   const eyes = new THREE.Group(); eyes.position.set(0, 3.55, 0.62); body.add(eyes);
-  const lids = [];
+  const lids = [], eyeS = [], pupils = [];
   [-0.26, 0.26].forEach(ex => {
-    const w = new THREE.Mesh(new THREE.SphereGeometry(0.22, 20, 14), K.lam(0xffffff)); w.scale.set(1, 1.25, 0.45); w.position.x = ex; eyes.add(hull(w, 0.02));
-    const p = new THREE.Mesh(new THREE.SphereGeometry(0.11, 16, 12), K.flat(0x111111)); p.scale.set(1, 1.2, 0.5); p.position.set(ex, -0.02, 0.09); eyes.add(p);
-    const hl = new THREE.Mesh(new THREE.SphereGeometry(0.03, 8, 6), K.flat(0xffffff)); hl.position.set(ex + 0.04, 0.05, 0.14); eyes.add(hl);
-    const lid = new THREE.Mesh(new THREE.SphereGeometry(0.235, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), K.lam(0xf7c325)); lid.scale.set(1, 1.25, 0.5); lid.position.set(ex, 0, 0.005); lid.visible = false; eyes.add(lid); lids.push(lid);
+    const es = new THREE.Group(); es.position.x = ex; eyes.add(es); eyeS.push(es);
+    const w = new THREE.Mesh(new THREE.SphereGeometry(0.22, 20, 14), K.lam(0xffffff)); w.scale.set(1, 1.25, 0.45); es.add(hull(w, 0.02));
+    const pg = new THREE.Group(); es.add(pg); pupils.push(pg);
+    const p = new THREE.Mesh(new THREE.SphereGeometry(0.11, 16, 12), K.flat(0x111111)); p.scale.set(1, 1.2, 0.5); p.position.set(0, -0.02, 0.09); pg.add(p);
+    const hl = new THREE.Mesh(new THREE.SphereGeometry(0.03, 8, 6), K.flat(0xffffff)); hl.position.set(0.04, 0.05, 0.14); pg.add(hl);
+    const lid = new THREE.Mesh(new THREE.SphereGeometry(0.235, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), K.lam(0xf7c325)); lid.scale.set(1, 1.25, 0.5); lid.position.set(0, 0, 0.005); lid.visible = false; es.add(lid); lids.push(lid);
   });
   const mouth = new THREE.Mesh(new THREE.TorusGeometry(0.13, 0.025, 8, 16, Math.PI), K.flat(0x111111)); mouth.rotation.z = Math.PI; mouth.position.set(0, 3.15, 0.66); body.add(mouth);
   // 팔: 어깨 → 위팔 → 팔꿈치 → 아래팔 → 손
@@ -50,11 +56,18 @@ export function makePencil(K, { x = 0, y = 0, z = 0, s = 1, line = 0.028 } = {})
   const setArm = (a, o = {}) => { a.sp.rotation.x = -(o.fwd || 0); a.sp.rotation.z = a.sd * (0.35 + (o.out || 0)); a.el.rotation.x = -Math.abs(o.elbow || 0); a.sp.rotation.y = a.sd * (o.twist || 0); };
   return {
     root, body, hip,
-    pose({ lean = 0, side = 0, turn = 0, bob = 0, armL = {}, armR = {}, legL = 0, legR = 0, blink = 0, smile = 1, eyeBig = 1 } = {}) {
-      hip.position.y = 1.5 + bob; body.rotation.x = lean; body.rotation.z = side; root.rotation.y = turn;
-      setArm(A.L, armL); setArm(A.R, armR);
+    // 12/29 저절로 움직임: 숨(몸통이 살짝 늘었다 줄었다), 눈 깜박임 두 번, 눈동자 굴림, 팔 끝 흔들림 — blink·look 을 주면 그대로
+    pose({ lean = 0, side = 0, turn = 0, bob = 0, armL = {}, armR = {}, legL = 0, legR = 0, blink, blinkL, blinkR, smile = 1, eyeBig = 1, look = null, life = 1, fly = 0 } = {}) {
+      const ph = K.CLK ? K.CLK.ph : 0, u = ((ph / 6.283) % 1 + 1) % 1;
+      const br = Math.sin(ph * 2) * life; body.scale.set(1 + 0.01 * br, 1 + 0.018 * br, 1 + 0.01 * br);
+      hip.position.y = 1.5 + bob; body.rotation.x = lean; body.rotation.z = side + 0.012 * life * Math.sin(ph + 1); root.rotation.y = turn; root.position.y = y + fly;   // fly: 다리째 공중으로(점프)
+      const sw = 0.05 * life; setArm(A.L, Object.assign({}, armL, { elbow: (armL.elbow || 0) + sw * Math.sin(ph * 2 + 0.6) })); setArm(A.R, Object.assign({}, armR, { elbow: (armR.elbow || 0) + sw * Math.sin(ph * 2 + 2.1) }));
       Lg.L.rotation.x = legL; Lg.R.rotation.x = legR; Lg.L.position.y = Lg.R.position.y = 1.5 + Math.min(0, bob);
-      eyes.scale.set(eyeBig, (blink > 0.5 ? 0.12 : 1) * eyeBig, 1);
+      const auto = life * Math.max(...[0.31, 0.83].map(a => { const d = Math.abs(((u - a) % 1 + 1.5) % 1 - 0.5); return d < 0.025 ? 1 - d / 0.025 : 0; }));
+      const bl = blink != null ? blink : auto, bL = blinkL != null ? blinkL : bl, bR = blinkR != null ? blinkR : bl;
+      eyes.scale.set(eyeBig, eyeBig, 1); eyeS[0].scale.y = bL > 0.5 ? 0.12 : 1; eyeS[1].scale.y = bR > 0.5 ? 0.12 : 1;
+      const lx = look ? look[0] : 0.035 * life * Math.sin(ph + 0.4) + 0.025 * life * Math.sin(ph * 3), ly = look ? look[1] : 0.02 * life * Math.sin(ph * 2 + 1.3);
+      pupils.forEach(pg => pg.position.set(lx, ly, 0));
       mouth.scale.set(1, smile, 1);
     },
   };

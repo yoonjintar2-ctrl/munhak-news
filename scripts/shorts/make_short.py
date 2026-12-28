@@ -246,7 +246,19 @@ def main(script, kind, qdir, repo, out):
     for sec, line, a, b in lines: segs_t.setdefault(sec, [a, b]); segs_t[sec][1] = b
     segs_t['intro'][0] = 0; segs_t['outro'][1] = total
     outro_lines = [l for l in lines if l[0] == 'outro']
-    masc = {k: frame_files(os.path.join(repo, 'img', 'mascot', LY['masc'], f'{k}.mp4')) for k in ('hello', 'think', 'bow')}
+    # 12/29 발행인 "모션을 훨씬 더 다양하게": 처음·중간·끝 동작을 날짜·코너마다 다른 것으로(같은 날 두 영상도 서로 다르게). 폴더에 렌더된 것만 고른다.
+    import hashlib
+    POOL = {'hello': ['hello', 'hooray', 'jump', 'peek', 'twirl', 'cheer'], 'think': ['think', 'idea', 'lookaround', 'read', 'nod', 'shrug'], 'bow': ['bow', 'byebye', 'wink', 'clap']}
+    mdir = os.path.join(repo, 'img', 'mascot', LY['masc'])
+    def pick(slot):
+        ok = [n for n in POOL[slot] if os.path.exists(os.path.join(mdir, f'{n}.mp4'))] or [slot]
+        return ok[int(hashlib.md5(f'{D}-{kind}-{slot}'.encode()).hexdigest(), 16) % len(ok)]
+    MV = {k: pick(k) for k in ('hello', 'think', 'bow')}; print('연필이 동작:', MV)
+    try:   # 성적 비교용 기록(scripts/video/stats.py 가 영상과 이어 붙임)
+        nm = os.path.basename(script)[:-5].replace(D, '').strip('-') or kind
+        os.makedirs(os.path.join(repo, 'shorts', 'moves'), exist_ok=True); json.dump(dict(mascot=MV, format=LY['masc']), open(os.path.join(repo, 'shorts', 'moves', f'{D}-{nm if kind in nm or nm == "food" else kind}.json'), 'w'), ensure_ascii=False)
+    except Exception as e: print('동작 기록 실패', e)
+    masc = {k: frame_files(os.path.join(mdir, f'{MV[k]}.mp4')) for k in ('hello', 'think', 'bow')}
     # 11/14 장면 삽화: 본문 문장 번호(from)부터 그 장면 영상으로 — scenes 가 없으면 대표 영상 하나
     SCN = sorted(C.get('scenes') or [{'from': 0, 'video': C['video']}], key=lambda x: x['from'])
     body_rng = []; bi = 0

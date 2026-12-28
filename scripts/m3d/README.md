@@ -53,3 +53,20 @@ export default function (K) {           // K = kit.js 전부 + {THREE, scene, ca
   - `hair`: short · long · bun · cap · bob · ponytail · braid · curly · bald · topknot(상투) · gat(갓) · fedora · beret · kerchief(머릿수건)
   - 얼굴: `eyes` dot·oval·wide·smile·narrow·closed / `brows` flat·up·worried·stern·thick / `mouth` line·smile·open·frown·small / `beard` mustache·beard·goatee / `glasses:true`. 안 적으면 `seed`(없으면 위치)로 매번 다르게 고른다 — 장면 감정에 맞게 직접 정해 주는 게 더 좋다(슬픈 장면에 웃는 입 금지).
   - 한국 근대 소설 여인 = jeogori+chima, 시골 아낙 = apron+long+kerchief, 서양 현대 = sweater/coat + pleat/pencil/a, 선비 = durumagi+gat 처럼 시대·인물에 맞게.
+
+## 동작 사전·질감 (12/29 발행인 "캐릭터 퀄리티 개선해. 질감이랑 동작 모션 자연스러움 개선, 모션을 훨씬 더 다양하게")
+소곤수첩(usstock-news kit/zoo, act.py 54동작)의 교훈을 three.js 인형에 옮김.
+- **동작 사전** `K.act(이름, ph, {mirror, off, amp})` → pose 값. 사람에겐 `P.act('explain', ph)` 한 줄. 지금 50가지(`K.ACT_NAMES`):
+  idle talk explain listen nod shake point pointUp wave beckon shrug think scratch facepalm surprise laugh cry angry bow walk run sneak jump cheer clap
+  read write lookAround reach hug pray salute dance stretch yawn shiver watch hips armsCross sit kneel squat tremble sigh greet give carry phone wipeTears fistPump
+- **이어 붙이기** `P.pose(K.seq(ph, [['walk',0,.4],['wave',.45,.7],['bow',.75,1]]))` — 한 반복(3초) 안에서 동작을 바꾸고 구간 끝은 부드럽게 섞인다(고리라 반복도 안 끊김). 두 동작 섞기 `K.blend(a, b, 0.3)`.
+  손짓을 덧붙이려면 `P.pose(Object.assign(K.act('walk', ph), { headYaw: 0.5 }))`. 마주 보는 두 사람은 한쪽에 `{mirror:true}`, 박자를 엇갈리려면 `{off: 1.3}`.
+- **다리 관절**: `legL/legR: {fwd, knee, side}` — 걷기·뛰기·앉기(sit, 의자 높이 0.9)·무릎 꿇기. 다리를 주면 **낮은 발이 늘 바닥에 닿게** 몸 높이를 맞춘다(발 뜸 금지). 의자에 앉힐 땐 `ground:false` + bob.
+- **저절로 움직임(life)**: 숨, 두 번 눈 깜박임, 고개 미세 흔들림, 무게 옮기기, 머리카락(ponytail·braid·long·머릿수건)·치마가 몸보다 늦게 따라 흔들림. 사람마다 박자가 다르다(seed). 끄려면 `life: 0`.
+  pose 를 안 부르는 인물도 render.html 이 매 프레임 살려 준다(가만히 서 있어도 숨 쉼).
+- **얼굴**: `chat`(말하는 입놀림 0~1), `talk`(입 벌림 고정), `brow`(-1 찡그림 ~ 1 놀람), `blink`. 설명하는 손은 `open:true`(편 손바닥, 소곤수첩 교훈), 가리키기 `point:true`, 팔 비틀기 `twist`, 어깨 으쓱 `shrug`.
+- **질감**: 옷·치마·모자에 직물 결, 머리에 가닥 결(범프맵, 밝기 변화는 작게 — 움직여도 안 일렁임), 발밑 부드러운 접지 그림자(`shadow:false` 로 끔), 뒤쪽 테두리 빛.
+- 연필이(마스코트)도 같은 날 함께: 나무결·쇠 띠 광택·지우개 알갱이, 숨·깜박임·눈동자 굴림, 새 동작 jump·laugh·shrug·lookaround·wink·idea(scenes/mascot/act-*.js).
+  쇼츠·본편의 처음/중간/끝 동작은 make_short 가 날짜·코너마다 다른 것으로 고른다(img/mascot/{video,shorts}/ 에 렌더된 것 중에서).
+  다시 렌더: 가로 `--w 1920 --h 1080 --stage grad --ox 0.21 --fov 44 --oy -0.05 --crf 23` → img/mascot/video/<이름>.mp4, 세로 `--w 1080 --h 1920 --stage grad --fov 60 --oy -0.08 --crf 23` → img/mascot/shorts/, 원형 인서트 talk `--w 600 --h 600 --stage grad --fov 32`.
+- 검수: 동작 사전 전부 한 장에 — `scripts/m3d/scenes/zz/` 를 지우지 말고 둔다(각 동작 1인 장면), 렌더해서 격자로 보면 된다.
